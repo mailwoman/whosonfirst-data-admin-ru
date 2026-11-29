@@ -9,7 +9,20 @@
     "geom:bbox":"57.81713,54.04976,57.81713,54.04976",
     "geom:latitude":54.04976,
     "geom:longitude":57.81713,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Mezgor'e",
+    "gn:country_code":"RU",
+    "gn:dem":587,
+    "gn:elevation":500,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12041452,
+    "gn:latitude":54.04976,
+    "gn:longitude":57.81713,
+    "gn:modification_date":"2019-04-18",
+    "gn:name":"Mezgor'e",
     "gn:population":15861,
+    "gn:timezone":"Asia/Yekaterinburg",
     "iso:country":"RU",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108737939 (ZATO Mezhgor'e), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12041452: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12041452"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093091,
-    "wof:lastmodified":1795747277,
+    "wof:lastmodified":1795933096,
     "wof:name":"Mezgor'e",
     "wof:parent_id":1108737939,
     "wof:placetype":"locality",

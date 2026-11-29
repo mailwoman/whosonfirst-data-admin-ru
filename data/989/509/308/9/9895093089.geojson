@@ -9,7 +9,19 @@
     "geom:bbox":"127.51214,50.33569,127.51214,50.33569",
     "geom:latitude":50.33569,
     "geom:longitude":127.51214,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Chigiri",
+    "gn:country_code":"RU",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2025404,
+    "gn:latitude":50.33569,
+    "gn:longitude":127.51214,
+    "gn:modification_date":"2026-01-20",
+    "gn:name":"Chigiri",
     "gn:population":18538,
+    "gn:timezone":"Asia/Yakutsk",
     "iso:country":"RU",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890484297 (Blagoveshhenskiy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2025404: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2025404"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +75,7 @@
         }
     ],
     "wof:id":9895093089,
-    "wof:lastmodified":1795747277,
+    "wof:lastmodified":1795933096,
     "wof:name":"Chigiri",
     "wof:parent_id":890484297,
     "wof:placetype":"locality",

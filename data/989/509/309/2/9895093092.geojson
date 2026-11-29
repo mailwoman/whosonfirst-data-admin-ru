@@ -9,7 +9,19 @@
     "geom:bbox":"47.40393,42.98556,47.40393,42.98556",
     "geom:latitude":42.98556,
     "geom:longitude":47.40393,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Semender",
+    "gn:country_code":"RU",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750458,
+    "gn:latitude":42.98556,
+    "gn:longitude":47.40393,
+    "gn:modification_date":"2024-04-17",
+    "gn:name":"Semender",
     "gn:population":15691,
+    "gn:timezone":"Europe/Moscow",
     "iso:country":"RU",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890484275 (Makhachkala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750458"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +75,7 @@
         }
     ],
     "wof:id":9895093092,
-    "wof:lastmodified":1795747277,
+    "wof:lastmodified":1795933096,
     "wof:name":"Semender",
     "wof:parent_id":890484275,
     "wof:placetype":"locality",
