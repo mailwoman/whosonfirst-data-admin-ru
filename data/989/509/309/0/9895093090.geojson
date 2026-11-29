@@ -9,7 +9,19 @@
     "geom:bbox":"73.71415,61.6063,73.71415,61.6063",
     "geom:latitude":61.6063,
     "geom:longitude":73.71415,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Fedorovskiy",
+    "gn:country_code":"RU",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11886891,
+    "gn:latitude":61.6063,
+    "gn:longitude":73.71415,
+    "gn:modification_date":"2018-06-14",
+    "gn:name":"Fedorovskiy",
     "gn:population":23375,
+    "gn:timezone":"Asia/Yekaterinburg",
     "iso:country":"RU",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890480111 (Surgutskiy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11886891: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11886891"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +75,7 @@
         }
     ],
     "wof:id":9895093090,
-    "wof:lastmodified":1795747277,
+    "wof:lastmodified":1795933096,
     "wof:name":"Fedorovskiy",
     "wof:parent_id":890480111,
     "wof:placetype":"locality",
