@@ -26,6 +26,12 @@
     "lbl:bbox":"38.91194,56.1433,38.95194,56.1833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501176026388: \"15aed49e-3280-43e7-9cf3-06bfff9b8a82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468441
+        "gn:id":468441,
+        "ovtr:id":"15aed49e-3280-43e7-9cf3-06bfff9b8a82"
     },
     "wof:country":"RU",
     "wof:geomhash":"8682edb9e09c74bbf7228b780f10992a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326460159,
-    "wof:lastmodified":1566614192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yefanovo",
     "wof:parent_id":890480119,
     "wof:placetype":"locality",

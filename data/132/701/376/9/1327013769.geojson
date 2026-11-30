@@ -26,6 +26,12 @@
     "lbl:bbox":"36.93467,50.73445,36.97467,50.77445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544834353912: \"2057ba6b-b02a-4bf8-a00f-3fac12b4146f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733226
+        "gn:id":6733226,
+        "ovtr:id":"2057ba6b-b02a-4bf8-a00f-3fac12b4146f"
     },
     "wof:country":"RU",
     "wof:geomhash":"94aca56b0b59c20edfd58afa68a06a7a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327013769,
-    "wof:lastmodified":1566612849,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khryashchevoye",
     "wof:parent_id":890487469,
     "wof:placetype":"locality",

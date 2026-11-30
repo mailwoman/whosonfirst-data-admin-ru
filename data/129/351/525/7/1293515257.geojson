@@ -26,6 +26,12 @@
     "lbl:bbox":"38.3158,57.569,38.3558,57.609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8919719422138: \"6bf19206-2877-45cc-a103-740abe039728\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587788
+        "gn:id":7587788,
+        "ovtr:id":"6bf19206-2877-45cc-a103-740abe039728"
     },
     "wof:country":"RU",
     "wof:geomhash":"eb777bb4ee465d62c183c05ff99ec155",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293515257,
-    "wof:lastmodified":1566620254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barentsovo",
     "wof:parent_id":890484379,
     "wof:placetype":"locality",

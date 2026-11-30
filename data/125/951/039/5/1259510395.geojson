@@ -26,6 +26,12 @@
     "lbl:bbox":"37.08,52.23,37.12,52.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490410709305: \"9bbfc1cf-6b39-4537-983e-7cc51b4787c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483708
+        "gn:id":483708,
+        "ovtr:id":"9bbfc1cf-6b39-4537-983e-7cc51b4787c4"
     },
     "wof:country":"RU",
     "wof:geomhash":"d41ee955c1b38f153c4c556442395d71",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259510395,
-    "wof:lastmodified":1566634253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Temenskoye",
     "wof:parent_id":1108734545,
     "wof:placetype":"locality",

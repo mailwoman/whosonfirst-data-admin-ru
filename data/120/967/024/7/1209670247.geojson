@@ -26,6 +26,12 @@
     "lbl:bbox":"36.62018,55.00848,36.66018,55.04848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985716336819: \"c836ef73-b284-492a-858e-c682495a1ed4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816495
+        "gn:id":816495,
+        "ovtr:id":"c836ef73-b284-492a-858e-c682495a1ed4"
     },
     "wof:country":"RU",
     "wof:geomhash":"10501a37894b240dc42b4360411cc45a",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209670247,
-    "wof:lastmodified":1566624417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bolottskoye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

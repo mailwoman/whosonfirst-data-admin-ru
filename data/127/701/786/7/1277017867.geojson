@@ -26,6 +26,12 @@
     "lbl:bbox":"36.77826,55.75976,36.81826,55.79976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915712343678: \"693963a2-73d9-4106-b4dd-dcbf27a589ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820155
+        "gn:id":820155,
+        "ovtr:id":"693963a2-73d9-4106-b4dd-dcbf27a589ff"
     },
     "wof:country":"RU",
     "wof:geomhash":"034e3416726e682a982f9b6e39d13564",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277017867,
-    "wof:lastmodified":1566620962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasonovo",
     "wof:parent_id":1108735599,
     "wof:placetype":"locality",

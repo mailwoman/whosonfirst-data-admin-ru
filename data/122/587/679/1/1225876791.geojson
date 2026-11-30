@@ -26,6 +26,12 @@
     "lbl:bbox":"38.9276,52.8361,38.9676,52.8761",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330084914182: \"7da48c5b-c1ed-47cb-bd3c-5fb399aa1571\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472272
+        "gn:id":472272,
+        "ovtr:id":"7da48c5b-c1ed-47cb-bd3c-5fb399aa1571"
     },
     "wof:country":"RU",
     "wof:geomhash":"e87f7fea2ca6fcd8b9c0d89702fab603",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225876791,
-    "wof:lastmodified":1566635679,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voltovskiy",
     "wof:parent_id":1108734657,
     "wof:placetype":"locality",

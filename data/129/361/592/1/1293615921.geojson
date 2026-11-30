@@ -26,6 +26,12 @@
     "lbl:bbox":"38.7428,59.6274,38.7828,59.6674",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756371789730: \"df4053f4-7f2b-404b-8f8e-91196bee994c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7494612
+        "gn:id":7494612,
+        "ovtr:id":"df4053f4-7f2b-404b-8f8e-91196bee994c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b6201590c1cbb557f3b2dfd111dd412f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293615921,
-    "wof:lastmodified":1566619861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ozhegovo",
     "wof:parent_id":890480135,
     "wof:placetype":"locality",

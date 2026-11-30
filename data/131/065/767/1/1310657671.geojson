@@ -26,6 +26,12 @@
     "lbl:bbox":"36.21216,54.5744,36.25216,54.6144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627324146388: \"89aa25a6-cfcd-4fb7-99ae-0515ac8b8f22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6648031
+        "gn:id":6648031,
+        "ovtr:id":"89aa25a6-cfcd-4fb7-99ae-0515ac8b8f22"
     },
     "wof:country":"RU",
     "wof:geomhash":"0c2c0ed3defaf214be9ccaac0bd0eae3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310657671,
-    "wof:lastmodified":1566627867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timashevo",
     "wof:parent_id":890485909,
     "wof:placetype":"locality",

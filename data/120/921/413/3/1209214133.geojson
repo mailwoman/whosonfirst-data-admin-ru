@@ -26,6 +26,12 @@
     "lbl:bbox":"85.15857,52.53476,85.19857,52.57476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008523549255: \"67f76419-c925-425f-bd00-43812579d4e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610759
+        "gn:id":6610759,
+        "ovtr:id":"67f76419-c925-425f-bd00-43812579d4e9"
     },
     "wof:country":"RU",
     "wof:geomhash":"a5bcfb770c3627980f8450350e11f1d3",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209214133,
-    "wof:lastmodified":1566625003,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nagornyy",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

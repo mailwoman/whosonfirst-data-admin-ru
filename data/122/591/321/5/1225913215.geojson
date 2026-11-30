@@ -26,6 +26,12 @@
     "lbl:bbox":"40.73492,57.11057,40.77492,57.15057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836406615843: \"4b4244b7-12f9-4d12-9843-43826065c6a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":506342
+        "gn:id":506342,
+        "ovtr:id":"4b4244b7-12f9-4d12-9843-43826065c6a7"
     },
     "wof:country":"RU",
     "wof:geomhash":"b34fa4c58c260256ff22d9dd3e47b0b3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225913215,
-    "wof:lastmodified":1566635870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Popovskoye",
     "wof:parent_id":890481975,
     "wof:placetype":"locality",

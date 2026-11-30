@@ -26,6 +26,12 @@
     "lbl:bbox":"35.01333,54.51333,35.05333,54.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070640782237: \"b41a1676-4851-41d2-90fb-32b3a28f8954\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":558573
+        "gn:id":558573,
+        "ovtr:id":"b41a1676-4851-41d2-90fb-32b3a28f8954"
     },
     "wof:country":"RU",
     "wof:geomhash":"4ee98e76992be4947ad3d4aff284452e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327089207,
-    "wof:lastmodified":1566612930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grishenskoye",
     "wof:parent_id":890479975,
     "wof:placetype":"locality",

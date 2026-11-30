@@ -26,6 +26,12 @@
     "lbl:bbox":"37.53688,54.78484,37.57688,54.82484",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196931064599: \"b9ecb601-f23f-4b05-b8ef-6e44e83c4438\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463994
+        "gn:id":463994,
+        "ovtr:id":"b9ecb601-f23f-4b05-b8ef-6e44e83c4438"
     },
     "wof:country":"RU",
     "wof:geomhash":"e84101a5301058304e8a3963ecc76d76",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260313025,
-    "wof:lastmodified":1566626276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaytsevo",
     "wof:parent_id":890481785,
     "wof:placetype":"locality",

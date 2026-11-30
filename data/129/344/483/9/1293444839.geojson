@@ -26,6 +26,12 @@
     "lbl:bbox":"36.99758,54.61164,37.03758,54.65164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563549774015: \"667cb51c-89bf-4312-ade9-44244b59252c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467864
+        "gn:id":467864,
+        "ovtr:id":"667cb51c-89bf-4312-ade9-44244b59252c"
     },
     "wof:country":"RU",
     "wof:geomhash":"48c217bd90908bcd03f09334f75002f7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293444839,
-    "wof:lastmodified":1566620879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelizavetino",
     "wof:parent_id":890478527,
     "wof:placetype":"locality",

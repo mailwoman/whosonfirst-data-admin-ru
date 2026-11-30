@@ -26,6 +26,12 @@
     "lbl:bbox":"38.04956,57.98066,38.08956,58.02066",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392157723047: \"ad1e9b69-f3d5-438c-8236-a780c3e97b28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7459780
+        "gn:id":7459780,
+        "ovtr:id":"ad1e9b69-f3d5-438c-8236-a780c3e97b28"
     },
     "wof:country":"RU",
     "wof:geomhash":"e0f9f953094a8f2d6c586cdc8193f3ac",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243390579,
-    "wof:lastmodified":1566631420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novopershino",
     "wof:parent_id":890487131,
     "wof:placetype":"locality",

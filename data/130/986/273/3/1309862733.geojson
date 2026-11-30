@@ -26,6 +26,12 @@
     "lbl:bbox":"35.57824,53.60105,35.61824,53.64105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981762440659: \"66440562-b2e1-4954-a0ce-5cfc8e644048\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":559557
+        "gn:id":559557,
+        "ovtr:id":"66440562-b2e1-4954-a0ce-5cfc8e644048"
     },
     "wof:country":"RU",
     "wof:geomhash":"e5b2acb3071d67099e4333c5cd9dd0d0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309862733,
-    "wof:lastmodified":1566630463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorodnichevo",
     "wof:parent_id":1108737163,
     "wof:placetype":"locality",

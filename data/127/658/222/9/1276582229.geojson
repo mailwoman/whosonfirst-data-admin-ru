@@ -26,6 +26,12 @@
     "lbl:bbox":"36.3912,58.0779,36.4312,58.1179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935059338775: \"5378614b-72ad-4514-88e9-69363e91e86f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7611613
+        "gn:id":7611613,
+        "ovtr:id":"5378614b-72ad-4514-88e9-69363e91e86f"
     },
     "wof:country":"RU",
     "wof:geomhash":"c309be2c08c98e39f70fcb339c20811f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276582229,
-    "wof:lastmodified":1566621575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zauzhen'ye",
     "wof:parent_id":1108735183,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.75543,57.72215,40.79543,57.76215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170339115597: \"9eb388fb-19fa-4f18-96b0-9e761268e27a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6642135
+        "gn:id":6642135,
+        "ovtr:id":"9eb388fb-19fa-4f18-96b0-9e761268e27a"
     },
     "wof:country":"RU",
     "wof:geomhash":"d6ffae658a741d2844f661d096b8358e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276282401,
-    "wof:lastmodified":1566621154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yemel'yanka",
     "wof:parent_id":1108734617,
     "wof:placetype":"locality",

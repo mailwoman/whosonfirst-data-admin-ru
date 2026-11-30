@@ -26,6 +26,12 @@
     "lbl:bbox":"45.7345,57.2622,45.7745,57.3022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452593297395: \"4b16d4c8-4d88-450d-9e48-f90c6cba061f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7608421
+        "gn:id":7608421,
+        "ovtr:id":"4b16d4c8-4d88-450d-9e48-f90c6cba061f"
     },
     "wof:country":"RU",
     "wof:geomhash":"84fcd60b6a3033229216ceb63fb9b849",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1210043487,
-    "wof:lastmodified":1566625315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kondobayevo",
     "wof:parent_id":1108737183,
     "wof:placetype":"locality",

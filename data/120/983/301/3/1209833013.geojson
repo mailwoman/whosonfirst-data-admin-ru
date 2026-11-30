@@ -26,6 +26,12 @@
     "lbl:bbox":"36.22421,53.73052,36.26421,53.77052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551026484201: \"2193df98-dda6-4fef-bcb7-a6d69e7fe044\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820343
+        "gn:id":820343,
+        "ovtr:id":"2193df98-dda6-4fef-bcb7-a6d69e7fe044"
     },
     "wof:country":"RU",
     "wof:geomhash":"5e2860134cd310d408e8ba80f54bc121",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209833013,
-    "wof:lastmodified":1566623600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Alopovo",
     "wof:parent_id":1108732929,
     "wof:placetype":"locality",

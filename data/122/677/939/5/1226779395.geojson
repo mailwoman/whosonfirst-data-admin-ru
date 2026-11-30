@@ -26,6 +26,12 @@
     "lbl:bbox":"41.67976,54.17908,41.71976,54.21908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047661668027: \"428aa215-a85f-4834-b042-cb227460bb8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":579361
+        "gn:id":579361,
+        "ovtr:id":"428aa215-a85f-4834-b042-cb227460bb8a"
     },
     "wof:country":"RU",
     "wof:geomhash":"f8ecbae1eb8a29d566fdea150eccdc08",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226779395,
-    "wof:lastmodified":1566636212,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balushevo",
     "wof:parent_id":1108736491,
     "wof:placetype":"locality",

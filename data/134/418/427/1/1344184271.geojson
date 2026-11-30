@@ -26,6 +26,12 @@
     "lbl:bbox":"35.84726,53.47514,35.88726,53.51514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795199946861: \"dbbe9553-8853-4374-9d9a-9875ec6a707d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816636
+        "gn:id":816636,
+        "ovtr:id":"dbbe9553-8853-4374-9d9a-9875ec6a707d"
     },
     "wof:country":"RU",
     "wof:geomhash":"3591bac7f7aba92a0b2824800e4a1ce5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344184271,
-    "wof:lastmodified":1566617996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voskresenskiy",
     "wof:parent_id":1108733089,
     "wof:placetype":"locality",

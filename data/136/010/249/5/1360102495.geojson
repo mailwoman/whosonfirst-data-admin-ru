@@ -26,6 +26,12 @@
     "lbl:bbox":"39.02908,56.23948,39.06908,56.27948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8526176522411: \"d4682606-90f7-4e7a-a5c9-e12fd0f6abd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7077527
+        "gn:id":7077527,
+        "ovtr:id":"d4682606-90f7-4e7a-a5c9-e12fd0f6abd0"
     },
     "wof:country":"RU",
     "wof:geomhash":"05d447434fcff6a7dfb921a72c111fa4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360102495,
-    "wof:lastmodified":1566629630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikitino",
     "wof:parent_id":890480119,
     "wof:placetype":"locality",

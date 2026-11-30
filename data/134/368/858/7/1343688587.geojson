@@ -27,6 +27,12 @@
     "lbl:bbox":"35.95167,53.05056,35.99167,53.09056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659500746131: \"3bdbd596-213d-4153-b6db-ea8ff6e7e0e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":815488
+        "gn:id":815488,
+        "ovtr:id":"3bdbd596-213d-4153-b6db-ea8ff6e7e0e3"
     },
     "wof:country":"RU",
     "wof:geomhash":"ca53dba4d3ef4cda2d18270c15204298",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1343688587,
-    "wof:lastmodified":1566617489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yevdokimova",
     "wof:parent_id":890480091,
     "wof:placetype":"locality",

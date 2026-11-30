@@ -26,6 +26,12 @@
     "lbl:bbox":"28.02047,57.34557,28.06047,57.38557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136786588409: \"c6177832-74c2-4c4e-b63d-99152641cddc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7093777
+        "gn:id":7093777,
+        "ovtr:id":"c6177832-74c2-4c4e-b63d-99152641cddc"
     },
     "wof:country":"RU",
     "wof:geomhash":"a48b175925d223341ec5a89b04be94c3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293228013,
-    "wof:lastmodified":1566619837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ryzhnovo",
     "wof:parent_id":1108735753,
     "wof:placetype":"locality",

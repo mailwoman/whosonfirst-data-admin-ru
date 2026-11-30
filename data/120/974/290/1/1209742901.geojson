@@ -26,6 +26,12 @@
     "lbl:bbox":"35.92439,56.57789,35.96439,56.61789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446902532662: \"3e96ebbb-261c-4464-b348-eaa56bda9934\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":857409
+        "gn:id":857409,
+        "ovtr:id":"3e96ebbb-261c-4464-b348-eaa56bda9934"
     },
     "wof:country":"RU",
     "wof:geomhash":"e939a1f0113760110c4784e839caa887",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209742901,
-    "wof:lastmodified":1566624925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yamenskoye",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

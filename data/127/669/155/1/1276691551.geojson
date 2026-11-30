@@ -26,6 +26,12 @@
     "lbl:bbox":"35.71278,56.62037,35.75278,56.66037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616867312962: \"262345d3-72d7-46cc-ba7b-9ce46c3b0cd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":857277
+        "gn:id":857277,
+        "ovtr:id":"262345d3-72d7-46cc-ba7b-9ce46c3b0cd3"
     },
     "wof:country":"RU",
     "wof:geomhash":"864b89441082ca7a56d827b5a7c89168",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276691551,
-    "wof:lastmodified":1566621462,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaozer'ye",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

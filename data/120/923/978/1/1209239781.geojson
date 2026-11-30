@@ -26,6 +26,12 @@
     "lbl:bbox":"34.9145,52.3254,34.9545,52.3654",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661057772272: \"fb062d50-00b5-4bc5-bcca-629b4b1b7a70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":562135
+        "gn:id":562135,
+        "ovtr:id":"fb062d50-00b5-4bc5-bcca-629b4b1b7a70"
     },
     "wof:country":"RU",
     "wof:geomhash":"969c56f40ff60b5078f786a85bd74f79",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209239781,
-    "wof:lastmodified":1566623898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galitsyna-Kuznetsovka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

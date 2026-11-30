@@ -26,6 +26,12 @@
     "lbl:bbox":"36.55086,53.79381,36.59086,53.83381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188891795091: \"76fcd89b-34e7-43cd-b0c8-1091ab473f9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":582224
+        "gn:id":582224,
+        "ovtr:id":"76fcd89b-34e7-43cd-b0c8-1091ab473f9b"
     },
     "wof:country":"RU",
     "wof:geomhash":"fbcf895eda46846b069bc9879d355c92",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293227391,
-    "wof:lastmodified":1566619780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amutna",
     "wof:parent_id":1108735601,
     "wof:placetype":"locality",

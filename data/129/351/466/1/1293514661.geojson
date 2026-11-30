@@ -26,6 +26,12 @@
     "lbl:bbox":"36.42654,53.16099,36.46654,53.20099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8032054068209: \"7df71dda-39cd-4987-a2d8-8b5b9ce96732\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":541877
+        "gn:id":541877,
+        "ovtr:id":"7df71dda-39cd-4987-a2d8-8b5b9ce96732"
     },
     "wof:country":"RU",
     "wof:geomhash":"36c3e54adce7e3454b841c17da93544c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293514661,
-    "wof:lastmodified":1566620243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyy",
     "wof:parent_id":1108735081,
     "wof:placetype":"locality",

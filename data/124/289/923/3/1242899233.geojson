@@ -26,6 +26,12 @@
     "lbl:bbox":"34.14541,60.30542,34.18541,60.34542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441461508021: \"73163057-2504-4a96-809b-76bde7215f65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":473917
+        "gn:id":473917,
+        "ovtr:id":"73163057-2504-4a96-809b-76bde7215f65"
     },
     "wof:country":"RU",
     "wof:geomhash":"b57612fa04428b01e515f3d1199841fb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242899233,
-    "wof:lastmodified":1566631576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vetkhoye Selo",
     "wof:parent_id":1108735431,
     "wof:placetype":"locality",

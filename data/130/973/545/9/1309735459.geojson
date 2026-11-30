@@ -26,6 +26,12 @@
     "lbl:bbox":"37.7542,57.1811,37.7942,57.2211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775481120208: \"b8237a56-1709-4305-aeed-d03da1180029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7586598
+        "gn:id":7586598,
+        "ovtr:id":"b8237a56-1709-4305-aeed-d03da1180029"
     },
     "wof:country":"RU",
     "wof:geomhash":"2a64239c05b2b00178731dbcc4df6bcc",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309735459,
-    "wof:lastmodified":1566630312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Il'itsyno",
     "wof:parent_id":1108734207,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.86492,57.17125,40.90492,57.21125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732841933131: \"dbf490a5-dfb6-43b4-911c-37d0724c573d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":530362
+        "gn:id":530362,
+        "ovtr:id":"dbf490a5-dfb6-43b4-911c-37d0724c573d"
     },
     "wof:country":"RU",
     "wof:geomhash":"117d0b594523d2826bd30b02559fe1a8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260149523,
-    "wof:lastmodified":1566626058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maluyevo",
     "wof:parent_id":1108733543,
     "wof:placetype":"locality",

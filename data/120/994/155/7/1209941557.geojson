@@ -26,6 +26,12 @@
     "lbl:bbox":"43.61137,54.68412,43.65137,54.72412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287546548489: \"f436f8fe-7693-4da9-9975-2d2af53f74d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659137
+        "gn:id":6659137,
+        "ovtr:id":"f436f8fe-7693-4da9-9975-2d2af53f74d4"
     },
     "wof:country":"RU",
     "wof:geomhash":"6b7f17482f4bee5ce120286e01a2ff6e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209941557,
-    "wof:lastmodified":1566624503,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyye Shaly",
     "wof:parent_id":1108733475,
     "wof:placetype":"locality",

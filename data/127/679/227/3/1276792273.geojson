@@ -26,6 +26,12 @@
     "lbl:bbox":"39.3058,55.675,39.3458,55.715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280714034200: \"f5540f11-ea75-4224-b5c4-d135e04a035a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":559016
+        "gn:id":559016,
+        "ovtr:id":"f5540f11-ea75-4224-b5c4-d135e04a035a"
     },
     "wof:country":"RU",
     "wof:geomhash":"887c1c1d6dd6d2569ae509ac9c1c37dd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276792273,
-    "wof:lastmodified":1566622461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grebchikha",
     "wof:parent_id":890483457,
     "wof:placetype":"locality",

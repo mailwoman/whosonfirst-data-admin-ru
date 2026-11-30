@@ -26,6 +26,12 @@
     "lbl:bbox":"36.21632,51.24982,36.25632,51.28982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256574727954: \"b2cb998e-58ad-49f7-9d6b-4727497f9712\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6748234
+        "gn:id":6748234,
+        "ovtr:id":"b2cb998e-58ad-49f7-9d6b-4727497f9712"
     },
     "wof:country":"RU",
     "wof:geomhash":"12a513f5174ba0d418824a5ee0f59ed4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326758225,
-    "wof:lastmodified":1566613187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasechnyy",
     "wof:parent_id":1108735589,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.60558,59.45494,39.64558,59.49494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644005322757: \"ac2a7c40-42d3-447a-b24c-4b215f1250a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495813
+        "gn:id":7495813,
+        "ovtr:id":"ac2a7c40-42d3-447a-b24c-4b215f1250a3"
     },
     "wof:country":"RU",
     "wof:geomhash":"5ffa7a7650a859618ab14839e29230c6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276461121,
-    "wof:lastmodified":1566622429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Obrasovo",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

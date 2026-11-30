@@ -26,6 +26,12 @@
     "lbl:bbox":"39.76515,50.54461,39.80515,50.58461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991812927602: \"9910ed04-6537-4e6f-bc5f-fc3f9b737df2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":798241
+        "gn:id":798241,
+        "ovtr:id":"9910ed04-6537-4e6f-bc5f-fc3f9b737df2"
     },
     "wof:country":"RU",
     "wof:geomhash":"35a52bf73da897ff7060501319aa1be5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226673141,
-    "wof:lastmodified":1566635271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirokiy",
     "wof:parent_id":1108735903,
     "wof:placetype":"locality",

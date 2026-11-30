@@ -26,6 +26,12 @@
     "lbl:bbox":"32.51574,53.09167,32.55574,53.13167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335299346503: \"247405e0-4ae4-4bd6-b981-6d7bf176ed69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814206
+        "gn:id":814206,
+        "ovtr:id":"247405e0-4ae4-4bd6-b981-6d7bf176ed69"
     },
     "wof:country":"RU",
     "wof:geomhash":"183680aa1730bca04faf96d0e925da51",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226728139,
-    "wof:lastmodified":1566634622,
+    "wof:lastmodified":1796066469,
     "wof:name":"V'yunnoye",
     "wof:parent_id":1108736845,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.54039,56.59192,42.58039,56.63192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8173844046409: \"cba5247e-bc44-4f5d-bb8b-49da6437b7d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610168
+        "gn:id":6610168,
+        "ovtr:id":"cba5247e-bc44-4f5d-bb8b-49da6437b7d2"
     },
     "wof:country":"RU",
     "wof:geomhash":"f3614fa7550bce4fed1409e0bdbd8f72",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293558249,
-    "wof:lastmodified":1566619005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khaneyevka",
     "wof:parent_id":1108735827,
     "wof:placetype":"locality",

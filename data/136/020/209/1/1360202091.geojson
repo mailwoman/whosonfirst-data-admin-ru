@@ -26,6 +26,12 @@
     "lbl:bbox":"28.47581,57.15982,28.51581,57.19982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529446128558: \"838c1bec-0dac-4a1f-808e-d6a8a90a7c6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7094105
+        "gn:id":7094105,
+        "ovtr:id":"838c1bec-0dac-4a1f-808e-d6a8a90a7c6a"
     },
     "wof:country":"RU",
     "wof:geomhash":"e13b65a1cd8fcd3cda0ee34f745cd1cd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360202091,
-    "wof:lastmodified":1566629435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Priyezzhivo",
     "wof:parent_id":1108735729,
     "wof:placetype":"locality",

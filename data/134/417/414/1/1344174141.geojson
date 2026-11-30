@@ -26,6 +26,12 @@
     "lbl:bbox":"41.40139,56.19694,41.44139,56.23694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512062050694: \"db1172f2-203c-4f8a-8be8-45af480393ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6422253
+        "gn:id":6422253,
+        "ovtr:id":"db1172f2-203c-4f8a-8be8-45af480393ca"
     },
     "wof:country":"RU",
     "wof:geomhash":"ede9749831f3ee232cb4b0490c499faf",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1344174141,
-    "wof:lastmodified":1636497018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alekseyevka",
     "wof:parent_id":890479257,
     "wof:placetype":"locality",

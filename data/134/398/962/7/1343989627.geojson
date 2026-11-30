@@ -26,6 +26,12 @@
     "lbl:bbox":"53.31785,56.24753,53.35785,56.28753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805553293301: \"656da83e-b58d-4b28-a8db-141fdb81d104\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676611
+        "gn:id":6676611,
+        "ovtr:id":"656da83e-b58d-4b28-a8db-141fdb81d104"
     },
     "wof:country":"RU",
     "wof:geomhash":"c57b2cfb580038d7217aa8efdb2e3533",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343989627,
-    "wof:lastmodified":1566615834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dubrovskiy",
     "wof:parent_id":1108734409,
     "wof:placetype":"locality",

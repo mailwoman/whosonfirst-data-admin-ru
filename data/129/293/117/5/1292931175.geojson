@@ -26,6 +26,12 @@
     "lbl:bbox":"38.6013,57.216,38.6413,57.256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253420380724: \"cc69ac5f-ab15-4055-88b4-6270e3c21ad4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588241
+        "gn:id":7588241,
+        "ovtr:id":"cc69ac5f-ab15-4055-88b4-6270e3c21ad4"
     },
     "wof:country":"RU",
     "wof:geomhash":"7bb87a30a172ec2fdeb72bc1b37b8caa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1292931175,
-    "wof:lastmodified":1566619210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brovtsyno",
     "wof:parent_id":890484379,
     "wof:placetype":"locality",

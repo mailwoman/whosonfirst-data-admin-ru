@@ -26,6 +26,12 @@
     "lbl:bbox":"33.13274,59.04016,33.17274,59.08016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781779008208: \"2642c974-ce08-47d4-be2c-59f6bd257a60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -153,7 +159,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573839
+        "gn:id":573839,
+        "ovtr:id":"2642c974-ce08-47d4-be2c-59f6bd257a60"
     },
     "wof:country":"RU",
     "wof:geomhash":"b4591b10f5fb64c61d1fb0aa5613fd91",
@@ -168,7 +175,7 @@
         }
     ],
     "wof:id":1293714745,
-    "wof:lastmodified":1636497049,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bor",
     "wof:parent_id":1108734969,
     "wof:placetype":"locality",

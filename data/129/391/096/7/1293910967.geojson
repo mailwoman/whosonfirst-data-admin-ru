@@ -26,6 +26,12 @@
     "lbl:bbox":"37.47285,54.48802,37.51285,54.52802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8816694433210: \"01c0e5a9-2502-4687-a6d8-eeea4a858597\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475419
+        "gn:id":475419,
+        "ovtr:id":"01c0e5a9-2502-4687-a6d8-eeea4a858597"
     },
     "wof:country":"RU",
     "wof:geomhash":"fafe44751e3ca525f6455ad7e680a833",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293910967,
-    "wof:lastmodified":1566618740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Apasovo",
     "wof:parent_id":890487357,
     "wof:placetype":"locality",

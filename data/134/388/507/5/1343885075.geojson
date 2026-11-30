@@ -26,6 +26,12 @@
     "lbl:bbox":"36.27194,51.85806,36.31194,51.89806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8453953978353: \"ebadda05-056e-4667-9da7-b5935e9741ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472511
+        "gn:id":472511,
+        "ovtr:id":"ebadda05-056e-4667-9da7-b5935e9741ab"
     },
     "wof:country":"RU",
     "wof:geomhash":"c8bbb60b122bed40c5d3e04836afb432",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343885075,
-    "wof:lastmodified":1566618458,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volobuyevo",
     "wof:parent_id":890483701,
     "wof:placetype":"locality",

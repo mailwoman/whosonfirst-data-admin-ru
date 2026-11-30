@@ -26,6 +26,12 @@
     "lbl:bbox":"52.15133,56.79921,52.19133,56.83921",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631694111619: \"9d8cdb85-0c49-4030-af59-44ef8f77ed58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":461817
+        "gn:id":461817,
+        "ovtr:id":"9d8cdb85-0c49-4030-af59-44ef8f77ed58"
     },
     "wof:country":"RU",
     "wof:geomhash":"d1cf25c950d0ee8fa378b7e1cb48a24e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242609761,
-    "wof:lastmodified":1566631821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamennyy Klyuch",
     "wof:parent_id":1108737309,
     "wof:placetype":"locality",

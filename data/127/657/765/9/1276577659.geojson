@@ -26,6 +26,12 @@
     "lbl:bbox":"40.52913,57.94258,40.56913,57.98258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8453407334831: \"01449b3d-bda3-4a80-9efb-079147603cc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641187
+        "gn:id":6641187,
+        "ovtr:id":"01449b3d-bda3-4a80-9efb-079147603cc6"
     },
     "wof:country":"RU",
     "wof:geomhash":"63411ecb7b55a62b699c266e42d66c24",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276577659,
-    "wof:lastmodified":1566621803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shilovskoye",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

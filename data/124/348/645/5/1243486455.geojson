@@ -26,6 +26,12 @@
     "lbl:bbox":"55.14531,51.36917,55.18531,51.40917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109852095949: \"98e9154b-54c1-4d0d-855c-26ae67c77aff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":580641
+        "gn:id":580641,
+        "ovtr:id":"98e9154b-54c1-4d0d-855c-26ae67c77aff"
     },
     "wof:country":"RU",
     "wof:geomhash":"8a605aab7e60c0e4e46d727d753b2526",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243486455,
-    "wof:lastmodified":1566631956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashchibutak",
     "wof:parent_id":1108736683,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"43.02262,53.41139,43.06262,53.45139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403328900762: \"30c21d56-4e9c-489f-9a94-a551f85149e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822421
+        "gn:id":822421,
+        "ovtr:id":"30c21d56-4e9c-489f-9a94-a551f85149e8"
     },
     "wof:country":"RU",
     "wof:geomhash":"cf0f12985db3a40a3e9e80c52fb19767",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259515375,
-    "wof:lastmodified":1566634267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Russko-Nikol'skoye",
     "wof:parent_id":1108735747,
     "wof:placetype":"locality",

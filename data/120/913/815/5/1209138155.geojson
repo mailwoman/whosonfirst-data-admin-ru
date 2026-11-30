@@ -26,6 +26,12 @@
     "lbl:bbox":"37.23455,55.01043,37.27455,55.05043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171612171959: \"a419bb65-6ebf-4b65-9df7-0e4265e3a15d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475281
+        "gn:id":475281,
+        "ovtr:id":"a419bb65-6ebf-4b65-9df7-0e4265e3a15d"
     },
     "wof:country":"RU",
     "wof:geomhash":"63b46006d86a273ecca9e5251f79407f",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209138155,
-    "wof:lastmodified":1566624108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Shakhlovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

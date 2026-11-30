@@ -26,6 +26,12 @@
     "lbl:bbox":"28.4109,59.19663,28.4509,59.23663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553854911973: \"6f324bca-96f5-49a1-96cf-808013e46d89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8642849
+        "gn:id":8642849,
+        "ovtr:id":"6f324bca-96f5-49a1-96cf-808013e46d89"
     },
     "wof:country":"RU",
     "wof:geomhash":"2dce96650ed862e8a080b8a78a695d43",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209742643,
-    "wof:lastmodified":1566624924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chernovskoye",
     "wof:parent_id":1108736641,
     "wof:placetype":"locality",

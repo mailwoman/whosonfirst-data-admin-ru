@@ -26,6 +26,12 @@
     "lbl:bbox":"36.94152,53.71639,36.98152,53.75639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845535593508: \"1ece08c4-7d8d-4cc2-b10f-6c2f907024b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":521714
+        "gn:id":521714,
+        "ovtr:id":"1ece08c4-7d8d-4cc2-b10f-6c2f907024b2"
     },
     "wof:country":"RU",
     "wof:geomhash":"a36bc06930b48b1a5b58d5ab8b5de908",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209542765,
-    "wof:lastmodified":1566623231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikol'skiy-Kukuy",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

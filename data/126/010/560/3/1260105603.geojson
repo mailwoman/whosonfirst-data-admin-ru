@@ -26,6 +26,12 @@
     "lbl:bbox":"42.05065,56.23274,42.09065,56.27274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799908380578: \"b4eb794b-2f77-45ed-a2b4-f6d7b9016e75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":574121
+        "gn:id":574121,
+        "ovtr:id":"b4eb794b-2f77-45ed-a2b4-f6d7b9016e75"
     },
     "wof:country":"RU",
     "wof:geomhash":"4d07804598a68edc8a526001ae2117ec",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260105603,
-    "wof:lastmodified":1566626565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Lipki",
     "wof:parent_id":1108737505,
     "wof:placetype":"locality",

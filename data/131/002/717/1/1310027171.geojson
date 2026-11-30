@@ -26,6 +26,12 @@
     "lbl:bbox":"40.2211,61.8523,40.2611,61.8923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372410435814: \"002e4809-8845-4a01-9cb1-69c670eaf362\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8311425
+        "gn:id":8311425,
+        "ovtr:id":"002e4809-8845-4a01-9cb1-69c670eaf362"
     },
     "wof:country":"RU",
     "wof:geomhash":"25587c0f205cf21de54a87df561ba3ed",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310027171,
-    "wof:lastmodified":1566628934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shchipakhovskiy",
     "wof:parent_id":1108735405,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.54284,50.0085,39.58284,50.0485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666749267749: \"debb4ccf-db06-403e-b8fc-133b1005160e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":798093
+        "gn:id":798093,
+        "ovtr:id":"debb4ccf-db06-403e-b8fc-133b1005160e"
     },
     "wof:country":"RU",
     "wof:geomhash":"9e01fbe78a89865576e4041cdcf5c011",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209847451,
-    "wof:lastmodified":1566623722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pereshchepnoy",
     "wof:parent_id":1108736309,
     "wof:placetype":"locality",

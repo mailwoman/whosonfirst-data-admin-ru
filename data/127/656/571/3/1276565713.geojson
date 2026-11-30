@@ -26,6 +26,12 @@
     "lbl:bbox":"42.99004,52.52286,43.03004,52.56286",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853382911585: \"fe710e09-857c-453f-8098-aaa168052e4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":532468
+        "gn:id":532468,
+        "ovtr:id":"fe710e09-857c-453f-8098-aaa168052e4b"
     },
     "wof:country":"RU",
     "wof:geomhash":"c25348b42a86c9f29068055abe0938b5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276565713,
-    "wof:lastmodified":1566621512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lyubychi",
     "wof:parent_id":1108737173,
     "wof:placetype":"locality",

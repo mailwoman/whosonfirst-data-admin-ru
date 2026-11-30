@@ -26,6 +26,12 @@
     "lbl:bbox":"101.3857,53.6855,101.4257,53.7255",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010290477215: \"5828c3b8-e195-434f-ab90-0b1b1b1bcde1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2013549
+        "gn:id":2013549,
+        "ovtr:id":"5828c3b8-e195-434f-ab90-0b1b1b1bcde1"
     },
     "wof:country":"RU",
     "wof:geomhash":"ef53026305686113824f3cbf7947032f",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1276844695,
-    "wof:lastmodified":1566622559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Shel'bey",
     "wof:parent_id":1108738241,
     "wof:placetype":"locality",

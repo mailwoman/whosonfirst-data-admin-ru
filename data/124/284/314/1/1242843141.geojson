@@ -26,6 +26,12 @@
     "lbl:bbox":"43.94056,43.60889,43.98056,43.64889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769025159790: \"895172bc-a406-4950-b452-aca8f3f161ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":505578
+        "gn:id":505578,
+        "ovtr:id":"895172bc-a406-4950-b452-aca8f3f161ef"
     },
     "wof:country":"RU",
     "wof:geomhash":"34d59364fa20b1009f5104b799034507",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242843141,
-    "wof:lastmodified":1566632525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pravoyrvanskiy",
     "wof:parent_id":1108735015,
     "wof:placetype":"locality",

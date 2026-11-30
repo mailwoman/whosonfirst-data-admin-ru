@@ -26,6 +26,12 @@
     "lbl:bbox":"38.09037,55.82185,38.13037,55.86185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389302370787: \"e08bddcb-0b70-4b45-8985-0508718543f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":525447
+        "gn:id":525447,
+        "ovtr:id":"e08bddcb-0b70-4b45-8985-0508718543f9"
     },
     "wof:country":"RU",
     "wof:geomhash":"aaa31aec6efcae14400a54ef0d7e7994",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260210817,
-    "wof:lastmodified":1566626703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monaseyevo",
     "wof:parent_id":1108736571,
     "wof:placetype":"locality",

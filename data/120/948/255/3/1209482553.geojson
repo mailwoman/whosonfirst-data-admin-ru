@@ -26,6 +26,12 @@
     "lbl:bbox":"36.46459,55.02854,36.50459,55.06854",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689937971854: \"6470844d-4772-4de6-ad7b-bb037a52511e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816281
+        "gn:id":816281,
+        "ovtr:id":"6470844d-4772-4de6-ad7b-bb037a52511e"
     },
     "wof:country":"RU",
     "wof:geomhash":"dfe76211403c90ec088796a9bdb14a05",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209482553,
-    "wof:lastmodified":1566623585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skiporovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

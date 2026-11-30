@@ -26,6 +26,12 @@
     "lbl:bbox":"35.76237,55.96292,35.80237,56.00292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156079562339: \"9436b688-f458-482c-9d4d-4a13d5a7f4b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814098
+        "gn:id":814098,
+        "ovtr:id":"9436b688-f458-482c-9d4d-4a13d5a7f4b9"
     },
     "wof:country":"RU",
     "wof:geomhash":"58e0d297615fb99683b6e067cab57ec8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242594831,
-    "wof:lastmodified":1566631712,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shibanovo",
     "wof:parent_id":890486787,
     "wof:placetype":"locality",

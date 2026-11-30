@@ -26,6 +26,12 @@
     "lbl:bbox":"38.84805,56.86683,38.88805,56.90683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027278325719: \"2f791e3f-5263-4dd5-b757-6b9b233f9bcc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481599
+        "gn:id":481599,
+        "ovtr:id":"2f791e3f-5263-4dd5-b757-6b9b233f9bcc"
     },
     "wof:country":"RU",
     "wof:geomhash":"a47b9070754564db320147d58fb32dcc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259510797,
-    "wof:lastmodified":1566634229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troitskaya Sloboda",
     "wof:parent_id":1108735423,
     "wof:placetype":"locality",

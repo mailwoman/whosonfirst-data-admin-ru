@@ -26,6 +26,12 @@
     "lbl:bbox":"58.74794,56.2531,58.78794,56.2931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206337200094: \"db46791c-4e30-4719-b894-f3d2dca2fc12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475153
+        "gn:id":475153,
+        "ovtr:id":"db46791c-4e30-4719-b894-f3d2dca2fc12"
     },
     "wof:country":"RU",
     "wof:geomhash":"b752d9dd08a738a372d162459236b030",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243481991,
-    "wof:lastmodified":1566631991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Arti",
     "wof:parent_id":1108732789,
     "wof:placetype":"locality",

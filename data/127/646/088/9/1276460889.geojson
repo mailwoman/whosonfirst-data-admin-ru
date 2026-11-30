@@ -26,6 +26,12 @@
     "lbl:bbox":"113.85857,51.37513,113.89857,51.41513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905199934295: \"5f9d6784-ae44-44cb-8ae4-2d2c24cefe60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502803
+        "gn:id":7502803,
+        "ovtr:id":"5f9d6784-ae44-44cb-8ae4-2d2c24cefe60"
     },
     "wof:country":"RU",
     "wof:geomhash":"23fc33bada312770d845bd1584db91e8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276460889,
-    "wof:lastmodified":1566622427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shara-Gorkhon",
     "wof:parent_id":1108734289,
     "wof:placetype":"locality",

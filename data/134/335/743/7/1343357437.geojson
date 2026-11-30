@@ -26,6 +26,12 @@
     "lbl:bbox":"128.65686,50.23711,128.69686,50.27711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562439388928: \"4401eae0-87e7-4eae-8f9c-ae8396b646fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641341
+        "gn:id":6641341,
+        "ovtr:id":"4401eae0-87e7-4eae-8f9c-ae8396b646fb"
     },
     "wof:country":"RU",
     "wof:geomhash":"de13d12ea73dbe077fe97761ed913e5f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343357437,
-    "wof:lastmodified":1566617577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mukhinskiy",
     "wof:parent_id":1108735617,
     "wof:placetype":"locality",

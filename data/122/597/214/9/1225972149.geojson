@@ -26,6 +26,12 @@
     "lbl:bbox":"45.24119,55.10886,45.28119,55.14886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146139638159: \"54ef1574-db9a-45b9-abc9-fe0de647d270\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488520
+        "gn:id":488520,
+        "ovtr:id":"54ef1574-db9a-45b9-abc9-fe0de647d270"
     },
     "wof:country":"RU",
     "wof:geomhash":"cb913c2343ee20be3c7ed145c32d12d1",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1225972149,
-    "wof:lastmodified":1566635790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Almatovo",
     "wof:parent_id":1108733059,
     "wof:placetype":"locality",

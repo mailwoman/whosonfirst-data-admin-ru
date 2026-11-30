@@ -26,6 +26,12 @@
     "lbl:bbox":"54.3036,59.0803,54.3436,59.1203",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893661087650: \"bb18e48c-f798-48ed-aa01-a69b51538363\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":827436
+        "gn:id":827436,
+        "ovtr:id":"bb18e48c-f798-48ed-aa01-a69b51538363"
     },
     "wof:country":"RU",
     "wof:geomhash":"a985c5aa9b394aa071601b78f954585b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226177389,
-    "wof:lastmodified":1566634673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiprushova",
     "wof:parent_id":1108734769,
     "wof:placetype":"locality",

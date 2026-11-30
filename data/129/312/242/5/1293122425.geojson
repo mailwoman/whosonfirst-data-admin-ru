@@ -26,6 +26,12 @@
     "lbl:bbox":"41.17627,62.77666,41.21627,62.81666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489902335169: \"fb2efe97-11a5-43f6-bd44-ce7d0317cb3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573635
+        "gn:id":573635,
+        "ovtr:id":"fb2efe97-11a5-43f6-bd44-ce7d0317cb3b"
     },
     "wof:country":"RU",
     "wof:geomhash":"67d0182c38dad0efe0c4ea8d3edbecf9",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293122425,
-    "wof:lastmodified":1566619477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grishino",
     "wof:parent_id":1108735889,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.7157,58.3101,28.7557,58.3501",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861463020517: \"0d56fb4c-0cdc-403d-8d07-3a0bb7b576f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7611203
+        "gn:id":7611203,
+        "ovtr:id":"0d56fb4c-0cdc-403d-8d07-3a0bb7b576f1"
     },
     "wof:country":"RU",
     "wof:geomhash":"458c8b32bd09397f5d772405c1920434",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259710831,
-    "wof:lastmodified":1566633847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sofronova Gora",
     "wof:parent_id":1108735447,
     "wof:placetype":"locality",

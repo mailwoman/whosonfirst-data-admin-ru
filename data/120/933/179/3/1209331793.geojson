@@ -26,6 +26,12 @@
     "lbl:bbox":"43.8855,54.69556,43.9255,54.73556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478605029461: \"42fcba3a-3a42-42c6-a254-55ac42446e26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659144
+        "gn:id":6659144,
+        "ovtr:id":"42fcba3a-3a42-42c6-a254-55ac42446e26"
     },
     "wof:country":"RU",
     "wof:geomhash":"8c2c04e4909fa669a11f503a69af5d59",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209331793,
-    "wof:lastmodified":1566624741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Budayevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

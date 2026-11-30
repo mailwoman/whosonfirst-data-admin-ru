@@ -26,6 +26,12 @@
     "lbl:bbox":"52.0742,53.7819,52.1142,53.8219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8692579321608: \"7cfa03de-3fb7-4a77-b044-b0c030443bf0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7496590
+        "gn:id":7496590,
+        "ovtr:id":"7cfa03de-3fb7-4a77-b044-b0c030443bf0"
     },
     "wof:country":"RU",
     "wof:geomhash":"f8b375cdf43945191c42157c31d7c303",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360320197,
-    "wof:lastmodified":1566629793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novomochaleyevka",
     "wof:parent_id":1108735915,
     "wof:placetype":"locality",

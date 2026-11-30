@@ -26,6 +26,12 @@
     "lbl:bbox":"31.78,59.88,31.82,59.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065179569394: \"15d175e4-af8e-4baf-8b07-f283847f2bc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":511705
+        "gn:id":511705,
+        "ovtr:id":"15d175e4-af8e-4baf-8b07-f283847f2bc4"
     },
     "wof:country":"RU",
     "wof:geomhash":"2b4d15ab819837b43048a565fb4bb6be",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209341697,
-    "wof:lastmodified":1566624626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pel'chala",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

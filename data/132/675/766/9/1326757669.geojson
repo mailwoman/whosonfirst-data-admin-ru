@@ -26,6 +26,12 @@
     "lbl:bbox":"31.78161,57.94228,31.82161,57.98228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360263482318: \"7c080597-c3d3-4689-ad56-37583506f38e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":530109
+        "gn:id":530109,
+        "ovtr:id":"7c080597-c3d3-4689-ad56-37583506f38e"
     },
     "wof:country":"RU",
     "wof:geomhash":"64badc2b57dc54a78701c3daac525415",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326757669,
-    "wof:lastmodified":1566613183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Lovositsy",
     "wof:parent_id":1108735769,
     "wof:placetype":"locality",

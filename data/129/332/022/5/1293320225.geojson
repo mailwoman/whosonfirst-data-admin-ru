@@ -26,6 +26,12 @@
     "lbl:bbox":"35.72567,52.9698,35.76567,53.0098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582523850923: \"5c66d1d1-9404-479f-a26b-40b575d5ba4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":482643
+        "gn:id":482643,
+        "ovtr:id":"5c66d1d1-9404-479f-a26b-40b575d5ba4f"
     },
     "wof:country":"RU",
     "wof:geomhash":"01c5578bcd619a9b4a3a85e3e7eec608",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293320225,
-    "wof:lastmodified":1566620087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Titovo-Matyko",
     "wof:parent_id":1108737185,
     "wof:placetype":"locality",

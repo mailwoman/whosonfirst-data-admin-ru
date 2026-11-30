@@ -26,6 +26,12 @@
     "lbl:bbox":"45.36411,50.11419,45.40411,50.15419",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8884516765133: \"95ab3da9-e69b-4a2e-b98b-08a9d2c9dcd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":482034
+        "gn:id":482034,
+        "ovtr:id":"95ab3da9-e69b-4a2e-b98b-08a9d2c9dcd2"
     },
     "wof:country":"RU",
     "wof:geomhash":"c39b68e9ac3149085d8328551fd9f4f1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293240921,
-    "wof:lastmodified":1566619403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toropovka",
     "wof:parent_id":890483523,
     "wof:placetype":"locality",

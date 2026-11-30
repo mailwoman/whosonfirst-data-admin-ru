@@ -26,6 +26,12 @@
     "lbl:bbox":"48.81664,58.38709,48.85664,58.42709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328626241209: \"69fe3fb5-f88b-4d64-87d6-3ff61fe01e83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6311522
+        "gn:id":6311522,
+        "ovtr:id":"69fe3fb5-f88b-4d64-87d6-3ff61fe01e83"
     },
     "wof:country":"RU",
     "wof:geomhash":"100f64a8dc6f9ee606ecbb8f30693696",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226396527,
-    "wof:lastmodified":1566636520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Savvichi",
     "wof:parent_id":890478851,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.85568,56.72715,33.89568,56.76715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362119570809: \"9d61892f-0e37-4ae2-9c49-6a9f0d3e348b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":823010
+        "gn:id":823010,
+        "ovtr:id":"9d61892f-0e37-4ae2-9c49-6a9f0d3e348b"
     },
     "wof:country":"RU",
     "wof:geomhash":"03ccc4dcbb2eb2c80a10a4537246a77b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310232151,
-    "wof:lastmodified":1566627532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zazhigino",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

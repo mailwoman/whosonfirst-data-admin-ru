@@ -26,6 +26,12 @@
     "lbl:bbox":"51.69529,56.20755,51.73529,56.24755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014217826356: \"10b1f776-8658-4f1a-b18f-0faa104038b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475193
+        "gn:id":475193,
+        "ovtr:id":"10b1f776-8658-4f1a-b18f-0faa104038b5"
     },
     "wof:country":"RU",
     "wof:geomhash":"5c0c08460214e6113d656154196898db",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1260319007,
-    "wof:lastmodified":1566626215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Bemyzh",
     "wof:parent_id":1108734477,
     "wof:placetype":"locality",

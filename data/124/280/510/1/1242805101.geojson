@@ -26,6 +26,12 @@
     "lbl:bbox":"37.3932,57.5438,37.4332,57.5838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172179536118: \"b446069a-04f0-4e5a-b6a8-ba8dce476fa8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7585968
+        "gn:id":7585968,
+        "ovtr:id":"b446069a-04f0-4e5a-b6a8-ba8dce476fa8"
     },
     "wof:country":"RU",
     "wof:geomhash":"12ff1eae612eea6f705fcb2af87b2141",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242805101,
-    "wof:lastmodified":1566631481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tryastsyno",
     "wof:parent_id":1108734321,
     "wof:placetype":"locality",

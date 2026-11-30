@@ -26,6 +26,12 @@
     "lbl:bbox":"34.79186,55.53325,34.83186,55.57325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8707091632351: \"51581d34-5adb-4df7-a1bb-c0059db4cefc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812744
+        "gn:id":812744,
+        "ovtr:id":"51581d34-5adb-4df7-a1bb-c0059db4cefc"
     },
     "wof:country":"RU",
     "wof:geomhash":"03475b78ec0901f1bd9117a019ff88c6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243199305,
-    "wof:lastmodified":1566633185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novinskoye",
     "wof:parent_id":890483073,
     "wof:placetype":"locality",

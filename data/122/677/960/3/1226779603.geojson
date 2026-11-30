@@ -26,6 +26,12 @@
     "lbl:bbox":"33.48652,56.9676,33.52652,57.0076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726380621305: \"a007066b-e04b-45bd-ba55-2b3f267c5391\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":823369
+        "gn:id":823369,
+        "ovtr:id":"a007066b-e04b-45bd-ba55-2b3f267c5391"
     },
     "wof:country":"RU",
     "wof:geomhash":"75c197bb12e8378249051662fea02077",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226779603,
-    "wof:lastmodified":1566636259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhneye Golenkovo",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

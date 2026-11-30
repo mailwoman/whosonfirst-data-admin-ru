@@ -26,6 +26,12 @@
     "lbl:bbox":"31.47667,54.18136,31.51667,54.22136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218347857057: \"1b251a8f-06ff-4fbc-b68f-c3a7508fccfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":531977
+        "gn:id":531977,
+        "ovtr:id":"1b251a8f-06ff-4fbc-b68f-c3a7508fccfa"
     },
     "wof:country":"RU",
     "wof:geomhash":"6de13f29283380525af5f604163f2272",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259500991,
-    "wof:lastmodified":1566633965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maksayevo",
     "wof:parent_id":1108735189,
     "wof:placetype":"locality",

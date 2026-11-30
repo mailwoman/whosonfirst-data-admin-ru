@@ -26,6 +26,12 @@
     "lbl:bbox":"35.11046,56.60685,35.15046,56.64685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507503791457: \"43c240a2-c688-4ff4-ad21-c080973c3340\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659955
+        "gn:id":6659955,
+        "ovtr:id":"43c240a2-c688-4ff4-ad21-c080973c3340"
     },
     "wof:country":"RU",
     "wof:geomhash":"5f356c0cc242d162e74f403dfa1f3363",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310140947,
-    "wof:lastmodified":1566627770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ushakovskiye Gorki",
     "wof:parent_id":1108736787,
     "wof:placetype":"locality",

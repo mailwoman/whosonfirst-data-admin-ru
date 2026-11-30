@@ -26,6 +26,12 @@
     "lbl:bbox":"58.33798,56.57267,58.37798,56.61267",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147995182357: \"cbbd4c19-2eb4-49b6-829c-9a50c5102b94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467606
+        "gn:id":467606,
+        "ovtr:id":"cbbd4c19-2eb4-49b6-829c-9a50c5102b94"
     },
     "wof:country":"RU",
     "wof:geomhash":"f0d4da90fcff6fec0ca750eb9520fb5a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327459169,
-    "wof:lastmodified":1566614774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yemanzel'ga",
     "wof:parent_id":1108732609,
     "wof:placetype":"locality",

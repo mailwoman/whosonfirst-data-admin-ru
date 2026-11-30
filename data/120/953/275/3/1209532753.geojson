@@ -26,6 +26,12 @@
     "lbl:bbox":"33.77528,58.37889,33.81528,58.41889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249535778509: \"e948ffc1-fb91-4eb7-83b6-eafa3c5b6025\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":508462
+        "gn:id":508462,
+        "ovtr:id":"e948ffc1-fb91-4eb7-83b6-eafa3c5b6025"
     },
     "wof:country":"RU",
     "wof:geomhash":"3ba8f5c966480563cdb64b615f6504e1",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209532753,
-    "wof:lastmodified":1566623266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podbor'ye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.8743,51.51453,36.9143,51.55453",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712821750289: \"7d8986b7-8c18-4684-b37f-ae46d2fe4a87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":807909
+        "gn:id":807909,
+        "ovtr:id":"7d8986b7-8c18-4684-b37f-ae46d2fe4a87"
     },
     "wof:country":"RU",
     "wof:geomhash":"61db578ebb5878647de7638702ec7d2b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293028567,
-    "wof:lastmodified":1566620385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yefrosimovka",
     "wof:parent_id":1108736695,
     "wof:placetype":"locality",

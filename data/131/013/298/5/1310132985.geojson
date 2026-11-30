@@ -26,6 +26,12 @@
     "lbl:bbox":"34.48396,54.9934,34.52396,55.0334",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983050905214: \"396eba9a-d77b-4e2b-8d05-8faee78999ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":810406
+        "gn:id":810406,
+        "ovtr:id":"396eba9a-d77b-4e2b-8d05-8faee78999ee"
     },
     "wof:country":"RU",
     "wof:geomhash":"76d76deb30cfc487f2a20c1af103f1cd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310132985,
-    "wof:lastmodified":1566627723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsineyevo",
     "wof:parent_id":1108737149,
     "wof:placetype":"locality",

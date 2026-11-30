@@ -26,6 +26,12 @@
     "lbl:bbox":"55.7045,58.5314,55.7445,58.5714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265707681836: \"89a739dd-07f8-4c4d-b2c7-22fd681fa69d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8249479
+        "gn:id":8249479,
+        "ovtr:id":"89a739dd-07f8-4c4d-b2c7-22fd681fa69d"
     },
     "wof:country":"RU",
     "wof:geomhash":"175abdbbf468915af29579b95ce6f5fe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293028653,
-    "wof:lastmodified":1566620416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bachiny",
     "wof:parent_id":1108733981,
     "wof:placetype":"locality",

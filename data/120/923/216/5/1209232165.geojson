@@ -26,6 +26,12 @@
     "lbl:bbox":"33.04341,58.82559,33.08341,58.86559",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199636331355: \"9e1622fd-1335-443b-af9e-2c755bf242e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":520867
+        "gn:id":520867,
+        "ovtr:id":"9e1622fd-1335-443b-af9e-2c755bf242e4"
     },
     "wof:country":"RU",
     "wof:geomhash":"0560b6dc2d4db6cf9642869d5eb54bd7",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209232165,
-    "wof:lastmodified":1566623884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selishche",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.1705,54.61442,36.2105,54.65442",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493319681840: \"335c0ec5-165b-42c4-a832-cbd7b148a99b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":466242
+        "gn:id":466242,
+        "ovtr:id":"335c0ec5-165b-42c4-a832-cbd7b148a99b"
     },
     "wof:country":"RU",
     "wof:geomhash":"0e1bd9e67975a7a399f9ca463d142ea9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193235339,
-    "wof:lastmodified":1566625489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yur'yevka",
     "wof:parent_id":890485909,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"89.73312,52.80518,89.77312,52.84518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931894899538: \"86a805fd-e035-4c45-9993-dc6b2bcdc430\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487433
+        "gn:id":1487433,
+        "ovtr:id":"86a805fd-e035-4c45-9993-dc6b2bcdc430"
     },
     "wof:country":"RU",
     "wof:geomhash":"9253c617154903ab1f139cf5a3aac17c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276797487,
-    "wof:lastmodified":1566622490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Kurlugash",
     "wof:parent_id":890478179,
     "wof:placetype":"locality",

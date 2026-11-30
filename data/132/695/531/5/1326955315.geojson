@@ -26,6 +26,12 @@
     "lbl:bbox":"43.55374,56.28277,43.59374,56.32277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381119942154: \"5c946b95-4b53-4fe8-98b6-e72b06267557\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6607531
+        "gn:id":6607531,
+        "ovtr:id":"5c946b95-4b53-4fe8-98b6-e72b06267557"
     },
     "wof:country":"RU",
     "wof:geomhash":"64bd7b169845847eff0779f00cd95afd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326955315,
-    "wof:lastmodified":1566613580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gnilitskiye Dvoriki",
     "wof:parent_id":1108733629,
     "wof:placetype":"locality",

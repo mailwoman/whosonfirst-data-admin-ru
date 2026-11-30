@@ -26,6 +26,12 @@
     "lbl:bbox":"32.47608,58.55476,32.51608,58.59476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277219392197: \"d2e566b7-e21a-484e-be6b-9fe6892fa014\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475028
+        "gn:id":475028,
+        "ovtr:id":"d2e566b7-e21a-484e-be6b-9fe6892fa014"
     },
     "wof:country":"RU",
     "wof:geomhash":"88ce97ec6ea312b2d5031197d9003ee8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326655461,
-    "wof:lastmodified":1566614550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Tikkuly",
     "wof:parent_id":1108735039,
     "wof:placetype":"locality",

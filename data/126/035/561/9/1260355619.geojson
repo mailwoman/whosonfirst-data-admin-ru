@@ -26,6 +26,12 @@
     "lbl:bbox":"46.64615,43.66663,46.68615,43.70663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572807449196: \"157909b8-213a-478d-b9ac-a28ebed2f668\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":552648
+        "gn:id":552648,
+        "ovtr:id":"157909b8-213a-478d-b9ac-a28ebed2f668"
     },
     "wof:country":"RU",
     "wof:geomhash":"1e20406dcf40bba8b403b5ba805ad46b",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1260355619,
-    "wof:lastmodified":1566626780,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karaozek",
     "wof:parent_id":1108732831,
     "wof:placetype":"locality",

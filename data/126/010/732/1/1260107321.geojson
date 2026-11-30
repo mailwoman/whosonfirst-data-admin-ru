@@ -26,6 +26,12 @@
     "lbl:bbox":"33.55742,56.81234,33.59742,56.85234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849915385915: \"924ac3ab-8a46-4605-9efc-8f885d77e71f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483413
+        "gn:id":483413,
+        "ovtr:id":"924ac3ab-8a46-4605-9efc-8f885d77e71f"
     },
     "wof:country":"RU",
     "wof:geomhash":"400323b7160a6585d704bec949d33926",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260107321,
-    "wof:lastmodified":1566626605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Terent'yevo",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

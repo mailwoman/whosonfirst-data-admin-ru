@@ -26,6 +26,12 @@
     "lbl:bbox":"42.45319,59.17545,42.49319,59.21545",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288726456249: \"f7e60235-8601-45a1-b69e-970e9ee18fa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":492920
+        "gn:id":492920,
+        "ovtr:id":"f7e60235-8601-45a1-b69e-970e9ee18fa5"
     },
     "wof:country":"RU",
     "wof:geomhash":"4fb43957a8cb77ff3e5ba42c918d2fd2",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343499945,
-    "wof:lastmodified":1566617116,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simanovo",
     "wof:parent_id":1108736689,
     "wof:placetype":"locality",

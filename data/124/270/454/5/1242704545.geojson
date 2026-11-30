@@ -26,6 +26,12 @@
     "lbl:bbox":"41.2805,55.0598,41.3205,55.0998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534257798438: \"4fa91064-243b-4fcf-9496-e375f902b492\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7690862
+        "gn:id":7690862,
+        "ovtr:id":"4fa91064-243b-4fcf-9496-e375f902b492"
     },
     "wof:country":"RU",
     "wof:geomhash":"179a8e1734f6b58db9c47d5491da3d2d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242704545,
-    "wof:lastmodified":1566632460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kondrokovo",
     "wof:parent_id":890483071,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"43.40404,56.70994,43.44404,56.74994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426531070512: \"9cbe7715-b62d-49fd-b7ed-41eadb4bf5db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608395
+        "gn:id":6608395,
+        "ovtr:id":"9cbe7715-b62d-49fd-b7ed-41eadb4bf5db"
     },
     "wof:country":"RU",
     "wof:geomhash":"467faba06c1423633b024aa87d4ad161",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343588647,
-    "wof:lastmodified":1566617716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyazovoye",
     "wof:parent_id":1108733691,
     "wof:placetype":"locality",

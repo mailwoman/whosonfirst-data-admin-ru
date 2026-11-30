@@ -26,6 +26,12 @@
     "lbl:bbox":"45.67494,55.90783,45.71494,55.94783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604689210955: \"0cf41799-87cd-44f6-bc80-4323a32fbcb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":480708
+        "gn:id":480708,
+        "ovtr:id":"0cf41799-87cd-44f6-bc80-4323a32fbcb6"
     },
     "wof:country":"RU",
     "wof:geomhash":"d893af6d2b96adfac4f1606b86345c22",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209031661,
-    "wof:lastmodified":1566624269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tubanayevka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

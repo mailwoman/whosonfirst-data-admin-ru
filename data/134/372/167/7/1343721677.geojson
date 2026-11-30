@@ -26,6 +26,12 @@
     "lbl:bbox":"69.52967,60.62242,69.56967,60.66242",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034509388565: \"9e02a813-86f3-4d0b-9f31-d7a5f3c26c33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1486637
+        "gn:id":1486637,
+        "ovtr:id":"9e02a813-86f3-4d0b-9f31-d7a5f3c26c33"
     },
     "wof:country":"RU",
     "wof:geomhash":"78ddcca34f715359e1893e3d956a5d19",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343721677,
-    "wof:lastmodified":1566618376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vykatnoy",
     "wof:parent_id":1108734349,
     "wof:placetype":"locality",

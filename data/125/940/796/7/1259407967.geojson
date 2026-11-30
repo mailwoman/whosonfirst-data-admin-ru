@@ -26,6 +26,12 @@
     "lbl:bbox":"36.25528,55.27611,36.29528,55.31611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075518663664: \"e5427665-cf8b-44d0-b73e-ccfcf623abc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818596
+        "gn:id":818596,
+        "ovtr:id":"e5427665-cf8b-44d0-b73e-ccfcf623abc5"
     },
     "wof:country":"RU",
     "wof:geomhash":"34806523ff599050a659b1587e418910",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259407967,
-    "wof:lastmodified":1566633733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alferovo",
     "wof:parent_id":890487147,
     "wof:placetype":"locality",

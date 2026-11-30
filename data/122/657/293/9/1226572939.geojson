@@ -27,6 +27,12 @@
     "lbl:bbox":"33.37167,54.46528,33.41167,54.50528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068294764302: \"5ab5e653-11df-49e4-8809-1b96f183cc1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":506174
+        "gn:id":506174,
+        "ovtr:id":"5ab5e653-11df-49e4-8809-1b96f183cc1e"
     },
     "wof:country":"RU",
     "wof:geomhash":"433ed99c73a33ea4ba2047338a5ba5fe",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226572939,
-    "wof:lastmodified":1566635468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porubanik",
     "wof:parent_id":1108733477,
     "wof:placetype":"locality",

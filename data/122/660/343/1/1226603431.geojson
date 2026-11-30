@@ -26,6 +26,12 @@
     "lbl:bbox":"42.04513,57.15129,42.08513,57.19129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081577608652: \"c9a992fa-a79c-465f-9a59-f72f63dfb8f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465977
+        "gn:id":465977,
+        "ovtr:id":"c9a992fa-a79c-465f-9a59-f72f63dfb8f5"
     },
     "wof:country":"RU",
     "wof:geomhash":"d628e4e067e083dcb413860ecf30c8da",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226603431,
-    "wof:lastmodified":1566635206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zabel'skoye",
     "wof:parent_id":1108737425,
     "wof:placetype":"locality",

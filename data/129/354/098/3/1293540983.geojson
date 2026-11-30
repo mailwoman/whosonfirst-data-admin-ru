@@ -26,6 +26,12 @@
     "lbl:bbox":"43.459,58.4498,43.499,58.4898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888249655364: \"5c2ecac6-d985-49b4-84d3-8a723573b089\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7492919
+        "gn:id":7492919,
+        "ovtr:id":"5c2ecac6-d985-49b4-84d3-8a723573b089"
     },
     "wof:country":"RU",
     "wof:geomhash":"4cfaa67fb47c359a0c357553fd98591a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293540983,
-    "wof:lastmodified":1566618884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Spitsyno",
     "wof:parent_id":1108735765,
     "wof:placetype":"locality",

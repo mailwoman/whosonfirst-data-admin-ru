@@ -26,6 +26,12 @@
     "lbl:bbox":"40.9284,64.4221,40.9684,64.4621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795687187122: \"ebf6ded5-64a8-4cde-8359-18f7d9815bf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":574151
+        "gn:id":574151,
+        "ovtr:id":"ebf6ded5-64a8-4cde-8359-18f7d9815bf2"
     },
     "wof:country":"RU",
     "wof:geomhash":"8ac10faea7406ae5af9c28aca8c434a4",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276971359,
-    "wof:lastmodified":1566622737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Korely",
     "wof:parent_id":890484197,
     "wof:placetype":"locality",

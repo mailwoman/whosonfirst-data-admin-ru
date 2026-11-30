@@ -26,6 +26,12 @@
     "lbl:bbox":"42.74139,43.88889,42.78139,43.92889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163522805224: \"751edb93-fca6-4bd5-9979-5399771f6ab2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":869266
+        "gn:id":869266,
+        "ovtr:id":"751edb93-fca6-4bd5-9979-5399771f6ab2"
     },
     "wof:country":"RU",
     "wof:geomhash":"e471518b14aacb326b8300740ee8de45",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260112217,
-    "wof:lastmodified":1566626491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belorechenskiy",
     "wof:parent_id":1108734463,
     "wof:placetype":"locality",

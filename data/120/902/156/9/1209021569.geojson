@@ -26,6 +26,12 @@
     "lbl:bbox":"36.27693,53.94718,36.31693,53.98718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975832776138: \"5ebe3605-9392-4afe-b991-0ec9d7fa0a1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":576048
+        "gn:id":576048,
+        "ovtr:id":"5ebe3605-9392-4afe-b991-0ec9d7fa0a1b"
     },
     "wof:country":"RU",
     "wof:geomhash":"f1ffebf1e7a23fc511f68f65c268deeb",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209021569,
-    "wof:lastmodified":1566624593,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blizhneye Rusanovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"71.56058,54.42167,71.60058,54.46167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172023321743: \"ffcffaca-3482-4f85-8738-583776b161fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487945
+        "gn:id":1487945,
+        "ovtr:id":"ffcffaca-3482-4f85-8738-583776b161fa"
     },
     "wof:country":"RU",
     "wof:geomhash":"8604bc1028fdc6dda2872eb368b38b25",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309831871,
-    "wof:lastmodified":1566629914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uval'noye",
     "wof:parent_id":1108735927,
     "wof:placetype":"locality",

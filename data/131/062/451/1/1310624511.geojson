@@ -26,6 +26,12 @@
     "lbl:bbox":"43.95481,54.47307,43.99481,54.51307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565814803724: \"21df5fb8-0531-47ed-af90-95de8aa60645\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6657010
+        "gn:id":6657010,
+        "ovtr:id":"21df5fb8-0531-47ed-af90-95de8aa60645"
     },
     "wof:country":"RU",
     "wof:geomhash":"7a2e3bae7fe717f4c4d2dd6929550685",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310624511,
-    "wof:lastmodified":1566627925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zheltonogovskiye Vyselki",
     "wof:parent_id":1108733475,
     "wof:placetype":"locality",

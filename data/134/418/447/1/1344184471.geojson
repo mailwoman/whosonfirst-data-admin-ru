@@ -26,6 +26,12 @@
     "lbl:bbox":"37.93757,52.49701,37.97757,52.53701",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935032594968: \"b7375c31-88b5-48c3-8870-38effe8f2c37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":485503
+        "gn:id":485503,
+        "ovtr:id":"b7375c31-88b5-48c3-8870-38effe8f2c37"
     },
     "wof:country":"RU",
     "wof:geomhash":"17c72d3b298ae24a951adcf4c9f3f692",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344184471,
-    "wof:lastmodified":1566617929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svoboda-Zarech'ye",
     "wof:parent_id":1108734055,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"83.7774,53.9014,83.8174,53.9414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437721155379: \"a9d1e09b-d936-4fdf-b386-2b179b2823aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1498610
+        "gn:id":1498610,
+        "ovtr:id":"a9d1e09b-d936-4fdf-b386-2b179b2823aa"
     },
     "wof:country":"RU",
     "wof:geomhash":"217ea32b8712585554f2b3007ca29df3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360091201,
-    "wof:lastmodified":1566629147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mityushevo",
     "wof:parent_id":1108736923,
     "wof:placetype":"locality",

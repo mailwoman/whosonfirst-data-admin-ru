@@ -26,6 +26,12 @@
     "lbl:bbox":"40.11068,60.61492,40.15068,60.65492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8749303496780: \"d145fee5-5df9-40d5-a1e2-6f40ec93a1b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":856731
+        "gn:id":856731,
+        "ovtr:id":"d145fee5-5df9-40d5-a1e2-6f40ec93a1b6"
     },
     "wof:country":"RU",
     "wof:geomhash":"9b6d4cf70812c2e0314f2d5432be8dfc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310630999,
-    "wof:lastmodified":1566628140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yekimovskaya",
     "wof:parent_id":1108737719,
     "wof:placetype":"locality",

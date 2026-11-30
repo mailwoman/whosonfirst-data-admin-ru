@@ -26,6 +26,12 @@
     "lbl:bbox":"34.93,58.61333,34.97,58.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701570544210: \"7b6588fa-7230-4ac9-8c4d-a6aa41e90c86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517581
+        "gn:id":517581,
+        "ovtr:id":"7b6588fa-7230-4ac9-8c4d-a6aa41e90c86"
     },
     "wof:country":"RU",
     "wof:geomhash":"d3e75e520f23f378f807afec64fcbf07",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226678209,
-    "wof:lastmodified":1566635240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Demidovo",
     "wof:parent_id":1108735211,
     "wof:placetype":"locality",

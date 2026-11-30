@@ -26,6 +26,12 @@
     "lbl:bbox":"36.92567,55.3687,36.96567,55.4087",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882436387138: \"a5f60d8f-55e2-49b9-b091-629398c79d1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":560720
+        "gn:id":560720,
+        "ovtr:id":"a5f60d8f-55e2-49b9-b091-629398c79d1a"
     },
     "wof:country":"RU",
     "wof:geomhash":"38bbc02e74b8db34efdaf1174a587fe2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327259591,
-    "wof:lastmodified":1566613684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golokhvostovo",
     "wof:parent_id":1108735435,
     "wof:placetype":"locality",

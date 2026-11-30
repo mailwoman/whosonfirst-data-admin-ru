@@ -26,6 +26,12 @@
     "lbl:bbox":"41.37014,58.17548,41.41014,58.21548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8502941856497: \"fff5ccff-ed7d-4519-9250-c32a5a2e06bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610479
+        "gn:id":6610479,
+        "ovtr:id":"fff5ccff-ed7d-4519-9250-c32a5a2e06bf"
     },
     "wof:country":"RU",
     "wof:geomhash":"4d73c447aea7332773ce00e748e77e8f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293441283,
-    "wof:lastmodified":1566620884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sergeyevo",
     "wof:parent_id":1108736853,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"128.09917,50.40393,128.13917,50.44393",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786329380495: \"d385058a-db58-4ffd-8590-4d007a94d0b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641348
+        "gn:id":6641348,
+        "ovtr:id":"d385058a-db58-4ffd-8590-4d007a94d0b0"
     },
     "wof:country":"RU",
     "wof:geomhash":"aa9631dec610ef00b790030a4c96366f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242878781,
-    "wof:lastmodified":1566631559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lugovoye",
     "wof:parent_id":1108734037,
     "wof:placetype":"locality",

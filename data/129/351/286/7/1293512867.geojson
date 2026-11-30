@@ -26,6 +26,12 @@
     "lbl:bbox":"33.07722,58.38889,33.11722,58.42889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790741807833: \"7e1e05a6-423f-48b3-b6c6-f28d035f2e18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465801
+        "gn:id":465801,
+        "ovtr:id":"7e1e05a6-423f-48b3-b6c6-f28d035f2e18"
     },
     "wof:country":"RU",
     "wof:geomhash":"af418df72676a6e1b1f2dc378ba3edbd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293512867,
-    "wof:lastmodified":1566620179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zabrod'ye",
     "wof:parent_id":890483473,
     "wof:placetype":"locality",

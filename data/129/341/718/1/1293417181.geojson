@@ -26,6 +26,12 @@
     "lbl:bbox":"33.31495,56.72459,33.35495,56.76459",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709709566630: \"e0df94bd-7df4-49a9-ba38-3d5ccbd24e41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822960
+        "gn:id":822960,
+        "ovtr:id":"e0df94bd-7df4-49a9-ba38-3d5ccbd24e41"
     },
     "wof:country":"RU",
     "wof:geomhash":"acf645be199483c7cbd95d4e87633b83",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293417181,
-    "wof:lastmodified":1566619323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kosarovo",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

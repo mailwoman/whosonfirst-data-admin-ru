@@ -26,6 +26,12 @@
     "lbl:bbox":"36.13425,53.5182,36.17425,53.5582",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780898233550: \"d5fcadc4-1d3b-4abd-aafc-1d03593116b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":570642
+        "gn:id":570642,
+        "ovtr:id":"d5fcadc4-1d3b-4abd-aafc-1d03593116b2"
     },
     "wof:country":"RU",
     "wof:geomhash":"9f996288644472c73705447d8fb1f112",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209036685,
-    "wof:lastmodified":1566624303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bushnevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

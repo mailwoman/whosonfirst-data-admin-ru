@@ -26,6 +26,12 @@
     "lbl:bbox":"34.14129,55.55241,34.18129,55.59241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508163390992: \"2b9f80d3-ac26-4e5e-ade8-bc9124090a5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7412574
+        "gn:id":7412574,
+        "ovtr:id":"2b9f80d3-ac26-4e5e-ade8-bc9124090a5d"
     },
     "wof:country":"RU",
     "wof:geomhash":"581984eca70791433713212a286a8c65",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243094739,
-    "wof:lastmodified":1566631218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Markhachevo",
     "wof:parent_id":1108735495,
     "wof:placetype":"locality",

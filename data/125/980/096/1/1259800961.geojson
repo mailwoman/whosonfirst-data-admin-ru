@@ -26,6 +26,12 @@
     "lbl:bbox":"46.5977,52.67903,46.6377,52.71903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112062068398: \"a196b252-4478-47f2-8110-803d08cd05a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467670
+        "gn:id":467670,
+        "ovtr:id":"a196b252-4478-47f2-8110-803d08cd05a6"
     },
     "wof:country":"RU",
     "wof:geomhash":"42638e10405b05ddf2ab7cdc3829a22b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259800961,
-    "wof:lastmodified":1566634368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelshanka",
     "wof:parent_id":1108735359,
     "wof:placetype":"locality",

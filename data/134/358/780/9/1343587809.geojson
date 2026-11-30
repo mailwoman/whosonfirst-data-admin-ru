@@ -26,6 +26,12 @@
     "lbl:bbox":"35.7186,56.95514,35.7586,56.99514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353667093128: \"d5b15bdb-3e36-47e8-ad71-36b2129d47c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":857247
+        "gn:id":857247,
+        "ovtr:id":"d5b15bdb-3e36-47e8-ad71-36b2129d47c1"
     },
     "wof:country":"RU",
     "wof:geomhash":"2fa3ff7eb7b459615adee3bc639ef0ba",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343587809,
-    "wof:lastmodified":1566617719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Velikoye Selo",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

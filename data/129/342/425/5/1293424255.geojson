@@ -26,6 +26,12 @@
     "lbl:bbox":"53.77618,56.02091,53.81618,56.06091",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205006394630: \"7e0a4214-3bd9-44f3-86bb-79f2747841b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6676273
+        "gn:id":6676273,
+        "ovtr:id":"7e0a4214-3bd9-44f3-86bb-79f2747841b3"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b68be0094851a1160e591db253678aa",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293424255,
-    "wof:lastmodified":1566620550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pervomaysk",
     "wof:parent_id":890479543,
     "wof:placetype":"locality",

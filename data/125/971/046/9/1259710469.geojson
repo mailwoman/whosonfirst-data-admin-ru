@@ -26,6 +26,12 @@
     "lbl:bbox":"37.20919,55.20962,37.24919,55.24962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584048160444: \"1725c539-ba6f-4fb6-81d2-33c3df497866\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468424
+        "gn:id":468424,
+        "ovtr:id":"1725c539-ba6f-4fb6-81d2-33c3df497866"
     },
     "wof:country":"RU",
     "wof:geomhash":"ee9a6e7c59ee3546182ce7b6c85fd7ab",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259710469,
-    "wof:lastmodified":1566633844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yefimovka",
     "wof:parent_id":1108733213,
     "wof:placetype":"locality",

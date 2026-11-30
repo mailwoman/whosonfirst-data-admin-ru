@@ -26,6 +26,12 @@
     "lbl:bbox":"37.18,57.44667,37.22,57.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765916920438: \"e490a342-c0f2-46d1-94bb-23f23ec7b830\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517726
+        "gn:id":517726,
+        "ovtr:id":"e490a342-c0f2-46d1-94bb-23f23ec7b830"
     },
     "wof:country":"RU",
     "wof:geomhash":"89010b6eddb335bedeb6f960a5ba9a48",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360211965,
-    "wof:lastmodified":1566629708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novovvedenskoye",
     "wof:parent_id":1108734321,
     "wof:placetype":"locality",

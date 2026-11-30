@@ -26,6 +26,12 @@
     "lbl:bbox":"34.25517,55.40695,34.29517,55.44695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426383974471: \"9015941d-935f-4a0c-a8f5-34030dd5677d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7413198
+        "gn:id":7413198,
+        "ovtr:id":"9015941d-935f-4a0c-a8f5-34030dd5677d"
     },
     "wof:country":"RU",
     "wof:geomhash":"b783e31c7daee0cb18e3003b37cddb4c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260311431,
-    "wof:lastmodified":1566626254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyye Dvory",
     "wof:parent_id":1108735495,
     "wof:placetype":"locality",

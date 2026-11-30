@@ -26,6 +26,12 @@
     "lbl:bbox":"29.8024,56.5779,29.8424,56.6179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678610483780: \"745af3c8-2417-4978-9282-1c9a39cc99f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7598635
+        "gn:id":7598635,
+        "ovtr:id":"745af3c8-2417-4978-9282-1c9a39cc99f5"
     },
     "wof:country":"RU",
     "wof:geomhash":"dcd50c8041acb069c8fe58cb1d8f3727",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209133261,
-    "wof:lastmodified":1566624133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khadushino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

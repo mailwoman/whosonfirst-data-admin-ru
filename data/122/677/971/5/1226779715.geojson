@@ -26,6 +26,12 @@
     "lbl:bbox":"39.1673,59.6891,39.2073,59.7291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929856932876: \"81ece753-d774-4f16-8689-3e9cf555d95b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495584
+        "gn:id":7495584,
+        "ovtr:id":"81ece753-d774-4f16-8689-3e9cf555d95b"
     },
     "wof:country":"RU",
     "wof:geomhash":"6f9bdaf0337b5498e6d8a813b665f744",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226779715,
-    "wof:lastmodified":1566636245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mitinskoye",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

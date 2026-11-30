@@ -26,6 +26,12 @@
     "lbl:bbox":"36.58848,54.99824,36.62848,55.03824",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069827272433: \"16b3aad7-2a9e-4c00-b8a8-860606f0ca65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481799
+        "gn:id":481799,
+        "ovtr:id":"16b3aad7-2a9e-4c00-b8a8-860606f0ca65"
     },
     "wof:country":"RU",
     "wof:geomhash":"f0e0deaeef00bcac54d1d758c1ee91f7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276621559,
-    "wof:lastmodified":1566622799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trekhsvyatskoye",
     "wof:parent_id":1108735035,
     "wof:placetype":"locality",

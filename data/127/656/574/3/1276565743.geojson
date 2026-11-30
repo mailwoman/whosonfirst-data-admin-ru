@@ -26,6 +26,12 @@
     "lbl:bbox":"31.65743,55.82661,31.69743,55.86661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842958915303: \"cd7f3696-8d59-4f45-a030-368993dcd4df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":544767
+        "gn:id":544767,
+        "ovtr:id":"cd7f3696-8d59-4f45-a030-368993dcd4df"
     },
     "wof:country":"RU",
     "wof:geomhash":"e5fb465037b45a6686776083a2abb08c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276565743,
-    "wof:lastmodified":1566621499,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kornyashevo",
     "wof:parent_id":1108737863,
     "wof:placetype":"locality",

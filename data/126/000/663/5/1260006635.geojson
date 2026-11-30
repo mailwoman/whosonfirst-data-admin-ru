@@ -26,6 +26,12 @@
     "lbl:bbox":"36.54836,53.40564,36.58836,53.44564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519730209703: \"c4abecb6-c001-4163-a863-cad6ae1460eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821813
+        "gn:id":821813,
+        "ovtr:id":"c4abecb6-c001-4163-a863-cad6ae1460eb"
     },
     "wof:country":"RU",
     "wof:geomhash":"2bc4e18bb84379217a160fc32a76b839",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260006635,
-    "wof:lastmodified":1566626161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zherlovo Grigor'yevo",
     "wof:parent_id":1108733261,
     "wof:placetype":"locality",

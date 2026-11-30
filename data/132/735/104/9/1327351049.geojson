@@ -26,6 +26,12 @@
     "lbl:bbox":"134.24874,45.42704,134.28874,45.46704",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775191294655: \"5e6c5be0-a470-4f84-940f-55bf40aba7f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609202
+        "gn:id":6609202,
+        "ovtr:id":"5e6c5be0-a470-4f84-940f-55bf40aba7f9"
     },
     "wof:country":"RU",
     "wof:geomhash":"b72abfb5382d107bb0631865b176d59d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327351049,
-    "wof:lastmodified":1566613960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verbnoye",
     "wof:parent_id":1108733333,
     "wof:placetype":"locality",

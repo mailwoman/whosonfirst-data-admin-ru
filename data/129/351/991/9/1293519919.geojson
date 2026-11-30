@@ -26,6 +26,12 @@
     "lbl:bbox":"30.28676,55.95885,30.32676,55.99885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070365202950: \"3456b62d-8ebf-4a0b-8175-92cc0738d76f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467264
+        "gn:id":467264,
+        "ovtr:id":"3456b62d-8ebf-4a0b-8175-92cc0738d76f"
     },
     "wof:country":"RU",
     "wof:geomhash":"d8d9af7eac4e3a3c6834c43241aa5a4f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293519919,
-    "wof:lastmodified":1566620161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermashevo",
     "wof:parent_id":890484635,
     "wof:placetype":"locality",

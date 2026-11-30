@@ -26,6 +26,12 @@
     "lbl:bbox":"35.04667,55.23,35.08667,55.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765161062833: \"5bd1a7a3-f961-4c77-abba-5c4dca72a90d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":480390
+        "gn:id":480390,
+        "ovtr:id":"5bd1a7a3-f961-4c77-abba-5c4dca72a90d"
     },
     "wof:country":"RU",
     "wof:geomhash":"1e8e0360f65a013134eb32a49cf1dbff",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209647237,
-    "wof:lastmodified":1566623491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tupichino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

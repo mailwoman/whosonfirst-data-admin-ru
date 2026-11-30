@@ -26,6 +26,12 @@
     "lbl:bbox":"31.83007,54.45915,31.87007,54.49915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089191257093: \"6340c3aa-6eed-4cb8-bf23-f71e09a87fc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":525037
+        "gn:id":525037,
+        "ovtr:id":"6340c3aa-6eed-4cb8-bf23-f71e09a87fc3"
     },
     "wof:country":"RU",
     "wof:geomhash":"1c4d266b5ddbb3e3deb4e3e1595830e2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260318477,
-    "wof:lastmodified":1566626284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moshchinova",
     "wof:parent_id":1108735189,
     "wof:placetype":"locality",

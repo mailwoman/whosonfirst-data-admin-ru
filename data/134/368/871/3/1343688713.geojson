@@ -26,6 +26,12 @@
     "lbl:bbox":"37.48946,54.63369,37.52946,54.67369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082587547885: \"3382f726-d581-4cc5-8f09-8c0daa5a3da4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819958
+        "gn:id":819958,
+        "ovtr:id":"3382f726-d581-4cc5-8f09-8c0daa5a3da4"
     },
     "wof:country":"RU",
     "wof:geomhash":"8aaf0d761a1756c92777371334f32abf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343688713,
-    "wof:lastmodified":1566617514,
+    "wof:lastmodified":1796066469,
     "wof:name":"Studenyy",
     "wof:parent_id":890487357,
     "wof:placetype":"locality",

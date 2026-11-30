@@ -26,6 +26,12 @@
     "lbl:bbox":"67.73194,55.93194,67.77194,55.97194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848401110332: \"02f780bc-ab68-42ae-913c-82b6693d3b4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1543671
+        "gn:id":1543671,
+        "ovtr:id":"02f780bc-ab68-42ae-913c-82b6693d3b4c"
     },
     "wof:country":"RU",
     "wof:geomhash":"31ba610b436997ad23eb1b1dc9e1a51b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243486585,
-    "wof:lastmodified":1566631964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Snegirova",
     "wof:parent_id":1108732775,
     "wof:placetype":"locality",

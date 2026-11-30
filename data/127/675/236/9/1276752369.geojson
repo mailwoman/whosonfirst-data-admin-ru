@@ -26,6 +26,12 @@
     "lbl:bbox":"34.93282,52.72076,34.97282,52.76076",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591862674237: \"82f8627e-c083-4ed4-ba2a-176346730406\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819497
+        "gn:id":819497,
+        "ovtr:id":"82f8627e-c083-4ed4-ba2a-176346730406"
     },
     "wof:country":"RU",
     "wof:geomhash":"2cfd73b09e54255e624420c8ae4b5460",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276752369,
-    "wof:lastmodified":1566621113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shevyakino",
     "wof:parent_id":1108733097,
     "wof:placetype":"locality",

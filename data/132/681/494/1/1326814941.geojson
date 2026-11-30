@@ -26,6 +26,12 @@
     "lbl:bbox":"57.22468,56.14469,57.26468,56.18469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000001845353: \"6d252310-fb9a-4df9-85b4-4be358831aaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484208
+        "gn:id":484208,
+        "ovtr:id":"6d252310-fb9a-4df9-85b4-4be358831aaf"
     },
     "wof:country":"RU",
     "wof:geomhash":"ed27a723ffc76605e31bb665f39e6cde",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326814941,
-    "wof:lastmodified":1566613212,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tashly-Kul'",
     "wof:parent_id":1108732803,
     "wof:placetype":"locality",

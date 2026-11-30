@@ -26,6 +26,12 @@
     "lbl:bbox":"36.34667,55.49667,36.38667,55.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718761675179: \"ea77b59b-803c-4857-9621-5959d034f24c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":553098
+        "gn:id":553098,
+        "ovtr:id":"ea77b59b-803c-4857-9621-5959d034f24c"
     },
     "wof:country":"RU",
     "wof:geomhash":"03cdfc1027a4784c39bc1b621ea01598",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326757443,
-    "wof:lastmodified":1566613190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kantemirovo",
     "wof:parent_id":890484215,
     "wof:placetype":"locality",

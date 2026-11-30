@@ -26,6 +26,12 @@
     "lbl:bbox":"43.90779,56.49819,43.94779,56.53819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719915541655: \"6dc93819-9d7a-411d-b8bb-ef21c51dec9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6607955
+        "gn:id":6607955,
+        "ovtr:id":"6dc93819-9d7a-411d-b8bb-ef21c51dec9c"
     },
     "wof:country":"RU",
     "wof:geomhash":"eb5a498fa3baac72251da2e851a23ed7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327360783,
-    "wof:lastmodified":1566612982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voylokovo",
     "wof:parent_id":1108733691,
     "wof:placetype":"locality",

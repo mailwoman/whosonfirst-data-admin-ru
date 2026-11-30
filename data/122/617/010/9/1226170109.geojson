@@ -26,6 +26,12 @@
     "lbl:bbox":"31.168,57.0856,31.208,57.1256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399792396612: \"b39f24d2-9bd2-4585-bc5e-57b4eaead49f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7609434
+        "gn:id":7609434,
+        "ovtr:id":"b39f24d2-9bd2-4585-bc5e-57b4eaead49f"
     },
     "wof:country":"RU",
     "wof:geomhash":"aeac8f6820e7110cda4f16efa230f70e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226170109,
-    "wof:lastmodified":1566634714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Babyakhtino",
     "wof:parent_id":1108734377,
     "wof:placetype":"locality",

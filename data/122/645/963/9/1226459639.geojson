@@ -26,6 +26,12 @@
     "lbl:bbox":"85.17545,56.43123,85.21545,56.47123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372438873455: \"01ce0768-5857-424b-af2e-cff41ac3a242\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8466793
+        "gn:id":8466793,
+        "ovtr:id":"01ce0768-5857-424b-af2e-cff41ac3a242"
     },
     "wof:country":"RU",
     "wof:geomhash":"c6cb78628a091eddfa78c8af6d215baf",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226459639,
-    "wof:lastmodified":1566634817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sofronovo",
     "wof:parent_id":890483509,
     "wof:placetype":"locality",

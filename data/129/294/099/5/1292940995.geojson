@@ -26,6 +26,12 @@
     "lbl:bbox":"32.64611,58.68235,32.68611,58.72235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774222970752: \"9ea7862e-15c4-4ddc-b72f-ccf95d044db9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474883
+        "gn:id":474883,
+        "ovtr:id":"9ea7862e-15c4-4ddc-b72f-ccf95d044db9"
     },
     "wof:country":"RU",
     "wof:geomhash":"34ad8b9adc8f015196e47ac74220c05e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1292940995,
-    "wof:lastmodified":1566619151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Perelesok",
     "wof:parent_id":1108735039,
     "wof:placetype":"locality",

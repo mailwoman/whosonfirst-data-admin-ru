@@ -26,6 +26,12 @@
     "lbl:bbox":"40.0618,57.68474,40.1018,57.72474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088918785244: \"02b502e9-1f30-4439-baff-c87d89b0b8db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641463
+        "gn:id":6641463,
+        "ovtr:id":"02b502e9-1f30-4439-baff-c87d89b0b8db"
     },
     "wof:country":"RU",
     "wof:geomhash":"bdcff119d4821754cbcc0bf41d716924",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293900925,
-    "wof:lastmodified":1566619067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boyarskoye",
     "wof:parent_id":1108734101,
     "wof:placetype":"locality",

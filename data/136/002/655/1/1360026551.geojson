@@ -26,6 +26,12 @@
     "lbl:bbox":"49.58852,58.50846,49.62852,58.54846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105500789636: \"6abf4994-32d4-4eda-a0d7-944a80034e47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6267018
+        "gn:id":6267018,
+        "ovtr:id":"6abf4994-32d4-4eda-a0d7-944a80034e47"
     },
     "wof:country":"RU",
     "wof:geomhash":"8e1bc2fad177c746d3ecca47c0259a23",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360026551,
-    "wof:lastmodified":1566629822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikilenki",
     "wof:parent_id":890487145,
     "wof:placetype":"locality",

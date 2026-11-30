@@ -26,6 +26,12 @@
     "lbl:bbox":"34.36413,55.70705,34.40413,55.74705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229474827577: \"75fcf43d-ef97-4483-9608-a980f47d2e92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7418136
+        "gn:id":7418136,
+        "ovtr:id":"75fcf43d-ef97-4483-9608-a980f47d2e92"
     },
     "wof:country":"RU",
     "wof:geomhash":"3008dbe03dea219cc744ca4df3559034",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277008931,
-    "wof:lastmodified":1566621036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svetetskoye",
     "wof:parent_id":1108736891,
     "wof:placetype":"locality",

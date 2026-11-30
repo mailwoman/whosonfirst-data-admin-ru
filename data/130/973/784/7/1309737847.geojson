@@ -26,6 +26,12 @@
     "lbl:bbox":"35.66333,55.43,35.70333,55.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297082690466: \"b1a0400f-8ccf-4df5-b93a-1a421d0fa51c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517727
+        "gn:id":517727,
+        "ovtr:id":"b1a0400f-8ccf-4df5-b93a-1a421d0fa51c"
     },
     "wof:country":"RU",
     "wof:geomhash":"68aac6fe1e768b3a29c9ac89625b4344",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309737847,
-    "wof:lastmodified":1566630314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Vasil'yevskoye",
     "wof:parent_id":1108735221,
     "wof:placetype":"locality",

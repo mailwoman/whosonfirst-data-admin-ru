@@ -26,6 +26,12 @@
     "lbl:bbox":"35.53512,56.49292,35.57512,56.53292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966428610328: \"08e4a1dc-9b7e-4525-865c-9024983971a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483717
+        "gn:id":483717,
+        "ovtr:id":"08e4a1dc-9b7e-4525-865c-9024983971a7"
     },
     "wof:country":"RU",
     "wof:geomhash":"0904f7a7cd13fc2e89aaaab82e35d422",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360117139,
-    "wof:lastmodified":1566629511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telyat'yevo",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

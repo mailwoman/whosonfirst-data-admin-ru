@@ -26,6 +26,12 @@
     "lbl:bbox":"55.53,54.94667,55.57,54.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988442305262: \"1498177a-d668-4cea-89b4-c037765c14cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":520812
+        "gn:id":520812,
+        "ovtr:id":"1498177a-d668-4cea-89b4-c037765c14cf"
     },
     "wof:country":"RU",
     "wof:geomhash":"09d8eb92b315158e1bdbfa46d439b10a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243156825,
-    "wof:lastmodified":1566632048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhne-Akbashevo",
     "wof:parent_id":1108734843,
     "wof:placetype":"locality",

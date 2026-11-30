@@ -26,6 +26,12 @@
     "lbl:bbox":"38.1232,57.2284,38.1632,57.2684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563553199915: \"c3cc776f-7ccb-4e5e-9b9e-d283a6ced7e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588050
+        "gn:id":7588050,
+        "ovtr:id":"c3cc776f-7ccb-4e5e-9b9e-d283a6ced7e1"
     },
     "wof:country":"RU",
     "wof:geomhash":"a43f2f04e4b42ff576bb7ee3636c07d1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343386729,
-    "wof:lastmodified":1566615720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Drokhovo",
     "wof:parent_id":1108734207,
     "wof:placetype":"locality",

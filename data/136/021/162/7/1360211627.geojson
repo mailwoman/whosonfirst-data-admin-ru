@@ -26,6 +26,12 @@
     "lbl:bbox":"40.46687,48.92903,40.50687,48.96903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754959751150: \"9412bfab-9be7-4511-afc3-976c71d90a35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7439327
+        "gn:id":7439327,
+        "ovtr:id":"9412bfab-9be7-4511-afc3-976c71d90a35"
     },
     "wof:country":"RU",
     "wof:geomhash":"ed62acddeee8ad791919d9f2003bf8ac",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360211627,
-    "wof:lastmodified":1566629708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malotakmatskiy",
     "wof:parent_id":890480607,
     "wof:placetype":"locality",

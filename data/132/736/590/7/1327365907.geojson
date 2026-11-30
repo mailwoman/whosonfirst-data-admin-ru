@@ -26,6 +26,12 @@
     "lbl:bbox":"31.60195,57.99852,31.64195,58.03852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596782860351: \"ac85afb6-5050-49d4-a61e-f92a15d0e3fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -99,7 +105,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":491999
+        "gn:id":491999,
+        "ovtr:id":"ac85afb6-5050-49d4-a61e-f92a15d0e3fa"
     },
     "wof:country":"RU",
     "wof:geomhash":"34db97943514f50c61efdf9239a45017",
@@ -114,7 +121,7 @@
         }
     ],
     "wof:id":1327365907,
-    "wof:lastmodified":1566613010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sloboda",
     "wof:parent_id":1108735769,
     "wof:placetype":"locality",

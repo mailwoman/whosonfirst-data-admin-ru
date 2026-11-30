@@ -26,6 +26,12 @@
     "lbl:bbox":"28.91951,57.30256,28.95951,57.34256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624680405580: \"ea8b3a25-8820-4339-8f50-924498a6a0c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7093890
+        "gn:id":7093890,
+        "ovtr:id":"ea8b3a25-8820-4339-8f50-924498a6a0c0"
     },
     "wof:country":"RU",
     "wof:geomhash":"9590b2d30078d79257dd574c9dac090c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310123347,
-    "wof:lastmodified":1566627607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shchekatovo",
     "wof:parent_id":1108735729,
     "wof:placetype":"locality",

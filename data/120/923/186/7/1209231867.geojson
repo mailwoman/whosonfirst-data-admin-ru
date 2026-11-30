@@ -26,6 +26,12 @@
     "lbl:bbox":"31.04667,58.76333,31.08667,58.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284699203627: \"497c73c0-9c93-48e1-8b9a-8f3d233794ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":503290
+        "gn:id":503290,
+        "ovtr:id":"497c73c0-9c93-48e1-8b9a-8f3d233794ab"
     },
     "wof:country":"RU",
     "wof:geomhash":"475547b518c4720d386bd6950f214a17",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209231867,
-    "wof:lastmodified":1566623899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rabtitsa",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

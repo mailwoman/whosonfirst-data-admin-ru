@@ -26,6 +26,12 @@
     "lbl:bbox":"33.54667,55.29667,33.58667,55.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110946629705: \"cffc86b8-bcf0-4cd1-8e28-40dbfedaaa91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":547786
+        "gn:id":547786,
+        "ovtr:id":"cffc86b8-bcf0-4cd1-8e28-40dbfedaaa91"
     },
     "wof:country":"RU",
     "wof:geomhash":"68a7bcd0885427ea5e56f2962f5e25ce",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242604733,
-    "wof:lastmodified":1566631846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klemyatina",
     "wof:parent_id":890483077,
     "wof:placetype":"locality",

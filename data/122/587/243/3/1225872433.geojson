@@ -26,6 +26,12 @@
     "lbl:bbox":"43.01671,55.77481,43.05671,55.81481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398593986171: \"89741a82-6d42-4f18-9754-389f1499090f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419995
+        "gn:id":6419995,
+        "ovtr:id":"89741a82-6d42-4f18-9754-389f1499090f"
     },
     "wof:country":"RU",
     "wof:geomhash":"800ccf79a1e02f0b2b3113a8349fac4e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225872433,
-    "wof:lastmodified":1566635634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Grivy",
     "wof:parent_id":1108736737,
     "wof:placetype":"locality",

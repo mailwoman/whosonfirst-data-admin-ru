@@ -26,6 +26,12 @@
     "lbl:bbox":"41.73369,46.03595,41.77369,46.07595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809628112219: \"450708f4-350f-45af-8c0f-3919f633bb6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":802287
+        "gn:id":802287,
+        "ovtr:id":"450708f4-350f-45af-8c0f-3919f633bb6a"
     },
     "wof:country":"RU",
     "wof:geomhash":"5ca6765428462c6f45bc7c01805a4af8",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1292956231,
-    "wof:lastmodified":1566619135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peredovoye",
     "wof:parent_id":1108733699,
     "wof:placetype":"locality",

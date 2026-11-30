@@ -26,6 +26,12 @@
     "lbl:bbox":"46.16371,42.97598,46.20371,43.01598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8198135399999: \"d9ae03fd-40d7-4c6a-bd89-1a2a54a77cad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":858674
+        "gn:id":858674,
+        "ovtr:id":"d9ae03fd-40d7-4c6a-bd89-1a2a54a77cad"
     },
     "wof:country":"RU",
     "wof:geomhash":"24b3eac5f1ca7ee2c4ae2f2c4fd870d3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327310377,
-    "wof:lastmodified":1566613055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koshka-Ara",
     "wof:parent_id":1108737311,
     "wof:placetype":"locality",

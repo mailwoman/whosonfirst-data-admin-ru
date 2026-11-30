@@ -26,6 +26,12 @@
     "lbl:bbox":"39.77484,55.20057,39.81484,55.24057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379766462157: \"a11bcfc8-9699-4cd4-bf87-e25db9af7605\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":562091
+        "gn:id":562091,
+        "ovtr:id":"a11bcfc8-9699-4cd4-bf87-e25db9af7605"
     },
     "wof:country":"RU",
     "wof:geomhash":"42cba6143d012639956c943ffc6864d8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243395377,
-    "wof:lastmodified":1566631389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galygino",
     "wof:parent_id":1108736531,
     "wof:placetype":"locality",

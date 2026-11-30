@@ -26,6 +26,12 @@
     "lbl:bbox":"36.71571,50.30354,36.75571,50.34354",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601632499679: \"a73e32b3-504d-4936-a718-36ac369bee52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":807304
+        "gn:id":807304,
+        "ovtr:id":"a73e32b3-504d-4936-a718-36ac369bee52"
     },
     "wof:country":"RU",
     "wof:geomhash":"1d0439cfd998855cfcdf5b7757917dca",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310495651,
-    "wof:lastmodified":1566627844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nekhoteyevka",
     "wof:parent_id":1108736535,
     "wof:placetype":"locality",

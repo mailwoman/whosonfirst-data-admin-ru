@@ -26,6 +26,12 @@
     "lbl:bbox":"34.36333,58.76333,34.40333,58.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224745891129: \"e9646c47-21d7-4ebe-bb34-5abe17ee9b54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":575009
+        "gn:id":575009,
+        "ovtr:id":"e9646c47-21d7-4ebe-bb34-5abe17ee9b54"
     },
     "wof:country":"RU",
     "wof:geomhash":"356f92ae11ea0b2d3adc7cdf88d3ce1f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343293801,
-    "wof:lastmodified":1566618144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shaya Kleymikha",
     "wof:parent_id":1108734401,
     "wof:placetype":"locality",

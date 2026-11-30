@@ -16,6 +16,12 @@
     "lbl:longitude":39.048999,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415821058659: \"056263e9-9420-486a-b9ff-11398db1b27f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":52.230003,
     "mps:longitude":39.048999,
     "mz:hierarchy_label":1,
@@ -54,7 +60,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":467974,
-        "gp:id":2040344
+        "gp:id":2040344,
+        "ovtr:id":"056263e9-9420-486a-b9ff-11398db1b27f"
     },
     "wof:country":"RU",
     "wof:geomhash":"dfb9807c94b9ccd31e64770908169dc5",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":102005029,
-    "wof:lastmodified":1566615645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelets-Malanino",
     "wof:parent_id":1108734369,
     "wof:placetype":"locality",

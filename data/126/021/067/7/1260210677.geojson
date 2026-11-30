@@ -26,6 +26,12 @@
     "lbl:bbox":"38.9455,57.0534,38.9855,57.0934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175131639596: \"a104e911-1615-4ca8-a2ea-f74087a40382\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588379
+        "gn:id":7588379,
+        "ovtr:id":"a104e911-1615-4ca8-a2ea-f74087a40382"
     },
     "wof:country":"RU",
     "wof:geomhash":"459e5cb4716eec76dc30a3347bc52529",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260210677,
-    "wof:lastmodified":1566626718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivano-Rudakovo",
     "wof:parent_id":890483305,
     "wof:placetype":"locality",

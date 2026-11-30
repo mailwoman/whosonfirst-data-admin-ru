@@ -26,6 +26,12 @@
     "lbl:bbox":"34.68619,56.99941,34.72619,57.03941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369077239321: \"c5f57a20-5caa-4785-9886-92099d5b3b6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468123
+        "gn:id":468123,
+        "ovtr:id":"c5f57a20-5caa-4785-9886-92099d5b3b6e"
     },
     "wof:country":"RU",
     "wof:geomhash":"99578d49c0c929fb807d1dc6c63201fd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360312707,
-    "wof:lastmodified":1566629216,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yekatino",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

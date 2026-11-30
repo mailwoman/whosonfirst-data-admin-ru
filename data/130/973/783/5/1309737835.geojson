@@ -26,6 +26,12 @@
     "lbl:bbox":"43.45288,53.99702,43.49288,54.03702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089306080188: \"92a2dbb7-7b21-450d-a527-0f3f1424b908\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6652458
+        "gn:id":6652458,
+        "ovtr:id":"92a2dbb7-7b21-450d-a527-0f3f1424b908"
     },
     "wof:country":"RU",
     "wof:geomhash":"8ecd84c9e5c0b87f42d9194734f2d506",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309737835,
-    "wof:lastmodified":1566630312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pokrovskiye Vyselki",
     "wof:parent_id":1108737071,
     "wof:placetype":"locality",

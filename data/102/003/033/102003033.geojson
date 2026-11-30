@@ -17,6 +17,12 @@
     "lbl:longitude":37.615561,
     "lbl:max_zoom":12.0,
     "lbl:min_zoom":2.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102003033 name=Moskva Pci-e language=eng privateuse=variant: \"Moskva Pci-e is not a name of Moscow in any language and reads as an import artefact.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":55.741469,
     "mps:longitude":37.615561,
     "mz:hierarchy_label":1,
@@ -230,8 +236,7 @@
         "Moscow"
     ],
     "name:eng_x_variant":[
-        "MOW",
-        "Moskva Pci-e"
+        "MOW"
     ],
     "name:epo_x_preferred":[
         "Moskvo"
@@ -1103,7 +1108,7 @@
     "wof:lang_x_official":[
         "rus"
     ],
-    "wof:lastmodified":1690859085,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Moscow",
     "wof:parent_id":1108736095,

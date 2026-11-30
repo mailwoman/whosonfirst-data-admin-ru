@@ -26,6 +26,12 @@
     "lbl:bbox":"43.09287,54.1762,43.13287,54.2162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654509657605: \"251ad530-a6c3-4c1d-b837-8c7eecdee18b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6654215
+        "gn:id":6654215,
+        "ovtr:id":"251ad530-a6c3-4c1d-b837-8c7eecdee18b"
     },
     "wof:country":"RU",
     "wof:geomhash":"742e07d643154d637f1a98ab2f4df793",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326657571,
-    "wof:lastmodified":1566614534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Chetovo",
     "wof:parent_id":1108737071,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"47.78879,52.62876,47.82879,52.66876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710490389813: \"91a4d74a-0f28-4ece-8f11-6a99e9d56d7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467354
+        "gn:id":467354,
+        "ovtr:id":"91a4d74a-0f28-4ece-8f11-6a99e9d56d7a"
     },
     "wof:country":"RU",
     "wof:geomhash":"ba12345ea88497bc0e383f4ab038919e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310330795,
-    "wof:lastmodified":1566628810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeremkino",
     "wof:parent_id":1108734395,
     "wof:placetype":"locality",

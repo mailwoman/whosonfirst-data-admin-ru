@@ -26,6 +26,12 @@
     "lbl:bbox":"41.3779,48.45321,41.4179,48.49321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133466444887: \"f292ea57-6b0e-4f81-9de9-d53dabcf60ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":528270
+        "gn:id":528270,
+        "ovtr:id":"f292ea57-6b0e-4f81-9de9-d53dabcf60ad"
     },
     "wof:country":"RU",
     "wof:geomhash":"f6503efe9e2052b76fd30ff06bb0480a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309737815,
-    "wof:lastmodified":1566630338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayoro-Balashovka",
     "wof:parent_id":1108736903,
     "wof:placetype":"locality",

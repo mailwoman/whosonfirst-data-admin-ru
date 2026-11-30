@@ -26,6 +26,12 @@
     "lbl:bbox":"44.43213,56.86143,44.47213,56.90143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8715388473641: \"388ceba5-3d57-4849-bbb6-44d3d77fb41f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419074
+        "gn:id":6419074,
+        "ovtr:id":"388ceba5-3d57-4849-bbb6-44d3d77fb41f"
     },
     "wof:country":"RU",
     "wof:geomhash":"4c975d5932531d52ec34eb9fbfbf2685",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326647155,
-    "wof:lastmodified":1566614391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Prudy",
     "wof:parent_id":1108736427,
     "wof:placetype":"locality",

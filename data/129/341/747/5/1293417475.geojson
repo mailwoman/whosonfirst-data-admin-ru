@@ -26,6 +26,12 @@
     "lbl:bbox":"95.54699,56.22256,95.58699,56.26256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724472319069: \"b317350b-6565-4f9d-8569-582c2a6d805e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6283793
+        "gn:id":6283793,
+        "ovtr:id":"b317350b-6565-4f9d-8569-582c2a6d805e"
     },
     "wof:country":"RU",
     "wof:geomhash":"62bd337b6b01e0e7e7d2a61fd91b376d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293417475,
-    "wof:lastmodified":1566619285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podayaysk",
     "wof:parent_id":890483061,
     "wof:placetype":"locality",

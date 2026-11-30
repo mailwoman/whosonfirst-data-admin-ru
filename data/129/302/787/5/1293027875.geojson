@@ -26,6 +26,12 @@
     "lbl:bbox":"29.0804,56.2756,29.1204,56.3156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673895314496: \"c4f3683b-1fea-44a0-bc28-a0287bcb7a1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7599019
+        "gn:id":7599019,
+        "ovtr:id":"c4f3683b-1fea-44a0-bc28-a0287bcb7a1c"
     },
     "wof:country":"RU",
     "wof:geomhash":"33b26cd728c41cec4df0920760ba0181",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293027875,
-    "wof:lastmodified":1566620428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Demekhovo",
     "wof:parent_id":890486921,
     "wof:placetype":"locality",

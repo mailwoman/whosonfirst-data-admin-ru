@@ -26,6 +26,12 @@
     "lbl:bbox":"33.4433,56.24672,33.4833,56.28672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266119362792: \"04209fce-6b4b-45c6-861d-90d3c4ab69a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821571
+        "gn:id":821571,
+        "ovtr:id":"04209fce-6b4b-45c6-861d-90d3c4ab69a1"
     },
     "wof:country":"RU",
     "wof:geomhash":"7f78fbfd6d13b15a1def812b30a88f45",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344082019,
-    "wof:lastmodified":1566616604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vatalin",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

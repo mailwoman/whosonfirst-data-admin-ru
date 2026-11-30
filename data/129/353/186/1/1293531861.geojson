@@ -26,6 +26,12 @@
     "lbl:bbox":"64.7718,56.0069,64.8118,56.0469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894445289198: \"670f85b1-8a4f-4682-a7cf-e3ec8218f317\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1493968
+        "gn:id":1493968,
+        "ovtr:id":"670f85b1-8a4f-4682-a7cf-e3ec8218f317"
     },
     "wof:country":"RU",
     "wof:geomhash":"27f4b4f894a60f885f0a9f96a14bc896",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293531861,
-    "wof:lastmodified":1566618898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pustuyeva",
     "wof:parent_id":1108734277,
     "wof:placetype":"locality",

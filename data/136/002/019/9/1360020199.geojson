@@ -26,6 +26,12 @@
     "lbl:bbox":"53.22316,56.93943,53.26316,56.97943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703348904128: \"4c94f03b-d0f6-4391-808d-e347e0bd26d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6683479
+        "gn:id":6683479,
+        "ovtr:id":"4c94f03b-d0f6-4391-808d-e347e0bd26d3"
     },
     "wof:country":"RU",
     "wof:geomhash":"196469c1838ebc5f472ac2e221a4216a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360020199,
-    "wof:lastmodified":1566629822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novomikhaylovskiy",
     "wof:parent_id":1108737961,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.41855,50.80557,36.45855,50.84557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784513702959: \"4b41fe90-5870-4e80-84db-ee445e21697e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6745389
+        "gn:id":6745389,
+        "ovtr:id":"4b41fe90-5870-4e80-84db-ee445e21697e"
     },
     "wof:country":"RU",
     "wof:geomhash":"0e695c2da7b2c433ad3030056ff03f99",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293276205,
-    "wof:lastmodified":1566620486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krapivnoye",
     "wof:parent_id":1108734069,
     "wof:placetype":"locality",

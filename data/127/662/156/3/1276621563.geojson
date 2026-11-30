@@ -26,6 +26,12 @@
     "lbl:bbox":"35.10667,54.68722,35.14667,54.72722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708799107582: \"3ec6f4ba-600e-48de-99f5-120381b9f95a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6420703
+        "gn:id":6420703,
+        "ovtr:id":"3ec6f4ba-600e-48de-99f5-120381b9f95a"
     },
     "wof:country":"RU",
     "wof:geomhash":"3896af577c73aa43501d4158f44ee074",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276621563,
-    "wof:lastmodified":1566622797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaresskaya",
     "wof:parent_id":1108734127,
     "wof:placetype":"locality",

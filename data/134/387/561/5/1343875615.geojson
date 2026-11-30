@@ -26,6 +26,12 @@
     "lbl:bbox":"43.33651,55.09147,43.37651,55.13147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392486523863: \"1d0b4e1a-5eed-445a-89f8-5179ab89b8e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419485
+        "gn:id":6419485,
+        "ovtr:id":"1d0b4e1a-5eed-445a-89f8-5179ab89b8e2"
     },
     "wof:country":"RU",
     "wof:geomhash":"110836a5bc875d79ee749bf828510527",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343875615,
-    "wof:lastmodified":1566618224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kruglyye Pany",
     "wof:parent_id":890485359,
     "wof:placetype":"locality",

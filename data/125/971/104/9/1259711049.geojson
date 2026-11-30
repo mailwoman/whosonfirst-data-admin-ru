@@ -26,6 +26,12 @@
     "lbl:bbox":"28.63904,59.61812,28.67904,59.65812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149797494629: \"56ba230b-6d14-4e28-810e-21bddc2dac81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":544381
+        "gn:id":544381,
+        "ovtr:id":"56ba230b-6d14-4e28-810e-21bddc2dac81"
     },
     "wof:country":"RU",
     "wof:geomhash":"febd71c3645b5a2b9ba55aef519b6cbd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259711049,
-    "wof:lastmodified":1566633832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korvitino",
     "wof:parent_id":890481557,
     "wof:placetype":"locality",

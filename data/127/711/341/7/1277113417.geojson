@@ -26,6 +26,12 @@
     "lbl:bbox":"53.11975,56.68548,53.15975,56.72548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163513538680: \"6264a7b2-b529-4328-bdb5-a263f9a03249\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677958
+        "gn:id":6677958,
+        "ovtr:id":"6264a7b2-b529-4328-bdb5-a263f9a03249"
     },
     "wof:country":"RU",
     "wof:geomhash":"07cebe66543ef8000b4bf29e0f17fe22",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277113417,
-    "wof:lastmodified":1566623084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryy Bor",
     "wof:parent_id":1108737961,
     "wof:placetype":"locality",

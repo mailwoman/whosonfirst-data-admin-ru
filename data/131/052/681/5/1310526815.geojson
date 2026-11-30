@@ -26,6 +26,12 @@
     "lbl:bbox":"34.90011,56.71452,34.94011,56.75452",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377828352425: \"6f165b77-2e48-4018-a7a3-574989a5af98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":451753
+        "gn:id":451753,
+        "ovtr:id":"6f165b77-2e48-4018-a7a3-574989a5af98"
     },
     "wof:country":"RU",
     "wof:geomhash":"41a82b49f89570b3956b8b0f67980f8a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310526815,
-    "wof:lastmodified":1566628052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelentsyno",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

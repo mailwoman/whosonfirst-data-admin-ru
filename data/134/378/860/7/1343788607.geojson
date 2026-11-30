@@ -26,6 +26,12 @@
     "lbl:bbox":"33.46669,56.15157,33.50669,56.19157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701050930896: \"5e222652-a00c-425c-a50a-c7f3456cc797\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820913
+        "gn:id":820913,
+        "ovtr:id":"5e222652-a00c-425c-a50a-c7f3456cc797"
     },
     "wof:country":"RU",
     "wof:geomhash":"609d2a7c3140f80930a520081271c4de",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343788607,
-    "wof:lastmodified":1566617241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boronino",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

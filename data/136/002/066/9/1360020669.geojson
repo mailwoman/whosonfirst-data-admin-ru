@@ -26,6 +26,12 @@
     "lbl:bbox":"39.25819,59.60696,39.29819,59.64696",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402065313940: \"38159ab0-70e6-4754-8216-dbe7b64a7767\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495628
+        "gn:id":7495628,
+        "ovtr:id":"38159ab0-70e6-4754-8216-dbe7b64a7767"
     },
     "wof:country":"RU",
     "wof:geomhash":"e2abfc4c475d86de35f0ac8ed739e632",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360020669,
-    "wof:lastmodified":1566629825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semenkovskoye",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

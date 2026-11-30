@@ -26,6 +26,12 @@
     "lbl:bbox":"33.84477,54.98916,33.88477,55.02916",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371548187275: \"8a210c45-5c08-443d-bd4f-b555950632cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":554332
+        "gn:id":554332,
+        "ovtr:id":"8a210c45-5c08-443d-bd4f-b555950632cf"
     },
     "wof:country":"RU",
     "wof:geomhash":"45441aec90e00cf58a9b2293d6125696",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343588111,
-    "wof:lastmodified":1566617653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaledino",
     "wof:parent_id":1108737499,
     "wof:placetype":"locality",

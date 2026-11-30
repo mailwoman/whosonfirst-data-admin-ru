@@ -26,6 +26,12 @@
     "lbl:bbox":"50.01363,57.96018,50.05363,58.00018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809425263232: \"4428a6d3-5e8c-4d2a-a0d0-1d1f1fb6468a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":563967
+        "gn:id":563967,
+        "ovtr:id":"4428a6d3-5e8c-4d2a-a0d0-1d1f1fb6468a"
     },
     "wof:country":"RU",
     "wof:geomhash":"95c286f9d49a40e70328c53792649197",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343706917,
-    "wof:lastmodified":1566616998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dvorishche Pervoye",
     "wof:parent_id":1108736837,
     "wof:placetype":"locality",

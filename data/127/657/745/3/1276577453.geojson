@@ -26,6 +26,12 @@
     "lbl:bbox":"116.74572,51.94143,116.78572,51.98143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8436127649892: \"f598be0a-97af-43ee-81ec-3c4807d7b808\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2013604
+        "gn:id":2013604,
+        "ovtr:id":"f598be0a-97af-43ee-81ec-3c4807d7b808"
     },
     "wof:country":"RU",
     "wof:geomhash":"f9dda9550eca937a459659dd390aea4b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276577453,
-    "wof:lastmodified":1566621865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Klyuchi",
     "wof:parent_id":1108735343,
     "wof:placetype":"locality",

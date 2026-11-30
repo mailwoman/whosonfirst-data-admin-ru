@@ -26,6 +26,12 @@
     "lbl:bbox":"29.8456,56.491,29.8856,56.531",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519034192097: \"2b9751fd-a3b2-4158-9a3a-8397bfd7f2a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7598731
+        "gn:id":7598731,
+        "ovtr:id":"2b9751fd-a3b2-4158-9a3a-8397bfd7f2a7"
     },
     "wof:country":"RU",
     "wof:geomhash":"63c35a537203c45dcaaec408eeef5390",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344084351,
-    "wof:lastmodified":1566616608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kos'yanikha",
     "wof:parent_id":1108735545,
     "wof:placetype":"locality",

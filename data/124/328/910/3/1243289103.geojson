@@ -26,6 +26,12 @@
     "lbl:bbox":"29.9811,56.1616,30.0211,56.2016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594655017025: \"71f64b6b-82f9-4117-ab9f-aec2d3506fe5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7598262
+        "gn:id":7598262,
+        "ovtr:id":"71f64b6b-82f9-4117-ab9f-aec2d3506fe5"
     },
     "wof:country":"RU",
     "wof:geomhash":"e6135d94d0e0947de81c23427a753224",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243289103,
-    "wof:lastmodified":1566633138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chereyatsovo",
     "wof:parent_id":1108735357,
     "wof:placetype":"locality",

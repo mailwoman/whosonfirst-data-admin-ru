@@ -26,6 +26,12 @@
     "lbl:bbox":"33.56472,58.01861,33.60472,58.05861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033683697121: \"1f9e6938-e5d0-4c1f-a7be-9b6726ad2bb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":514024
+        "gn:id":514024,
+        "ovtr:id":"1f9e6938-e5d0-4c1f-a7be-9b6726ad2bb9"
     },
     "wof:country":"RU",
     "wof:geomhash":"dc87209d5b4930ac2902f696ac1215df",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259408147,
-    "wof:lastmodified":1566633791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostryye Kletki",
     "wof:parent_id":890486641,
     "wof:placetype":"locality",

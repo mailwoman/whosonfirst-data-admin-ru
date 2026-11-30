@@ -26,6 +26,12 @@
     "lbl:bbox":"35.98538,50.85973,36.02538,50.89973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775056459155: \"2952bd65-0cda-417c-881f-f00e231fcef5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6745942
+        "gn:id":6745942,
+        "ovtr:id":"2952bd65-0cda-417c-881f-f00e231fcef5"
     },
     "wof:country":"RU",
     "wof:geomhash":"611577f931494e1605aa68c3e5163297",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209403957,
-    "wof:lastmodified":1566623939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novozinaidinskiy",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

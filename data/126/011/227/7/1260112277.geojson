@@ -26,6 +26,12 @@
     "lbl:bbox":"38.3764,57.4545,38.4164,57.4945",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870021729152: \"c39dffc4-205f-4749-8247-29a3301c689b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587892
+        "gn:id":7587892,
+        "ovtr:id":"c39dffc4-205f-4749-8247-29a3301c689b"
     },
     "wof:country":"RU",
     "wof:geomhash":"a7fec826bbf6bb42f17b6bc2e830a4de",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260112277,
-    "wof:lastmodified":1566626487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ovinishchi-Podgornyye",
     "wof:parent_id":890484379,
     "wof:placetype":"locality",

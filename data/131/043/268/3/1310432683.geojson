@@ -26,6 +26,12 @@
     "lbl:bbox":"35.6281,52.5318,35.6681,52.5718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221861609315: \"d4339318-8ba7-4d8e-99c7-dfc02f5fa8a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":502402
+        "gn:id":502402,
+        "ovtr:id":"d4339318-8ba7-4d8e-99c7-dfc02f5fa8a5"
     },
     "wof:country":"RU",
     "wof:geomhash":"6bf45a2c5b723b054f96ff2eb4cd750f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310432683,
-    "wof:lastmodified":1566628376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Razsokhovets",
     "wof:parent_id":1108734755,
     "wof:placetype":"locality",

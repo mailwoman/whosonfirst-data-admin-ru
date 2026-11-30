@@ -26,6 +26,12 @@
     "lbl:bbox":"40.26583,58.0475,40.30583,58.0875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773620253137: \"d60e3edc-d5a1-47fd-95fe-6fd16380af27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6312291
+        "gn:id":6312291,
+        "ovtr:id":"d60e3edc-d5a1-47fd-95fe-6fd16380af27"
     },
     "wof:country":"RU",
     "wof:geomhash":"e3abe10820faa19ae2fb9aef49baa781",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343396247,
-    "wof:lastmodified":1566616126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Bryakishevo",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

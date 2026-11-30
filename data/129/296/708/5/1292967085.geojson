@@ -26,6 +26,12 @@
     "lbl:bbox":"45.67031,44.22464,45.71031,44.26464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177984356796: \"7ea22dba-5d42-46aa-ace7-99324e0f1bd0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":861192
+        "gn:id":861192,
+        "ovtr:id":"7ea22dba-5d42-46aa-ace7-99324e0f1bd0"
     },
     "wof:country":"RU",
     "wof:geomhash":"5f4cfe559d7b61e762bd729eed5ef9bd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1292967085,
-    "wof:lastmodified":1566620439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shumly-Olik",
     "wof:parent_id":1108735465,
     "wof:placetype":"locality",

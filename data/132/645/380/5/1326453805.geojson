@@ -26,6 +26,12 @@
     "lbl:bbox":"41.85889,56.32667,41.89889,56.36667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768301982652: \"e04004bd-7139-44ff-83df-caeb7d439009\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6422351
+        "gn:id":6422351,
+        "ovtr:id":"e04004bd-7139-44ff-83df-caeb7d439009"
     },
     "wof:country":"RU",
     "wof:geomhash":"3cd6aff41eea6abdc5cc4fde50aadb5d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326453805,
-    "wof:lastmodified":1566613283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chernomor'ye",
     "wof:parent_id":1108737505,
     "wof:placetype":"locality",

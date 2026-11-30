@@ -26,6 +26,12 @@
     "lbl:bbox":"37.67261,52.76454,37.71261,52.80454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8651635618597: \"6243c3fe-05ce-4df8-90db-31df1cf551e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":502759
+        "gn:id":502759,
+        "ovtr:id":"6243c3fe-05ce-4df8-90db-31df1cf551e4"
     },
     "wof:country":"RU",
     "wof:geomhash":"61effcc593838831c1c334a81799f5bf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293616295,
-    "wof:lastmodified":1566619875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rassoshnoye",
     "wof:parent_id":1108734749,
     "wof:placetype":"locality",

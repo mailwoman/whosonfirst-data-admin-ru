@@ -26,6 +26,12 @@
     "lbl:bbox":"35.80474,52.92023,35.84474,52.96023",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316001602935: \"16bababd-0401-403d-83b6-9caf567bd6ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817998
+        "gn:id":817998,
+        "ovtr:id":"16bababd-0401-403d-83b6-9caf567bd6ae"
     },
     "wof:country":"RU",
     "wof:geomhash":"a1cbb46a889b63406796e4e6f412b656",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260313323,
-    "wof:lastmodified":1566626268,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maksimovskiy",
     "wof:parent_id":1108737185,
     "wof:placetype":"locality",

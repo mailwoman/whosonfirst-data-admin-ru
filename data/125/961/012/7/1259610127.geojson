@@ -26,6 +26,12 @@
     "lbl:bbox":"37.75444,53.08389,37.79444,53.12389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8730146432638: \"36b33f90-9672-4f5d-9a5a-0aad2966cb3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471178
+        "gn:id":471178,
+        "ovtr:id":"36b33f90-9672-4f5d-9a5a-0aad2966cb3a"
     },
     "wof:country":"RU",
     "wof:geomhash":"dac543c90af8c5484f4a3a57ebfb7fb9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259610127,
-    "wof:lastmodified":1566634022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voznesenskiy",
     "wof:parent_id":1108734229,
     "wof:placetype":"locality",

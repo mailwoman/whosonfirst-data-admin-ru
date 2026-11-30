@@ -26,6 +26,12 @@
     "lbl:bbox":"41.88062,58.26473,41.92062,58.30473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072421508667: \"d121b179-a1ed-4f93-8989-64dc29db32bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610437
+        "gn:id":6610437,
+        "ovtr:id":"d121b179-a1ed-4f93-8989-64dc29db32bb"
     },
     "wof:country":"RU",
     "wof:geomhash":"965e43c3c12c606fd49cb6b3a226a3cf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310044407,
-    "wof:lastmodified":1566628604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponomarevskoye",
     "wof:parent_id":890481343,
     "wof:placetype":"locality",

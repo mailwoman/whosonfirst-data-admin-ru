@@ -26,6 +26,12 @@
     "lbl:bbox":"31.61683,56.04419,31.65683,56.08419",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170661974477: \"801702b7-1980-4647-85c7-b8a3c554ef70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7525070
+        "gn:id":7525070,
+        "ovtr:id":"801702b7-1980-4647-85c7-b8a3c554ef70"
     },
     "wof:country":"RU",
     "wof:geomhash":"d779529e886160ce347a90588d137a43",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360302989,
-    "wof:lastmodified":1566629281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torkhovo",
     "wof:parent_id":1108737863,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.53,61.11333,46.57,61.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637099161578: \"dcdf231a-8683-40b7-a0f8-75713d70e917\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":510563
+        "gn:id":510563,
+        "ovtr:id":"dcdf231a-8683-40b7-a0f8-75713d70e917"
     },
     "wof:country":"RU",
     "wof:geomhash":"61a15d5e048c514af8d9f495f6a10fbc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293411279,
-    "wof:lastmodified":1566619285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pesegovo",
     "wof:parent_id":1108734627,
     "wof:placetype":"locality",

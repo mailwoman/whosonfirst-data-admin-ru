@@ -26,6 +26,12 @@
     "lbl:bbox":"36.75998,60.77309,36.79998,60.81309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077466896966: \"767554f2-bac9-42ef-bb6e-579799fedb45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488186
+        "gn:id":488186,
+        "ovtr:id":"767554f2-bac9-42ef-bb6e-579799fedb45"
     },
     "wof:country":"RU",
     "wof:geomhash":"fe2aa51f7171ddc3d60f9c5ae4d9b55c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243395421,
-    "wof:lastmodified":1566631386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Startseva",
     "wof:parent_id":890483547,
     "wof:placetype":"locality",

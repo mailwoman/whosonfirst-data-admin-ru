@@ -26,6 +26,12 @@
     "lbl:bbox":"34.30002,57.01546,34.34002,57.05546",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732375731252: \"95581770-8eef-444d-93db-62cab9d4bd3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":511545
+        "gn:id":511545,
+        "ovtr:id":"95581770-8eef-444d-93db-62cab9d4bd3c"
     },
     "wof:country":"RU",
     "wof:geomhash":"2d47d5fa2563e8387598d1bae6fdb0fc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259810989,
-    "wof:lastmodified":1566634482,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pepelikha",
     "wof:parent_id":1108734853,
     "wof:placetype":"locality",

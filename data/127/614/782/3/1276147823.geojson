@@ -27,6 +27,12 @@
     "lbl:bbox":"35.74139,55.35083,35.78139,55.39083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068296223723: \"4cd58253-625e-4c8b-a771-739a5e94f276\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":571983
+        "gn:id":571983,
+        "ovtr:id":"4cd58253-625e-4c8b-a771-739a5e94f276"
     },
     "wof:country":"RU",
     "wof:geomhash":"47569ad6c6ec07736637613ea5e81a92",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276147823,
-    "wof:lastmodified":1566621990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bortenevo",
     "wof:parent_id":1108735221,
     "wof:placetype":"locality",

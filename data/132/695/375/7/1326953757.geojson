@@ -26,6 +26,12 @@
     "lbl:bbox":"40.3583,57.67805,40.3983,57.71805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736438503688: \"fee8f4f1-85d4-475c-9abd-c9eeb4798fb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641836
+        "gn:id":6641836,
+        "ovtr:id":"fee8f4f1-85d4-475c-9abd-c9eeb4798fb5"
     },
     "wof:country":"RU",
     "wof:geomhash":"60dfe570bcb4aeed78406848b64c1731",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326953757,
-    "wof:lastmodified":1566613601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Privolzhskiy",
     "wof:parent_id":1108735333,
     "wof:placetype":"locality",

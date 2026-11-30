@@ -26,6 +26,12 @@
     "lbl:bbox":"65.55778,55.27917,65.59778,55.31917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656772316092: \"ca523616-e5fd-4204-9c4b-1f93ef188c98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1542654
+        "gn:id":1542654,
+        "ovtr:id":"ca523616-e5fd-4204-9c4b-1f93ef188c98"
     },
     "wof:country":"RU",
     "wof:geomhash":"4d04db95dc6fb191028fabe5c7f7fb1b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310143957,
-    "wof:lastmodified":1566627758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svetlyye Polyany",
     "wof:parent_id":1108734325,
     "wof:placetype":"locality",

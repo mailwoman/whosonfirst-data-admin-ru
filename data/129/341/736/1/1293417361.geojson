@@ -26,6 +26,12 @@
     "lbl:bbox":"35.63111,55.50889,35.67111,55.54889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8606283498878: \"fc30ba8b-1adb-44e7-85b4-25c2254c9b83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":505632
+        "gn:id":505632,
+        "ovtr:id":"fc30ba8b-1adb-44e7-85b4-25c2254c9b83"
     },
     "wof:country":"RU",
     "wof:geomhash":"a2bddf39111ef74ab047b8edec7ee2e0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293417361,
-    "wof:lastmodified":1566619265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prasolovo",
     "wof:parent_id":1108735221,
     "wof:placetype":"locality",

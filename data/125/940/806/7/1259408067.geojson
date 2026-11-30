@@ -26,6 +26,12 @@
     "lbl:bbox":"37.0133,57.213,37.0533,57.253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388662677230: \"2925529e-0942-4f32-9e28-ca422eecb9b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7586565
+        "gn:id":7586565,
+        "ovtr:id":"2925529e-0942-4f32-9e28-ca422eecb9b6"
     },
     "wof:country":"RU",
     "wof:geomhash":"c971dc690262b440d6988917cde3bd6a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259408067,
-    "wof:lastmodified":1566633803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Somnitsa",
     "wof:parent_id":890482991,
     "wof:placetype":"locality",

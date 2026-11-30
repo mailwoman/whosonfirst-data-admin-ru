@@ -27,6 +27,12 @@
     "lbl:bbox":"33.36333,62.29667,33.40333,62.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647728083466: \"1c326b4e-5826-44c1-848e-1264c0919af7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":562529
+        "gn:id":562529,
+        "ovtr:id":"1c326b4e-5826-44c1-848e-1264c0919af7"
     },
     "wof:country":"RU",
     "wof:geomhash":"3293616a4bcd60c3b42bb1eba9aca75d",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293051845,
-    "wof:lastmodified":1566620357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fomin-Navolok",
     "wof:parent_id":890486097,
     "wof:placetype":"locality",

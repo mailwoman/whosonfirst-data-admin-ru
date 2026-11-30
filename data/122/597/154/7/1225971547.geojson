@@ -26,6 +26,12 @@
     "lbl:bbox":"43.46957,55.29528,43.50957,55.33528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772453361244: \"580d4e90-1e04-4803-8092-a04751812383\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419853
+        "gn:id":6419853,
+        "ovtr:id":"580d4e90-1e04-4803-8092-a04751812383"
     },
     "wof:country":"RU",
     "wof:geomhash":"b129051cd503daa9f9ecdeee1eaf1d31",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225971547,
-    "wof:lastmodified":1566635774,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vinyayevo",
     "wof:parent_id":890484307,
     "wof:placetype":"locality",

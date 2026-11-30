@@ -26,6 +26,12 @@
     "lbl:bbox":"32.0274,56.29154,32.0674,56.33154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060138475114: \"b9dcde0f-19c9-49de-99a2-ea9ba42a25d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":518804
+        "gn:id":518804,
+        "ovtr:id":"b9dcde0f-19c9-49de-99a2-ea9ba42a25d0"
     },
     "wof:country":"RU",
     "wof:geomhash":"6434bb446d212134a61b70c37c4d2073",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293417127,
-    "wof:lastmodified":1566619288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoivanovskoye",
     "wof:parent_id":1108737863,
     "wof:placetype":"locality",

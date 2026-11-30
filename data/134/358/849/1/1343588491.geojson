@@ -26,6 +26,12 @@
     "lbl:bbox":"39.03836,52.01985,39.07836,52.05985",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179644986722: \"27c69096-3da1-4ffb-9e66-92177d80b365\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":562541
+        "gn:id":562541,
+        "ovtr:id":"27c69096-3da1-4ffb-9e66-92177d80b365"
     },
     "wof:country":"RU",
     "wof:geomhash":"1260bac071f03b7c6c99e966cc9d35c2",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343588491,
-    "wof:lastmodified":1566617695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fomina-Negachevka",
     "wof:parent_id":1108734369,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.27264,58.07787,31.31264,58.11787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671557677385: \"e7964636-42f0-4ca0-8332-3cb80aa17e4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463007
+        "gn:id":463007,
+        "ovtr:id":"e7964636-42f0-4ca0-8332-3cb80aa17e4c"
     },
     "wof:country":"RU",
     "wof:geomhash":"c1b3513d5c55e7dfd079bc4373097785",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243481487,
-    "wof:lastmodified":1566632020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhiloy Chernets",
     "wof:parent_id":1108736803,
     "wof:placetype":"locality",

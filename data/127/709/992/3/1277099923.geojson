@@ -26,6 +26,12 @@
     "lbl:bbox":"34.42905,58.54641,34.46905,58.58641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364843159339: \"74864a8d-e90d-4e8d-8e48-f68075e76f0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":555527
+        "gn:id":555527,
+        "ovtr:id":"74864a8d-e90d-4e8d-8e48-f68075e76f0a"
     },
     "wof:country":"RU",
     "wof:geomhash":"7e3eba8baf56556ff37edf215d1749b0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277099923,
-    "wof:lastmodified":1566620998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivanova Gora",
     "wof:parent_id":1108735211,
     "wof:placetype":"locality",

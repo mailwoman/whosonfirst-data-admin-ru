@@ -26,6 +26,12 @@
     "lbl:bbox":"53.64367,56.94441,53.68367,56.98441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862206192885: \"02e6079f-620b-437f-89db-a7eff7fa9e7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475513
+        "gn:id":475513,
+        "ovtr:id":"02e6079f-620b-437f-89db-a7eff7fa9e7e"
     },
     "wof:country":"RU",
     "wof:geomhash":"e7d31934b230d86b0455761f22a828cb",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293623311,
-    "wof:lastmodified":1566618825,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhnepozim'",
     "wof:parent_id":1108737709,
     "wof:placetype":"locality",

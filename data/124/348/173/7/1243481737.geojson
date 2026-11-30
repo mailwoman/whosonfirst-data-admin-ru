@@ -26,6 +26,12 @@
     "lbl:bbox":"33.31834,56.79385,33.35834,56.83385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167414049965: \"c8ceed7d-32e0-4d03-9578-de4f0b34bd13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":823073
+        "gn:id":823073,
+        "ovtr:id":"c8ceed7d-32e0-4d03-9578-de4f0b34bd13"
     },
     "wof:country":"RU",
     "wof:geomhash":"a8e05de1df1be9ff8d7e2f8acbb89383",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243481737,
-    "wof:lastmodified":1566631971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polonvka",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

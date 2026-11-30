@@ -26,6 +26,12 @@
     "lbl:bbox":"35.6167,52.531,35.6567,52.571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301248149434: \"60f5424f-17ab-4a41-8a70-7ce7bc4cbdda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818248
+        "gn:id":818248,
+        "ovtr:id":"60f5424f-17ab-4a41-8a70-7ce7bc4cbdda"
     },
     "wof:country":"RU",
     "wof:geomhash":"8ebaea3cea1248ae9ca23da95518f96c",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209446841,
-    "wof:lastmodified":1566625114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gunyavka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

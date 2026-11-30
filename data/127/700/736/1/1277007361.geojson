@@ -26,6 +26,12 @@
     "lbl:bbox":"43.41897,54.21539,43.45897,54.25539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708443040313: \"4b264874-7952-4d0c-8de7-c95c780bb862\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6654244
+        "gn:id":6654244,
+        "ovtr:id":"4b264874-7952-4d0c-8de7-c95c780bb862"
     },
     "wof:country":"RU",
     "wof:geomhash":"26773f53aeded3652ed766a7693d637c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277007361,
-    "wof:lastmodified":1566621029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatarskoye Tenishevo",
     "wof:parent_id":1108732809,
     "wof:placetype":"locality",

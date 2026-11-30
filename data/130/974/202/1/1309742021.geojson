@@ -26,6 +26,12 @@
     "lbl:bbox":"42.38048,56.14258,42.42048,56.18258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146538665716: \"305884e8-b62b-4ed8-a0d5-1ab7fd217c4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609941
+        "gn:id":6609941,
+        "ovtr:id":"305884e8-b62b-4ed8-a0d5-1ab7fd217c4d"
     },
     "wof:country":"RU",
     "wof:geomhash":"b3123238ae10e12aedc8df06cf04c1b3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309742021,
-    "wof:lastmodified":1566630369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gornoye Tatarintsevo",
     "wof:parent_id":1108733915,
     "wof:placetype":"locality",

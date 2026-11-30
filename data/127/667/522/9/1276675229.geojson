@@ -26,6 +26,12 @@
     "lbl:bbox":"38.244,57.9249,38.284,57.9649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920020374683: \"0d41fe89-c3db-49ad-9efd-86ace65154ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587192
+        "gn:id":7587192,
+        "ovtr:id":"0d41fe89-c3db-49ad-9efd-86ace65154ae"
     },
     "wof:country":"RU",
     "wof:geomhash":"8bae17185ca282d7c6386525f155fb11",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276675229,
-    "wof:lastmodified":1566621614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trufanovo",
     "wof:parent_id":890487131,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.99347,52.68384,35.03347,52.72384",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8226577352288: \"25738e41-0804-4dfd-9e51-c8bd7c65eef9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819503
+        "gn:id":819503,
+        "ovtr:id":"25738e41-0804-4dfd-9e51-c8bd7c65eef9"
     },
     "wof:country":"RU",
     "wof:geomhash":"861b9bf885ffdeedc932e3eea19755d4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293089529,
-    "wof:lastmodified":1566618931,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goryakino",
     "wof:parent_id":1108733097,
     "wof:placetype":"locality",

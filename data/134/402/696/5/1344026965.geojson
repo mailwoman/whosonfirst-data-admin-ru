@@ -26,6 +26,12 @@
     "lbl:bbox":"42.39297,57.1673,42.43297,57.2073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065643432461: \"fca59af8-6cb1-4705-aa9e-13b316654869\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6423813
+        "gn:id":6423813,
+        "ovtr:id":"fca59af8-6cb1-4705-aa9e-13b316654869"
     },
     "wof:country":"RU",
     "wof:geomhash":"320f51242e83f7292c975ee7c2f0646f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344026965,
-    "wof:lastmodified":1566618050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kraychikovo",
     "wof:parent_id":1108734427,
     "wof:placetype":"locality",

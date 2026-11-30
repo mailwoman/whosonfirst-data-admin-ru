@@ -26,6 +26,12 @@
     "lbl:bbox":"30.94224,58.13538,30.98224,58.17538",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426708986385: \"a00449ed-df77-4b06-8675-f650d55f3d12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":554325
+        "gn:id":554325,
+        "ovtr:id":"a00449ed-df77-4b06-8675-f650d55f3d12"
     },
     "wof:country":"RU",
     "wof:geomhash":"bc35b2d1d9c39a94ca732513bab7ef6f",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209346397,
-    "wof:lastmodified":1566624692,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalennitsa",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

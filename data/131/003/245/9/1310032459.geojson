@@ -26,6 +26,12 @@
     "lbl:bbox":"42.90404,56.28962,42.94404,56.32962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795129196302: \"1c681661-923b-4ed0-82a4-115087a4a8f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609680
+        "gn:id":6609680,
+        "ovtr:id":"1c681661-923b-4ed0-82a4-115087a4a8f0"
     },
     "wof:country":"RU",
     "wof:geomhash":"9d3f15a56ab427891a9b5fcff11a87ed",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310032459,
-    "wof:lastmodified":1566628515,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyye Udarniki",
     "wof:parent_id":1108737609,
     "wof:placetype":"locality",

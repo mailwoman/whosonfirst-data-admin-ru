@@ -26,6 +26,12 @@
     "lbl:bbox":"34.99453,52.71755,35.03453,52.75755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824904854089: \"7a6443e5-8a3c-4060-94da-6aa5417186f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819498
+        "gn:id":819498,
+        "ovtr:id":"7a6443e5-8a3c-4060-94da-6aa5417186f8"
     },
     "wof:country":"RU",
     "wof:geomhash":"016f91afeafd552a45afa5761234265c",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209309087,
-    "wof:lastmodified":1566623359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shchepyatino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

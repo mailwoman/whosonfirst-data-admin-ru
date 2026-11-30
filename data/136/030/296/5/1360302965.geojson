@@ -26,6 +26,12 @@
     "lbl:bbox":"35.51308,56.02732,35.55308,56.06732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408050877135: \"6b5cf7fc-d122-4c8a-9c05-11b36b8ca093\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6650655
+        "gn:id":6650655,
+        "ovtr:id":"6b5cf7fc-d122-4c8a-9c05-11b36b8ca093"
     },
     "wof:country":"RU",
     "wof:geomhash":"82a18a90d21f55f0ca6166009a57f6f8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360302965,
-    "wof:lastmodified":1566629284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pavlovskoye",
     "wof:parent_id":1108736495,
     "wof:placetype":"locality",

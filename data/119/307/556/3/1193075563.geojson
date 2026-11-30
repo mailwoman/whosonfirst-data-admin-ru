@@ -26,6 +26,12 @@
     "lbl:bbox":"41.62434,58.45369,41.66434,58.49369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251536312358: \"7faa94bc-91c5-4c1d-9b7d-dc2665d1c72c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610318
+        "gn:id":6610318,
+        "ovtr:id":"7faa94bc-91c5-4c1d-9b7d-dc2665d1c72c"
     },
     "wof:country":"RU",
     "wof:geomhash":"085e106a20d4d895466aec62a339faf2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193075563,
-    "wof:lastmodified":1566625402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matveykovo",
     "wof:parent_id":1108733127,
     "wof:placetype":"locality",

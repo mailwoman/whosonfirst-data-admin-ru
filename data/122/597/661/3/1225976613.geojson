@@ -26,6 +26,12 @@
     "lbl:bbox":"91.63537,56.16733,91.67537,56.20733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973315037903: \"27b94f22-7d3d-4095-a6b0-1acca8e542f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610943
+        "gn:id":6610943,
+        "ovtr:id":"27b94f22-7d3d-4095-a6b0-1acca8e542f8"
     },
     "wof:country":"RU",
     "wof:geomhash":"0d6b3d6a735efbe25bf29ebbb2c11942",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225976613,
-    "wof:lastmodified":1566635759,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazharskiy",
     "wof:parent_id":1108734647,
     "wof:placetype":"locality",

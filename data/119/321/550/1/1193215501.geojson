@@ -26,6 +26,12 @@
     "lbl:bbox":"37.93657,45.54008,37.97657,45.58008",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048278774754: \"eacc24a4-c1d2-4229-8b07-cd0ada490c7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":871575
+        "gn:id":871575,
+        "ovtr:id":"eacc24a4-c1d2-4229-8b07-cd0ada490c7c"
     },
     "wof:country":"RU",
     "wof:geomhash":"e68d6dcfa36d93f89e5cd3f81ea42207",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193215501,
-    "wof:lastmodified":1566625983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tselinnyy",
     "wof:parent_id":1108736647,
     "wof:placetype":"locality",

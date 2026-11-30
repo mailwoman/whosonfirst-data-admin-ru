@@ -26,6 +26,12 @@
     "lbl:bbox":"37.13853,54.39789,37.17853,54.43789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317952571930: \"b1c0426f-0d44-449c-85d7-6931b0c63558\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502491
+        "gn:id":7502491,
+        "ovtr:id":"b1c0426f-0d44-449c-85d7-6931b0c63558"
     },
     "wof:country":"RU",
     "wof:geomhash":"5ba05c27598b41984bd23ea00884daf7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326757853,
-    "wof:lastmodified":1566613163,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelenyy Dub",
     "wof:parent_id":1108732705,
     "wof:placetype":"locality",

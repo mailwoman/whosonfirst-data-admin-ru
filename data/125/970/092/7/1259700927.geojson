@@ -26,6 +26,12 @@
     "lbl:bbox":"35.59555,56.94784,35.63555,56.98784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204432789751: \"060606ad-973d-4fe6-a840-3f2fb3690c54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6668312
+        "gn:id":6668312,
+        "ovtr:id":"060606ad-973d-4fe6-a840-3f2fb3690c54"
     },
     "wof:country":"RU",
     "wof:geomhash":"bbb0d9d666cc3d7aa4f5dea0b170ebf6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259700927,
-    "wof:lastmodified":1566633663,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krutyye Gorki",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

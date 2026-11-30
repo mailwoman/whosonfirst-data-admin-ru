@@ -26,6 +26,12 @@
     "lbl:bbox":"36.61465,53.46336,36.65465,53.50336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8420853309522: \"812805f3-c91e-4067-8d13-40e7c4ffbba2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":513682
+        "gn:id":513682,
+        "ovtr:id":"812805f3-c91e-4067-8d13-40e7c4ffbba2"
     },
     "wof:country":"RU",
     "wof:geomhash":"74b541d74fc3c37bb058953cfec8f18f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327061761,
-    "wof:lastmodified":1566612912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ovsyannikova",
     "wof:parent_id":1108733261,
     "wof:placetype":"locality",

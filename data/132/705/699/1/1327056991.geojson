@@ -26,6 +26,12 @@
     "lbl:bbox":"32.83533,56.66268,32.87533,56.70268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952053906539: \"6189f295-6b28-4657-bda0-8a9ff56da887\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7092872
+        "gn:id":7092872,
+        "ovtr:id":"6189f295-6b28-4657-bda0-8a9ff56da887"
     },
     "wof:country":"RU",
     "wof:geomhash":"2556d7d9b39b6551cf0c11f860a80607",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327056991,
-    "wof:lastmodified":1566613922,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tselpany",
     "wof:parent_id":890480055,
     "wof:placetype":"locality",

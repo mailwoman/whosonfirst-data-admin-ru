@@ -17,6 +17,12 @@
     "lbl:bbox":"36.26444,55.43417,36.30444,55.47417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345322841527: \"eb1db686-8188-48d5-9293-b483bcb00492\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:concordances":{
         "gn:id":518572,
         "gp:id":2055015,
+        "ovtr:id":"eb1db686-8188-48d5-9293-b483bcb00492",
         "qs_pg:id":194262
     },
     "wof:country":"RU",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":890479835,
-    "wof:lastmodified":1566630739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Mikhaylovskoye",
     "wof:parent_id":890484215,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.43395,54.92718,36.47395,54.96718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968102315202: \"2741f1bc-a2e6-4dfe-9e16-54ffe78aa756\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818662
+        "gn:id":818662,
+        "ovtr:id":"2741f1bc-a2e6-4dfe-9e16-54ffe78aa756"
     },
     "wof:country":"RU",
     "wof:geomhash":"28f0c408bfd0fee2f61288ede08a2b7a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293259511,
-    "wof:lastmodified":1566619856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lokonskoye",
     "wof:parent_id":1108735035,
     "wof:placetype":"locality",

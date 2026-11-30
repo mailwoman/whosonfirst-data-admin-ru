@@ -26,6 +26,12 @@
     "lbl:bbox":"42.54031,49.30537,42.58031,49.34537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284337491372: \"04aaf06d-312d-43a6-9e95-19c4fd95d43b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":544586
+        "gn:id":544586,
+        "ovtr:id":"04aaf06d-312d-43a6-9e95-19c4fd95d43b"
     },
     "wof:country":"RU",
     "wof:geomhash":"2f9ed2876bd197d814fd69a19481f41d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226291267,
-    "wof:lastmodified":1566634982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korotkovskiy",
     "wof:parent_id":1108736437,
     "wof:placetype":"locality",

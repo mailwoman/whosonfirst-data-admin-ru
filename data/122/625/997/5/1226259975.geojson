@@ -26,6 +26,12 @@
     "lbl:bbox":"37.85338,55.03446,37.89338,55.07446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8453066356483: \"bda7fce3-45da-43af-9f4e-9233abc3e228\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484373
+        "gn:id":484373,
+        "ovtr:id":"bda7fce3-45da-43af-9f4e-9233abc3e228"
     },
     "wof:country":"RU",
     "wof:geomhash":"077fc9e634c5d65eb06204391062351a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226259975,
-    "wof:lastmodified":1566635907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torbeyevo",
     "wof:parent_id":890487149,
     "wof:placetype":"locality",

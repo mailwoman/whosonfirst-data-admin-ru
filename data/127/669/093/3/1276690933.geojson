@@ -26,6 +26,12 @@
     "lbl:bbox":"38.3288,52.6558,38.3688,52.6958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103732818444: \"3cc15372-1dee-4894-9f4e-5f27af100918\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7451861
+        "gn:id":7451861,
+        "ovtr:id":"3cc15372-1dee-4894-9f4e-5f27af100918"
     },
     "wof:country":"RU",
     "wof:geomhash":"61a4693cda204d7f213fa1115c79d666",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276690933,
-    "wof:lastmodified":1566621478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Subochevo",
     "wof:parent_id":1108736785,
     "wof:placetype":"locality",

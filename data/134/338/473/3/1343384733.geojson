@@ -26,6 +26,12 @@
     "lbl:bbox":"40.19311,57.62012,40.23311,57.66012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084437293476: \"f44b1a17-0de2-4263-a6ee-fa8732907ca0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641713
+        "gn:id":6641713,
+        "ovtr:id":"f44b1a17-0de2-4263-a6ee-fa8732907ca0"
     },
     "wof:country":"RU",
     "wof:geomhash":"d69032f3bee57ce8dff53c9fd9520fdc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343384733,
-    "wof:lastmodified":1566615757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyye Chentsy",
     "wof:parent_id":1108735333,
     "wof:placetype":"locality",

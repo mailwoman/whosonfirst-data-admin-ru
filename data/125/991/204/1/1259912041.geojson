@@ -26,6 +26,12 @@
     "lbl:bbox":"48.34536,55.19695,48.38536,55.23695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525118510272: \"1dd0d2f0-a337-4766-ba4c-de3a7ee02a0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":566308
+        "gn:id":566308,
+        "ovtr:id":"1dd0d2f0-a337-4766-ba4c-de3a7ee02a0a"
     },
     "wof:country":"RU",
     "wof:geomhash":"59cdf52d3925ad435f3d09ba63fac2ab",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259912041,
-    "wof:lastmodified":1566633339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Devlikeyevo",
     "wof:parent_id":1108732749,
     "wof:placetype":"locality",

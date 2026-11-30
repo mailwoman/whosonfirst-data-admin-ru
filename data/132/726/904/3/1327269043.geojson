@@ -26,6 +26,12 @@
     "lbl:bbox":"43.71081,54.66163,43.75081,54.70163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066138805052: \"7c22ba19-62fb-41fc-ab3b-cfc5c9f8a7ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659097
+        "gn:id":6659097,
+        "ovtr:id":"7c22ba19-62fb-41fc-ab3b-cfc5c9f8a7ad"
     },
     "wof:country":"RU",
     "wof:geomhash":"3ee881f5f631dd273d50b54e8f9d3a12",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327269043,
-    "wof:lastmodified":1566614645,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryye Russkiye Poshaty",
     "wof:parent_id":1108733475,
     "wof:placetype":"locality",

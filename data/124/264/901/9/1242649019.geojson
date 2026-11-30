@@ -26,6 +26,12 @@
     "lbl:bbox":"46.8065,55.85031,46.8465,55.89031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856167310589: \"d76945c4-6fdb-4503-b0d0-3af5df8bd67d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":520541
+        "gn:id":520541,
+        "ovtr:id":"d76945c4-6fdb-4503-b0d0-3af5df8bd67d"
     },
     "wof:country":"RU",
     "wof:geomhash":"bc362fa9e2237fb0bfed2f0cae35118a",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242649019,
-    "wof:lastmodified":1566632717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniy Pankley",
     "wof:parent_id":1108735197,
     "wof:placetype":"locality",

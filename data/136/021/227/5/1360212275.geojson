@@ -26,6 +26,12 @@
     "lbl:bbox":"46.99643,52.83098,47.03643,52.87098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332475395667: \"0e94825e-52d2-41d7-931e-959b641637a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701780
+        "gn:id":6701780,
+        "ovtr:id":"0e94825e-52d2-41d7-931e-959b641637a7"
     },
     "wof:country":"RU",
     "wof:geomhash":"50fd490999e313d347cc33647524697e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360212275,
-    "wof:lastmodified":1566629667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lapayevka",
     "wof:parent_id":890480705,
     "wof:placetype":"locality",

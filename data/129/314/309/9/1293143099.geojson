@@ -26,6 +26,12 @@
     "lbl:bbox":"64.75972,55.88028,64.79972,55.92028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475375621838: \"8ed6166a-2754-4e2e-ba85-cb611c44030c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1542064
+        "gn:id":1542064,
+        "ovtr:id":"8ed6166a-2754-4e2e-ba85-cb611c44030c"
     },
     "wof:country":"RU",
     "wof:geomhash":"67f6c2a9cb190b4a74a8f92d1e41a39f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293143099,
-    "wof:lastmodified":1566619761,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asyamovlova",
     "wof:parent_id":1108734277,
     "wof:placetype":"locality",

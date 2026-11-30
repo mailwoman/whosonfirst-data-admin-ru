@@ -26,6 +26,12 @@
     "lbl:bbox":"39.95164,57.97936,39.99164,58.01936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205835616397: \"90705b77-0fe8-422b-9056-cc1adf56fd38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7078386
+        "gn:id":7078386,
+        "ovtr:id":"90705b77-0fe8-422b-9056-cc1adf56fd38"
     },
     "wof:country":"RU",
     "wof:geomhash":"b41328dc9b2cd1ce194c69e468fc02e0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293421739,
-    "wof:lastmodified":1566620560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bokarevo",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

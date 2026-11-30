@@ -26,6 +26,12 @@
     "lbl:bbox":"40.83463,56.05581,40.87463,56.09581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019392536613: \"913446c3-2f2b-4a34-b4de-75c66c752e43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7042396
+        "gn:id":7042396,
+        "ovtr:id":"913446c3-2f2b-4a34-b4de-75c66c752e43"
     },
     "wof:country":"RU",
     "wof:geomhash":"3c15e9af3245fc23477d9b47e03cb6c4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193164473,
-    "wof:lastmodified":1566625827,
+    "wof:lastmodified":1796066469,
     "wof:name":"Myzinskoye Torfopredpriyatiye",
     "wof:parent_id":890480539,
     "wof:placetype":"locality",

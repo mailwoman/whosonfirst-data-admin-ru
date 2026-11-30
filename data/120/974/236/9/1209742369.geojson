@@ -26,6 +26,12 @@
     "lbl:bbox":"31.83172,55.02622,31.87172,55.06622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059192082266: \"a8ece108-88de-4353-9d8e-227dcdaab000\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488513
+        "gn:id":488513,
+        "ovtr:id":"a8ece108-88de-4353-9d8e-227dcdaab000"
     },
     "wof:country":"RU",
     "wof:geomhash":"1b3301091b852a1302aa36d80d96b34f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209742369,
-    "wof:lastmodified":1566624913,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Apol'ye",
     "wof:parent_id":1108736669,
     "wof:placetype":"locality",

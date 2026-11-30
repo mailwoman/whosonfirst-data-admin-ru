@@ -26,6 +26,12 @@
     "lbl:bbox":"38.17331,54.89275,38.21331,54.93275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608266182415: \"21df4f25-1463-407e-a6e1-cb61cbe352da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":549928
+        "gn:id":549928,
+        "ovtr:id":"21df4f25-1463-407e-a6e1-cb61cbe352da"
     },
     "wof:country":"RU",
     "wof:geomhash":"8bde5ca9b728f662bceb63a1cc3143e0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243199193,
-    "wof:lastmodified":1566633231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khochemy",
     "wof:parent_id":890487149,
     "wof:placetype":"locality",

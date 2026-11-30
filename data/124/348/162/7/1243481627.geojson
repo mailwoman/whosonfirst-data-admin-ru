@@ -26,6 +26,12 @@
     "lbl:bbox":"36.4069,57.1381,36.4469,57.1781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378815459785: \"b59ccc9e-d8ce-4d16-9f0e-f0301843588c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7605910
+        "gn:id":7605910,
+        "ovtr:id":"b59ccc9e-d8ce-4d16-9f0e-f0301843588c"
     },
     "wof:country":"RU",
     "wof:geomhash":"cc6f38ad18056c80391b2bc30ddecabd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243481627,
-    "wof:lastmodified":1566631984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoryazanchikha",
     "wof:parent_id":1108736273,
     "wof:placetype":"locality",

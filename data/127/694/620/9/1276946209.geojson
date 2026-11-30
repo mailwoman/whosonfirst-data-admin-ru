@@ -26,6 +26,12 @@
     "lbl:bbox":"20.88948,54.37218,20.92948,54.41218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517119789160: \"45e5c82a-8871-4e90-acbe-0c887d14a55c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825835
+        "gn:id":825835,
+        "ovtr:id":"45e5c82a-8871-4e90-acbe-0c887d14a55c"
     },
     "wof:country":"RU",
     "wof:geomhash":"07e74feb2494a8d9e99e5a1a6fdb56ac",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276946209,
-    "wof:lastmodified":1566621517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svobodnoye",
     "wof:parent_id":890483451,
     "wof:placetype":"locality",

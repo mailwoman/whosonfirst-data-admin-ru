@@ -26,6 +26,12 @@
     "lbl:bbox":"33.81838,54.341,33.85838,54.381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335140458752: \"36e25363-a657-41c9-a95e-35c018ef76eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":810928
+        "gn:id":810928,
+        "ovtr:id":"36e25363-a657-41c9-a95e-35c018ef76eb"
     },
     "wof:country":"RU",
     "wof:geomhash":"678db3d357fd2f7b9cfbdc2e98c1286c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293656543,
-    "wof:lastmodified":1566618821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sin'gayevo",
     "wof:parent_id":1108736765,
     "wof:placetype":"locality",

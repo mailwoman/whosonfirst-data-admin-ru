@@ -26,6 +26,12 @@
     "lbl:bbox":"41.50748,57.56388,41.54748,57.60388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340131647074: \"2c81adef-442d-423a-87b5-1189330d1e4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6283205
+        "gn:id":6283205,
+        "ovtr:id":"2c81adef-442d-423a-87b5-1189330d1e4b"
     },
     "wof:country":"RU",
     "wof:geomhash":"3af2f29b90a4a8c8f03185a92ab13e60",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293922375,
-    "wof:lastmodified":1566619946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Temnyye Rogachi",
     "wof:parent_id":890485451,
     "wof:placetype":"locality",

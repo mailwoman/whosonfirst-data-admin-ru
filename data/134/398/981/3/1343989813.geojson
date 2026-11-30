@@ -26,6 +26,12 @@
     "lbl:bbox":"60.93604,59.12909,60.97604,59.16909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204073552143: \"f0401257-2c2f-4ea1-854b-4c7593b094a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1500190
+        "gn:id":1500190,
+        "ovtr:id":"f0401257-2c2f-4ea1-854b-4c7593b094a8"
     },
     "wof:country":"RU",
     "wof:geomhash":"8420890dfaee8d08ab2015b0426f9071",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343989813,
-    "wof:lastmodified":1566615960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lyalya-Titovo",
     "wof:parent_id":1108735511,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.20946,58.31086,40.24946,58.35086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747108466053: \"87110e25-cb1d-4bab-a49e-1aa1b2917405\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6312115
+        "gn:id":6312115,
+        "ovtr:id":"87110e25-cb1d-4bab-a49e-1aa1b2917405"
     },
     "wof:country":"RU",
     "wof:geomhash":"c1c817888a43b120ca14e9854ffc851a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209432305,
-    "wof:lastmodified":1566625180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zabolot'ye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2985,58.2671,48.3385,58.3071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047478531377: \"9d976ab6-e010-4f00-8fcc-0e35d31d4c69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7794343
+        "gn:id":7794343,
+        "ovtr:id":"9d976ab6-e010-4f00-8fcc-0e35d31d4c69"
     },
     "wof:country":"RU",
     "wof:geomhash":"b2342526b8335c71760a974a723b47ba",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360026605,
-    "wof:lastmodified":1566629811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pugyrenki",
     "wof:parent_id":1108734619,
     "wof:placetype":"locality",

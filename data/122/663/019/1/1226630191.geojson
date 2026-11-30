@@ -26,6 +26,12 @@
     "lbl:bbox":"36.41651,50.53402,36.45651,50.57402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572351715643: \"cbe010c1-9edb-4d09-8633-4bd96c87c3a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6732002
+        "gn:id":6732002,
+        "ovtr:id":"cbe010c1-9edb-4d09-8633-4bd96c87c3a8"
     },
     "wof:country":"RU",
     "wof:geomhash":"9b4da69caef23d01bdd68c796e994a49",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226630191,
-    "wof:lastmodified":1566636361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Komsomol'skiy",
     "wof:parent_id":1108732931,
     "wof:placetype":"locality",

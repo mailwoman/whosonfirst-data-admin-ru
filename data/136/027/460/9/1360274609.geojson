@@ -26,6 +26,12 @@
     "lbl:bbox":"36.85666,50.41402,36.89666,50.45402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8133493863073: \"85e94366-5a73-489f-a602-72f105e91a09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":807367
+        "gn:id":807367,
+        "ovtr:id":"85e94366-5a73-489f-a602-72f105e91a09"
     },
     "wof:country":"RU",
     "wof:geomhash":"ab7268b1b678f2b11690cab472fb85e9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360274609,
-    "wof:lastmodified":1566629454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shebekinskiy",
     "wof:parent_id":1108736535,
     "wof:placetype":"locality",

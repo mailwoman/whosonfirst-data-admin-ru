@@ -26,6 +26,12 @@
     "lbl:bbox":"38.24727,54.72852,38.28727,54.76852",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462553582435: \"1d8475e9-169d-40ef-b865-315b7b6c7325\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":469519
+        "gn:id":469519,
+        "ovtr:id":"1d8475e9-169d-40ef-b865-315b7b6c7325"
     },
     "wof:country":"RU",
     "wof:geomhash":"cd62bbd7cc6b474215713bc7ca2df82e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193048329,
-    "wof:lastmodified":1566625638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakovskoye",
     "wof:parent_id":890483557,
     "wof:placetype":"locality",

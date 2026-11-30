@@ -26,6 +26,12 @@
     "lbl:bbox":"31.67647,56.33312,31.71647,56.37312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8642634939340: \"2ba526f2-6c4b-4430-b5ce-bb1f2e66cec8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7525321
+        "gn:id":7525321,
+        "ovtr:id":"2ba526f2-6c4b-4430-b5ce-bb1f2e66cec8"
     },
     "wof:country":"RU",
     "wof:geomhash":"7bfc598ed86c77071809d2d09fe477b7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243094309,
-    "wof:lastmodified":1566631175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyy Bor",
     "wof:parent_id":1108737863,
     "wof:placetype":"locality",

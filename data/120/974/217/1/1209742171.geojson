@@ -26,6 +26,12 @@
     "lbl:bbox":"36.39058,53.16366,36.43058,53.20366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085325609220: \"88471ec8-a538-49c9-ab31-a644ba36e1b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472895
+        "gn:id":472895,
+        "ovtr:id":"88471ec8-a538-49c9-ab31-a644ba36e1b1"
     },
     "wof:country":"RU",
     "wof:geomhash":"baf4daa432609f966bed93fd788abd48",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1209742171,
-    "wof:lastmodified":1566624855,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voin Pervyy",
     "wof:parent_id":1108735081,
     "wof:placetype":"locality",

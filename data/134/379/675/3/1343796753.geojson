@@ -26,6 +26,12 @@
     "lbl:bbox":"134.64746,46.54588,134.68746,46.58588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743118927100: \"80a2ddf9-5fc9-40dc-a8d0-e5623f44010e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2013567
+        "gn:id":2013567,
+        "ovtr:id":"80a2ddf9-5fc9-40dc-a8d0-e5623f44010e"
     },
     "wof:country":"RU",
     "wof:geomhash":"f503b245041e22e30aa434b7cadd96c2",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343796753,
-    "wof:lastmodified":1566616745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Pereval",
     "wof:parent_id":1108735957,
     "wof:placetype":"locality",

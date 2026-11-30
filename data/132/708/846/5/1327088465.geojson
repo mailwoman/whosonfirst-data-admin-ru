@@ -26,6 +26,12 @@
     "lbl:bbox":"50.99562,56.26927,51.03562,56.30927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399722298381: \"4a8b808e-f68d-4e55-a049-bd3160b86d7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475118
+        "gn:id":475118,
+        "ovtr:id":"4a8b808e-f68d-4e55-a049-bd3160b86d7f"
     },
     "wof:country":"RU",
     "wof:geomhash":"fb9f0ff1ff371219c268895a4a17b505",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327088465,
-    "wof:lastmodified":1566612928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Iziverki",
     "wof:parent_id":1108737487,
     "wof:placetype":"locality",

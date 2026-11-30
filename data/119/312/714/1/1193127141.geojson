@@ -26,6 +26,12 @@
     "lbl:bbox":"55.24713,55.94448,55.28713,55.98448",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8526365774762: \"111d1696-05b3-44d9-8983-454865c75653\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -159,7 +165,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":584467
+        "gn:id":584467,
+        "ovtr:id":"111d1696-05b3-44d9-8983-454865c75653"
     },
     "wof:country":"RU",
     "wof:geomhash":"dd2fb09e67656b6af4443cef4840f575",
@@ -174,7 +181,7 @@
         }
     ],
     "wof:id":1193127141,
-    "wof:lastmodified":1566625535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abdulino",
     "wof:parent_id":1108733131,
     "wof:placetype":"locality",

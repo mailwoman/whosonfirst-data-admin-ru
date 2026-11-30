@@ -26,6 +26,12 @@
     "lbl:bbox":"33.69491,54.26177,33.73491,54.30177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246446900903: \"311e117f-d035-4607-aa0c-9fb8c6880302\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481867
+        "gn:id":481867,
+        "ovtr:id":"311e117f-d035-4607-aa0c-9fb8c6880302"
     },
     "wof:country":"RU",
     "wof:geomhash":"3546f05d826fbe6474904205a29c64cd",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360052895,
-    "wof:lastmodified":1566629798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trashkovichi",
     "wof:parent_id":1108734775,
     "wof:placetype":"locality",

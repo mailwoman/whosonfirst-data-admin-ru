@@ -26,6 +26,12 @@
     "lbl:bbox":"41.81503,60.42891,41.85503,60.46891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343925730024: \"2b81df6a-fd5f-43fd-a4bc-1c9363a356df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476961
+        "gn:id":476961,
+        "ovtr:id":"2b81df6a-fd5f-43fd-a4bc-1c9363a356df"
     },
     "wof:country":"RU",
     "wof:geomhash":"b126dd1b77b729f564fbd307e7b24658",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243581527,
-    "wof:lastmodified":1566632352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varsen'yevskaya",
     "wof:parent_id":1108737379,
     "wof:placetype":"locality",

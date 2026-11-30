@@ -26,6 +26,12 @@
     "lbl:bbox":"35.22806,57.86,35.26806,57.9",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117399093833: \"1e4e2a80-32c7-4dd7-8a6b-09415fcfcb64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":857549
+        "gn:id":857549,
+        "ovtr:id":"1e4e2a80-32c7-4dd7-8a6b-09415fcfcb64"
     },
     "wof:country":"RU",
     "wof:geomhash":"516d370d462bba67434400079b93e6e2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344174289,
-    "wof:lastmodified":1566617866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yedutino",
     "wof:parent_id":1108737137,
     "wof:placetype":"locality",

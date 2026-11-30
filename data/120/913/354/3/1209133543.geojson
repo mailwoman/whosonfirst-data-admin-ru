@@ -26,6 +26,12 @@
     "lbl:bbox":"31.42358,54.23333,31.46358,54.27333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598462146215: \"f56c91c9-e29b-4590-9960-d208a8f92d97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488814
+        "gn:id":488814,
+        "ovtr:id":"f56c91c9-e29b-4590-9960-d208a8f92d97"
     },
     "wof:country":"RU",
     "wof:geomhash":"d856ece6ae6669613bfdcd1b63bc4f65",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209133543,
-    "wof:lastmodified":1566624045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staro-Kadino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

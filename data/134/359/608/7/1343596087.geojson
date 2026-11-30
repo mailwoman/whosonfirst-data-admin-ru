@@ -26,6 +26,12 @@
     "lbl:bbox":"57.99987,56.27683,58.03987,56.31683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000903243629: \"60c29f6d-3bee-459c-959b-5d5d0cce254b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475184
+        "gn:id":475184,
+        "ovtr:id":"60c29f6d-3bee-459c-959b-5d5d0cce254b"
     },
     "wof:country":"RU",
     "wof:geomhash":"6154d9c4fecc4a9c6a279ac22525ea63",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343596087,
-    "wof:lastmodified":1566617411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Bugalysh",
     "wof:parent_id":1108735243,
     "wof:placetype":"locality",

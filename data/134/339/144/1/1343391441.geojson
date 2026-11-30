@@ -26,6 +26,12 @@
     "lbl:bbox":"31.15405,59.59291,31.19405,59.63291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365191689666: \"9ebfc4fc-496a-441a-a096-285d2808824e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8630160
+        "gn:id":8630160,
+        "ovtr:id":"9ebfc4fc-496a-441a-a096-285d2808824e"
     },
     "wof:country":"RU",
     "wof:geomhash":"e0313be7196e28c63763ead2f44bdfce",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343391441,
-    "wof:lastmodified":1566616100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroselje",
     "wof:parent_id":890480069,
     "wof:placetype":"locality",

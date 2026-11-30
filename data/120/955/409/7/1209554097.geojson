@@ -26,6 +26,12 @@
     "lbl:bbox":"42.17716,57.79928,42.21716,57.83928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686149805767: \"88d20672-a2ee-464f-b53b-7633f0d34f5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6423287
+        "gn:id":6423287,
+        "ovtr:id":"88d20672-a2ee-464f-b53b-7633f0d34f5e"
     },
     "wof:country":"RU",
     "wof:geomhash":"bbc36da428b3e2f7498a182a9e10726f",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209554097,
-    "wof:lastmodified":1566623562,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulyayevka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

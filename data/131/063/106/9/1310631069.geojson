@@ -26,6 +26,12 @@
     "lbl:bbox":"36.77806,55.91806,36.81806,55.95806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579125729338: \"992510b0-0e4a-488a-900f-9a017582e5e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820140
+        "gn:id":820140,
+        "ovtr:id":"992510b0-0e4a-488a-900f-9a017582e5e0"
     },
     "wof:country":"RU",
     "wof:geomhash":"beca53a8c19d49fdd14a9651860506d8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310631069,
-    "wof:lastmodified":1566628157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gelebovo-Izbishchi",
     "wof:parent_id":890480477,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"43.74172,56.46196,43.78172,56.50196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954133396297: \"042f81fb-2a54-4ec3-aee2-01897e0d7a0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6607783
+        "gn:id":6607783,
+        "ovtr:id":"042f81fb-2a54-4ec3-aee2-01897e0d7a0e"
     },
     "wof:country":"RU",
     "wof:geomhash":"f9770f016f77ef1aab900ef07594984e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259711043,
-    "wof:lastmodified":1566633832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelkhovo",
     "wof:parent_id":1108733691,
     "wof:placetype":"locality",

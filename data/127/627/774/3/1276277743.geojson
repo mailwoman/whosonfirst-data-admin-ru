@@ -26,6 +26,12 @@
     "lbl:bbox":"32.98738,61.72305,33.02738,61.76305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596673965651: \"df0cfbc4-ee27-4d28-88ad-301fc0448f1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":557736
+        "gn:id":557736,
+        "ovtr:id":"df0cfbc4-ee27-4d28-88ad-301fc0448f1a"
     },
     "wof:country":"RU",
     "wof:geomhash":"642afd8947d04e8d47c0acd339c42222",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276277743,
-    "wof:lastmodified":1566621369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gut Sel'ga",
     "wof:parent_id":1108735995,
     "wof:placetype":"locality",

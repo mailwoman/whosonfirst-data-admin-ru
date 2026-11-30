@@ -26,6 +26,12 @@
     "lbl:bbox":"46.2026,59.0957,46.2426,59.1357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227647837316: \"d9c62383-6e13-489b-a627-e0b1d1533928\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7496226
+        "gn:id":7496226,
+        "ovtr:id":"d9c62383-6e13-489b-a627-e0b1d1533928"
     },
     "wof:country":"RU",
     "wof:geomhash":"4d4ffe2ab3b54f64699f7dcb2b789dac",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242817249,
-    "wof:lastmodified":1566631660,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyy Zavryag",
     "wof:parent_id":1108735779,
     "wof:placetype":"locality",

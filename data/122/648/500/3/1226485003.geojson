@@ -26,6 +26,12 @@
     "lbl:bbox":"41.73088,57.87665,41.77088,57.91665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996794430564: \"e4883c1e-2fde-4d90-90b6-acb20914e0c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6283010
+        "gn:id":6283010,
+        "ovtr:id":"e4883c1e-2fde-4d90-90b6-acb20914e0c1"
     },
     "wof:country":"RU",
     "wof:geomhash":"889edb4c1739c891e0e5edfde53a6778",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226485003,
-    "wof:lastmodified":1566636306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dvorishchi",
     "wof:parent_id":1108736823,
     "wof:placetype":"locality",

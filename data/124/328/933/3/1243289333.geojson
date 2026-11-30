@@ -26,6 +26,12 @@
     "lbl:bbox":"35.9427,53.46135,35.9827,53.50135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536797628533: \"007bad42-2de6-48f8-b911-6a3116f1c71d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":549849
+        "gn:id":549849,
+        "ovtr:id":"007bad42-2de6-48f8-b911-6a3116f1c71d"
     },
     "wof:country":"RU",
     "wof:geomhash":"2fad4f9d6385319474e9a6d952f47476",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243289333,
-    "wof:lastmodified":1566633114,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khokholevo",
     "wof:parent_id":1108733089,
     "wof:placetype":"locality",

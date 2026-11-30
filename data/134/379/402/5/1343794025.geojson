@@ -26,6 +26,12 @@
     "lbl:bbox":"38.7781,54.87266,38.8181,54.91266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160319740114: \"0a9f689c-87ba-4e8a-99c0-2cc7341348d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":489866
+        "gn:id":489866,
+        "ovtr:id":"0a9f689c-87ba-4e8a-99c0-2cc7341348d8"
     },
     "wof:country":"RU",
     "wof:geomhash":"d690cfb7b94ada4e098a083b76f7165f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343794025,
-    "wof:lastmodified":1566616799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Spas-Doschatyy",
     "wof:parent_id":1108737883,
     "wof:placetype":"locality",

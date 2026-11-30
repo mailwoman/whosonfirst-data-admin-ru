@@ -26,6 +26,12 @@
     "lbl:bbox":"43.66869,56.56414,43.70869,56.60414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147498291081: \"f354da66-0ec8-477b-a7da-5fb1d2743eab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608095
+        "gn:id":6608095,
+        "ovtr:id":"f354da66-0ec8-477b-a7da-5fb1d2743eab"
     },
     "wof:country":"RU",
     "wof:geomhash":"9547151399e42292315508774fb9f574",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226260249,
-    "wof:lastmodified":1566634762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozhukhova",
     "wof:parent_id":1108733691,
     "wof:placetype":"locality",

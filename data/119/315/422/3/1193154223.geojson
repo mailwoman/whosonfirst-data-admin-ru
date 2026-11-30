@@ -26,6 +26,12 @@
     "lbl:bbox":"39.36442,55.70871,39.40442,55.74871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424693587812: \"baabb825-2cfc-450c-90b7-a60c5daf6027\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":529485
+        "gn:id":529485,
+        "ovtr:id":"baabb825-2cfc-450c-90b7-a60c5daf6027"
     },
     "wof:country":"RU",
     "wof:geomhash":"f4459676dd5232f2adc81d5eb733209a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193154223,
-    "wof:lastmodified":1566625506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manuylova",
     "wof:parent_id":890483457,
     "wof:placetype":"locality",

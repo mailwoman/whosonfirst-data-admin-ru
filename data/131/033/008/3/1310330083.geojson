@@ -26,6 +26,12 @@
     "lbl:bbox":"35.7204,51.9995,35.7604,52.0395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092013802641: \"0a9ab130-b01a-4905-914d-64d1f216f8ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":502130
+        "gn:id":502130,
+        "ovtr:id":"0a9ab130-b01a-4905-914d-64d1f216f8ab"
     },
     "wof:country":"RU",
     "wof:geomhash":"87d4e0c4bf67e150eaa58b214d29af65",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310330083,
-    "wof:lastmodified":1566628832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Repninka",
     "wof:parent_id":1108733525,
     "wof:placetype":"locality",

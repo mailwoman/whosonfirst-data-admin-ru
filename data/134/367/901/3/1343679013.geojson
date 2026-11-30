@@ -26,6 +26,12 @@
     "lbl:bbox":"35.1944,56.60142,35.2344,56.64142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424331189811: \"1cb50a3a-abf1-47b6-ab61-1b401c716087\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471378
+        "gn:id":471378,
+        "ovtr:id":"1cb50a3a-abf1-47b6-ab61-1b401c716087"
     },
     "wof:country":"RU",
     "wof:geomhash":"57ae01352a4032393b4fbee71d4065de",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343679013,
-    "wof:lastmodified":1566617723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voyevodino",
     "wof:parent_id":1108736787,
     "wof:placetype":"locality",

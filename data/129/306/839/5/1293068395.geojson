@@ -26,6 +26,12 @@
     "lbl:bbox":"35.00223,54.1345,35.04223,54.1745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804192491970: \"a5c8dfa8-1040-480d-84ce-2d080818f362\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817013
+        "gn:id":817013,
+        "ovtr:id":"a5c8dfa8-1040-480d-84ce-2d080818f362"
     },
     "wof:country":"RU",
     "wof:geomhash":"43576950d1861ab9797423123f0a4c1e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293068395,
-    "wof:lastmodified":1566618974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voldayevka",
     "wof:parent_id":1108736831,
     "wof:placetype":"locality",

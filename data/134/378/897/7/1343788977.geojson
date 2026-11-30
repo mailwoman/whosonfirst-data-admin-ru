@@ -26,6 +26,12 @@
     "lbl:bbox":"42.06147,51.79133,42.10147,51.83133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582510401303: \"9df1c7e7-dd18-47a3-8387-f85298fac381\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":802675
+        "gn:id":802675,
+        "ovtr:id":"9df1c7e7-dd18-47a3-8387-f85298fac381"
     },
     "wof:country":"RU",
     "wof:geomhash":"75dae971524a4b5856db2b3e0d8a2d04",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343788977,
-    "wof:lastmodified":1566617285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rogatyy-Prud",
     "wof:parent_id":1108737271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.96417,56.51041,36.00417,56.55041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706051459150: \"56f8032c-4271-4962-a4fa-e3afa7577729\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659146
+        "gn:id":6659146,
+        "ovtr:id":"56f8032c-4271-4962-a4fa-e3afa7577729"
     },
     "wof:country":"RU",
     "wof:geomhash":"8d6cbbc31c34907b39f1b7536aab38f3",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209632423,
-    "wof:lastmodified":1566623393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medvezh'ye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

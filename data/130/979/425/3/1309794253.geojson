@@ -26,6 +26,12 @@
     "lbl:bbox":"34.93188,52.92633,34.97188,52.96633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684657014102: \"bce62988-fffc-4771-a66c-bb17b3b847f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819539
+        "gn:id":819539,
+        "ovtr:id":"bce62988-fffc-4771-a66c-bb17b3b847f1"
     },
     "wof:country":"RU",
     "wof:geomhash":"f95aadfce6a6642237844e38039e8c9e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309794253,
-    "wof:lastmodified":1566630009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nechayeva",
     "wof:parent_id":1108734265,
     "wof:placetype":"locality",

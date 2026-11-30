@@ -26,6 +26,12 @@
     "lbl:bbox":"44.01973,54.21694,44.05973,54.25694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319237451712: \"902fe3d0-3deb-4dfe-88eb-8a369c7eb7c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":489082
+        "gn:id":489082,
+        "ovtr:id":"902fe3d0-3deb-4dfe-88eb-8a369c7eb7c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"236583438b056c8369153bafbc4e130b",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209543155,
-    "wof:lastmodified":1566623200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novaya Samayevka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

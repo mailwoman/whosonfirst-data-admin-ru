@@ -26,6 +26,12 @@
     "lbl:bbox":"32.59071,58.5874,32.63071,58.6274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617699140892: \"db28d907-33b8-4a89-9323-82fdfdaf8956\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":560450
+        "gn:id":560450,
+        "ovtr:id":"db28d907-33b8-4a89-9323-82fdfdaf8956"
     },
     "wof:country":"RU",
     "wof:geomhash":"2c62d53a0547da02be73dce3a19bf106",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276264819,
-    "wof:lastmodified":1566621235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golysheno",
     "wof:parent_id":1108735039,
     "wof:placetype":"locality",

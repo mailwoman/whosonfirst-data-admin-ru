@@ -26,6 +26,12 @@
     "lbl:bbox":"41.74363,58.30544,41.78363,58.34544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451269759678: \"302b921d-2240-4721-8e65-f2da1f792a3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610427
+        "gn:id":6610427,
+        "ovtr:id":"302b921d-2240-4721-8e65-f2da1f792a3e"
     },
     "wof:country":"RU",
     "wof:geomhash":"2f26b5b78b22819dcdbd3b14a211cb3e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225796655,
-    "wof:lastmodified":1566636786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dmitriyevo",
     "wof:parent_id":1108733127,
     "wof:placetype":"locality",

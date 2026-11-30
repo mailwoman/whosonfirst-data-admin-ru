@@ -26,6 +26,12 @@
     "lbl:bbox":"37.2862,53.9781,37.3262,54.0181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717419868201: \"4f01f761-8fe2-4624-87b2-acd2a45da696\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822344
+        "gn:id":822344,
+        "ovtr:id":"4f01f761-8fe2-4624-87b2-acd2a45da696"
     },
     "wof:country":"RU",
     "wof:geomhash":"2864f89fb091735a5015bb4d217832d0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226474201,
-    "wof:lastmodified":1566636027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neratnoye",
     "wof:parent_id":1108736569,
     "wof:placetype":"locality",

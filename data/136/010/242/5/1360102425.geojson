@@ -26,6 +26,12 @@
     "lbl:bbox":"56.83289,57.14591,56.87289,57.18591",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182689890886: \"1788a4a6-8898-40bc-a176-3f3604f7748c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474942
+        "gn:id":474942,
+        "ovtr:id":"1788a4a6-8898-40bc-a176-3f3604f7748c"
     },
     "wof:country":"RU",
     "wof:geomhash":"6801421e823b8444e1407ccd4e6cda7d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360102425,
-    "wof:lastmodified":1566629610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Kungur",
     "wof:parent_id":1108735697,
     "wof:placetype":"locality",

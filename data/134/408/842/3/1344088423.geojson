@@ -26,6 +26,12 @@
     "lbl:bbox":"37.028,55.19351,37.068,55.23351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716223205849: \"11e93965-c493-4ff4-bd5d-e1f6fe40bde0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6415976
+        "gn:id":6415976,
+        "ovtr:id":"11e93965-c493-4ff4-bd5d-e1f6fe40bde0"
     },
     "wof:country":"RU",
     "wof:geomhash":"5754797a93e3e2950bb0581e103f3fa3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344088423,
-    "wof:lastmodified":1566616493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogorodskoye",
     "wof:parent_id":1108735435,
     "wof:placetype":"locality",

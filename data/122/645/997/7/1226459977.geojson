@@ -26,6 +26,12 @@
     "lbl:bbox":"38.8517,57.0028,38.8917,57.0428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8859159043356: \"5123e9aa-22cb-4450-8de9-02c9a545eb2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587464
+        "gn:id":7587464,
+        "ovtr:id":"5123e9aa-22cb-4450-8de9-02c9a545eb2e"
     },
     "wof:country":"RU",
     "wof:geomhash":"4edabebb755442b4695905183bb578d8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226459977,
-    "wof:lastmodified":1566634818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorbynina",
     "wof:parent_id":1108736313,
     "wof:placetype":"locality",

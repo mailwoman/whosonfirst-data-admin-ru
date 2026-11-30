@@ -26,6 +26,12 @@
     "lbl:bbox":"37.76692,54.10747,37.80692,54.14747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899940657133: \"195b4f1b-9c7f-48ff-a1f8-7a0311fa6d9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475048
+        "gn:id":475048,
+        "ovtr:id":"195b4f1b-9c7f-48ff-a1f8-7a0311fa6d9b"
     },
     "wof:country":"RU",
     "wof:geomhash":"1054c52a156ee24b9ee21156cbc557b9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276245833,
-    "wof:lastmodified":1566622311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Prisady",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

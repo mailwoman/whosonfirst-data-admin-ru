@@ -26,6 +26,12 @@
     "lbl:bbox":"51.99172,60.08698,52.03172,60.12698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131976526335: \"23b447b9-ec66-4176-8a50-f3e55b86fdfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":513817
+        "gn:id":513817,
+        "ovtr:id":"23b447b9-ec66-4176-8a50-f3e55b86fdfd"
     },
     "wof:country":"RU",
     "wof:geomhash":"f8e2cfd1b41c4fb98d460548c6d623de",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226589185,
-    "wof:lastmodified":1566635224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Otyabr'skaya",
     "wof:parent_id":1108737335,
     "wof:placetype":"locality",

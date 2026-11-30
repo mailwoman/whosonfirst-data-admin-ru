@@ -26,6 +26,12 @@
     "lbl:bbox":"33.08062,61.39785,33.12062,61.43785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991791685025: \"7278e7ad-57c0-40a8-8c45-64bcbbc485f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":528638
+        "gn:id":528638,
+        "ovtr:id":"7278e7ad-57c0-40a8-8c45-64bcbbc485f8"
     },
     "wof:country":"RU",
     "wof:geomhash":"9e6e04922e9a4c3cb1e8a0bffea28434",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293048175,
-    "wof:lastmodified":1566620064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matchezero",
     "wof:parent_id":1108735671,
     "wof:placetype":"locality",

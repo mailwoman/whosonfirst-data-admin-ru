@@ -26,6 +26,12 @@
     "lbl:bbox":"42.80636,57.36867,42.84636,57.40867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356645670608: \"f369a0b7-4913-4a0e-bcf1-9566d926b7f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6422995
+        "gn:id":6422995,
+        "ovtr:id":"f369a0b7-4913-4a0e-bcf1-9566d926b7f0"
     },
     "wof:country":"RU",
     "wof:geomhash":"f824805a11b6257fbbe912b338e85865",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360254061,
-    "wof:lastmodified":1566629108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Il'inskoye",
     "wof:parent_id":1108734135,
     "wof:placetype":"locality",

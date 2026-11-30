@@ -26,6 +26,12 @@
     "lbl:bbox":"34.82168,56.84463,34.86168,56.88463",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188053616254: \"c6525d1c-ca8e-4f86-a05d-649321073547\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":452037
+        "gn:id":452037,
+        "ovtr:id":"c6525d1c-ca8e-4f86-a05d-649321073547"
     },
     "wof:country":"RU",
     "wof:geomhash":"9b6d7ce87efd1022aec88e052fec050f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343491311,
-    "wof:lastmodified":1566617111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goryanki",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

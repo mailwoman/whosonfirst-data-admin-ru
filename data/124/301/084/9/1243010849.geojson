@@ -26,6 +26,12 @@
     "lbl:bbox":"37.87783,44.88833,37.91783,44.92833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025269084819: \"acae40bf-9708-4742-8f28-c819824bc3cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":559761
+        "gn:id":559761,
+        "ovtr:id":"acae40bf-9708-4742-8f28-c819824bc3cc"
     },
     "wof:country":"RU",
     "wof:geomhash":"efbc5b265b2eeccd22f15e3b82212989",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243010849,
-    "wof:lastmodified":1566631317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gornoveselyy",
     "wof:parent_id":890483377,
     "wof:placetype":"locality",

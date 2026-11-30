@@ -26,6 +26,12 @@
     "lbl:bbox":"35.69789,54.14445,35.73789,54.18445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152519279803: \"7f1dbed5-6424-42bf-b40d-03118deb4dfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":514830
+        "gn:id":514830,
+        "ovtr:id":"7f1dbed5-6424-42bf-b40d-03118deb4dfc"
     },
     "wof:country":"RU",
     "wof:geomhash":"e130c67a938f4ce60f45e7012d556f32",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327189141,
-    "wof:lastmodified":1566614919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pervoye Orlovo",
     "wof:parent_id":1108734643,
     "wof:placetype":"locality",

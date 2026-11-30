@@ -26,6 +26,12 @@
     "lbl:bbox":"38.68562,55.06279,38.72562,55.10279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400755950600: \"da4fc228-5595-44a7-aae3-3f4f5dae6d3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":490814
+        "gn:id":490814,
+        "ovtr:id":"da4fc228-5595-44a7-aae3-3f4f5dae6d3c"
     },
     "wof:country":"RU",
     "wof:geomhash":"d8d723feae8c4d5d96cbe45eeb7f4205",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326953667,
-    "wof:lastmodified":1566613571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solovtsovo",
     "wof:parent_id":890487041,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"127.5232,50.38724,127.5632,50.42724",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370348289371: \"f9e667b6-5bab-42c9-aa31-1e10fd7a6e5e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8507835
+        "gn:id":8507835,
+        "ovtr:id":"f9e667b6-5bab-42c9-aa31-1e10fd7a6e5e"
     },
     "wof:country":"RU",
     "wof:geomhash":"8a5197bf029ed57a8e392f3e12c655f6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344055175,
-    "wof:lastmodified":1566618037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konton-Kommuna",
     "wof:parent_id":890484297,
     "wof:placetype":"locality",

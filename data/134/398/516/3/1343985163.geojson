@@ -26,6 +26,12 @@
     "lbl:bbox":"40.22229,58.09663,40.26229,58.13663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972071508421: \"d41408ad-2725-4154-9bbf-8cd3144a344e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6312168
+        "gn:id":6312168,
+        "ovtr:id":"d41408ad-2725-4154-9bbf-8cd3144a344e"
     },
     "wof:country":"RU",
     "wof:geomhash":"45c02f2d579ca6e6ee21565a629114b2",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343985163,
-    "wof:lastmodified":1566615891,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seleznevo",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

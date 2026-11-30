@@ -26,6 +26,12 @@
     "lbl:bbox":"29.49667,57.21333,29.53667,57.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090419618761: \"ffd948c8-e724-4241-823c-7dc84d80ebb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483192
+        "gn:id":483192,
+        "ovtr:id":"ffd948c8-e724-4241-823c-7dc84d80ebb9"
     },
     "wof:country":"RU",
     "wof:geomhash":"d4af1ca8208aa37ed6f69690c431a89a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276576847,
-    "wof:lastmodified":1566621850,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teterina",
     "wof:parent_id":1108735529,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.00302,57.63382,41.04302,57.67382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440699237732: \"0ae24a46-e9b5-4a34-b916-fefe1a15ad8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6283152
+        "gn:id":6283152,
+        "ovtr:id":"0ae24a46-e9b5-4a34-b916-fefe1a15ad8f"
     },
     "wof:country":"RU",
     "wof:geomhash":"e264c2becac183b7055c9c135ad541be",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226792301,
-    "wof:lastmodified":1566636187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tikhiy Ugolok",
     "wof:parent_id":1108734617,
     "wof:placetype":"locality",

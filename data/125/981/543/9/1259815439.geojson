@@ -26,6 +26,12 @@
     "lbl:bbox":"37.80293,54.67466,37.84293,54.71466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837506994261: \"42c810d1-d80d-4873-a665-7069737f4cb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817197
+        "gn:id":817197,
+        "ovtr:id":"42c810d1-d80d-4873-a665-7069737f4cb0"
     },
     "wof:country":"RU",
     "wof:geomhash":"355a44cc939dd785ffb0a9cc9db257f3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259815439,
-    "wof:lastmodified":1566634496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shchebachevo",
     "wof:parent_id":1108734119,
     "wof:placetype":"locality",

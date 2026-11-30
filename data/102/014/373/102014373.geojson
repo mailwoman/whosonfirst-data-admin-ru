@@ -16,6 +16,12 @@
     "lbl:longitude":92.58961,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490791045343: \"55027f27-2d6d-4ef2-a51a-a4c2779d749e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.428098,
     "mps:longitude":92.58961,
     "mz:hierarchy_label":1,
@@ -60,7 +66,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1511351,
-        "gp:id":2120094
+        "gp:id":2120094,
+        "ovtr:id":"55027f27-2d6d-4ef2-a51a-a4c2779d749e"
     },
     "wof:country":"RU",
     "wof:geomhash":"1213b7fde0d3e226a72974cc89ff1396",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":102014373,
-    "wof:lastmodified":1566615139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aryg-Uzyu",
     "wof:parent_id":1108737169,
     "wof:placetype":"locality",

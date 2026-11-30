@@ -26,6 +26,12 @@
     "lbl:bbox":"38.2131,53.0443,38.2531,53.0843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483009503512: \"2a944616-6832-4660-b96c-14fcdda18bfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7457278
+        "gn:id":7457278,
+        "ovtr:id":"2a944616-6832-4660-b96c-14fcdda18bfe"
     },
     "wof:country":"RU",
     "wof:geomhash":"df21a937830a289d373b51989f4e8eab",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310037835,
-    "wof:lastmodified":1566628546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rogachovka",
     "wof:parent_id":1108733441,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.4201,56.9579,57.4601,56.9979",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591423734915: \"b6a22277-61bd-4c76-ba85-dbdde4a8631c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":514425
+        "gn:id":514425,
+        "ovtr:id":"b6a22277-61bd-4c76-ba85-dbdde4a8631c"
     },
     "wof:country":"RU",
     "wof:geomhash":"8921e503a036f38144b50817719d1fd6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360322087,
-    "wof:lastmodified":1566629795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osintsevo",
     "wof:parent_id":890485555,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"46.52881,53.82052,46.56881,53.86052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386670371710: \"0568541d-4cec-45ac-a85a-1194e8d41919\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":470347
+        "gn:id":470347,
+        "ovtr:id":"0568541d-4cec-45ac-a85a-1194e8d41919"
     },
     "wof:country":"RU",
     "wof:geomhash":"eb0e140e13430a565e07484268721303",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226075331,
-    "wof:lastmodified":1566636573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyrypayevka",
     "wof:parent_id":1108733999,
     "wof:placetype":"locality",

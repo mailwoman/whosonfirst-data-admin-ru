@@ -26,6 +26,12 @@
     "lbl:bbox":"43.92666,55.11033,43.96666,55.15033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927483427376: \"cb032fb3-5032-455a-8c68-4e0341d5cf50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419807
+        "gn:id":6419807,
+        "ovtr:id":"cb032fb3-5032-455a-8c68-4e0341d5cf50"
     },
     "wof:country":"RU",
     "wof:geomhash":"42f66eb8ac4c42ee03d517a2b3db80c3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293519693,
-    "wof:lastmodified":1566620220,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khirinskiye Vyselki",
     "wof:parent_id":1108736525,
     "wof:placetype":"locality",

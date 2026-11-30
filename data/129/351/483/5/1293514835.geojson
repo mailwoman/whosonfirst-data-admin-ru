@@ -26,6 +26,12 @@
     "lbl:bbox":"36.06753,55.806,36.10753,55.846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151505731282: \"31bba601-eb12-480a-b996-05c81bc9dfaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820278
+        "gn:id":820278,
+        "ovtr:id":"31bba601-eb12-480a-b996-05c81bc9dfaf"
     },
     "wof:country":"RU",
     "wof:geomhash":"7c8ba1a594eb73b29f1f262b77c7d5db",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293514835,
-    "wof:lastmodified":1566620175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pomogayevo",
     "wof:parent_id":890484215,
     "wof:placetype":"locality",

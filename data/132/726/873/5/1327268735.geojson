@@ -26,6 +26,12 @@
     "lbl:bbox":"56.3165,57.8226,56.3565,57.8626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728056645581: \"9260a1fe-24c0-4af2-a134-5ab564b688d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":875209
+        "gn:id":875209,
+        "ovtr:id":"9260a1fe-24c0-4af2-a134-5ab564b688d9"
     },
     "wof:country":"RU",
     "wof:geomhash":"41714eee07ca81f13c52670ccfe9dbd5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327268735,
-    "wof:lastmodified":1566614628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malaya Klestyata",
     "wof:parent_id":890484335,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.48838,53.64395,36.52838,53.68395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648305065355: \"843bb3a7-8dc2-4def-ae83-c840a62dcb86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820409
+        "gn:id":820409,
+        "ovtr:id":"843bb3a7-8dc2-4def-ae83-c840a62dcb86"
     },
     "wof:country":"RU",
     "wof:geomhash":"d14a1668f62d05f1d25d76b0efb0c33a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225971363,
-    "wof:lastmodified":1566635777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kudiyarovka",
     "wof:parent_id":1108732783,
     "wof:placetype":"locality",

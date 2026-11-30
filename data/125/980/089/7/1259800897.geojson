@@ -26,6 +26,12 @@
     "lbl:bbox":"36.69249,52.06055,36.73249,52.10055",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737498687548: \"e6d1a7dc-19e5-4176-b1a8-f6c7c1d5a73b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":579353
+        "gn:id":579353,
+        "ovtr:id":"e6d1a7dc-19e5-4176-b1a8-f6c7c1d5a73b"
     },
     "wof:country":"RU",
     "wof:geomhash":"0a328cb5d44cfee51eac565ecabe69b4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259800897,
-    "wof:lastmodified":1566634375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balychevka",
     "wof:parent_id":1108736565,
     "wof:placetype":"locality",

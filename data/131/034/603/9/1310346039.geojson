@@ -26,6 +26,12 @@
     "lbl:bbox":"50.68445,62.76094,50.72445,62.80094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386404441260: \"3ae71699-c94b-4f6f-a60a-81268274c693\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":551733
+        "gn:id":551733,
+        "ovtr:id":"3ae71699-c94b-4f6f-a60a-81268274c693"
     },
     "wof:country":"RU",
     "wof:geomhash":"3f6b205a7e1b39c13b1da2384a3a34e5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310346039,
-    "wof:lastmodified":1566628779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katyd-Pom",
     "wof:parent_id":1108734503,
     "wof:placetype":"locality",

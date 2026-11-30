@@ -26,6 +26,12 @@
     "lbl:bbox":"35.93885,53.40717,35.97885,53.44717",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953525491173: \"94f5df22-d5d5-4827-8866-d3f8eefcb9c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":580896
+        "gn:id":580896,
+        "ovtr:id":"94f5df22-d5d5-4827-8866-d3f8eefcb9c3"
     },
     "wof:country":"RU",
     "wof:geomhash":"e87a5bae192ee60e2c996284725b0a8d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327065185,
-    "wof:lastmodified":1566612884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arnautovo",
     "wof:parent_id":1108733089,
     "wof:placetype":"locality",

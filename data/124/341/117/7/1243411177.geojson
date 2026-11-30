@@ -26,6 +26,12 @@
     "lbl:bbox":"34.39402,54.27475,34.43402,54.31475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8751042969508: \"322f0947-190a-4968-9bea-fc742f80f656\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":487026
+        "gn:id":487026,
+        "ovtr:id":"322f0947-190a-4968-9bea-fc742f80f656"
     },
     "wof:country":"RU",
     "wof:geomhash":"07295a2a0dc39e73069bd37e916b33dc",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243411177,
-    "wof:lastmodified":1566631933,
+    "wof:lastmodified":1796066469,
     "wof:name":"Studenov",
     "wof:parent_id":1108732893,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.85108,51.4592,45.89108,51.4992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687266560532: \"98f67ade-9622-402c-8b7b-02ec24065dcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6315163
+        "gn:id":6315163,
+        "ovtr:id":"98f67ade-9622-402c-8b7b-02ec24065dcd"
     },
     "wof:country":"RU",
     "wof:geomhash":"152ae5abe8a4130e1bcf531bcc21363a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309737511,
-    "wof:lastmodified":1566630323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teplichnyy",
     "wof:parent_id":890487049,
     "wof:placetype":"locality",

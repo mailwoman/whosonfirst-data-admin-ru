@@ -26,6 +26,12 @@
     "lbl:bbox":"58.39624,55.98895,58.43624,56.02895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533030406581: \"5713cba4-0b7d-4ca6-8b1f-1d77b0935486\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475409
+        "gn:id":475409,
+        "ovtr:id":"5713cba4-0b7d-4ca6-8b1f-1d77b0935486"
     },
     "wof:country":"RU",
     "wof:geomhash":"aef11aaec4eaddaaf919a18c1138e66f",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209096161,
-    "wof:lastmodified":1566623112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Bobino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

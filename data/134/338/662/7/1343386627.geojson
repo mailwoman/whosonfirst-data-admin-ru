@@ -26,6 +26,12 @@
     "lbl:bbox":"31.84528,54.10472,31.88528,54.14472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267670450088: \"e5d1378d-a838-4ce6-baf4-9cc245bb63b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":574177
+        "gn:id":574177,
+        "ovtr:id":"e5d1378d-a838-4ce6-baf4-9cc245bb63b7"
     },
     "wof:country":"RU",
     "wof:geomhash":"64b356458696db79d76c121ea4e5d518",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343386627,
-    "wof:lastmodified":1566615769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shaya Khutora",
     "wof:parent_id":1108734365,
     "wof:placetype":"locality",

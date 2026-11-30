@@ -26,6 +26,12 @@
     "lbl:bbox":"33.71056,58.27639,33.75056,58.31639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533181544669: \"1638b9d8-e7e4-492d-bcaf-24d991a40267\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":530774
+        "gn:id":530774,
+        "ovtr:id":"1638b9d8-e7e4-492d-bcaf-24d991a40267"
     },
     "wof:country":"RU",
     "wof:geomhash":"9a16beb6d6fb519e2e849b5f11c4b50e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326455279,
-    "wof:lastmodified":1566613250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Fofankovo",
     "wof:parent_id":890481601,
     "wof:placetype":"locality",

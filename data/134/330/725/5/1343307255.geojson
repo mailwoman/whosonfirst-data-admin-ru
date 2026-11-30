@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2006,58.4094,48.2406,58.4494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037261727869: \"2078c432-e47a-41b2-b3a3-206968757f2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7794331
+        "gn:id":7794331,
+        "ovtr:id":"2078c432-e47a-41b2-b3a3-206968757f2a"
     },
     "wof:country":"RU",
     "wof:geomhash":"a2cb5e62d253343722b38bd6c1173a7b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343307255,
-    "wof:lastmodified":1566615993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lukunshchina",
     "wof:parent_id":1108734621,
     "wof:placetype":"locality",

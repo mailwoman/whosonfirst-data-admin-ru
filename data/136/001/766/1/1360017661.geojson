@@ -26,6 +26,12 @@
     "lbl:bbox":"28.06103,59.11379,28.10103,59.15379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376374553258: \"03acb0d5-98f8-449a-b61e-096894bcb21c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":530049
+        "gn:id":530049,
+        "ovtr:id":"03acb0d5-98f8-449a-b61e-096894bcb21c"
     },
     "wof:country":"RU",
     "wof:geomhash":"4e0ceeb2ee7f6f3427f81b85aee81727",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360017661,
-    "wof:lastmodified":1566629351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Pokya",
     "wof:parent_id":1108736641,
     "wof:placetype":"locality",

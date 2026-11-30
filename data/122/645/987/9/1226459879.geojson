@@ -26,6 +26,12 @@
     "lbl:bbox":"35.46159,55.81426,35.50159,55.85426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065018065492: \"f633fc48-079e-4eae-83b3-05bc1e473a61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":813839
+        "gn:id":813839,
+        "ovtr:id":"f633fc48-079e-4eae-83b3-05bc1e473a61"
     },
     "wof:country":"RU",
     "wof:geomhash":"e7b5a43a36c9e3b10b1413cbe3b4a3cd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226459879,
-    "wof:lastmodified":1566634831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Simonkovo",
     "wof:parent_id":1108736495,
     "wof:placetype":"locality",

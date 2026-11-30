@@ -26,6 +26,12 @@
     "lbl:bbox":"40.24502,55.08527,40.28502,55.12527",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415700996582: \"c44ce4f3-8a77-45c9-8ed1-96ecc6d970d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468284
+        "gn:id":468284,
+        "ovtr:id":"c44ce4f3-8a77-45c9-8ed1-96ecc6d970d3"
     },
     "wof:country":"RU",
     "wof:geomhash":"477ac9780224e45ca9eb3190bff98362",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209532907,
-    "wof:lastmodified":1566623282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yegorovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

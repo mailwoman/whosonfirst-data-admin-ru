@@ -26,6 +26,12 @@
     "lbl:bbox":"52.6335,52.0976,52.6735,52.1376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635022206452: \"7fa48e1a-5270-4051-bf69-2f19785a9a6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7453046
+        "gn:id":7453046,
+        "ovtr:id":"7fa48e1a-5270-4051-bf69-2f19785a9a6f"
     },
     "wof:country":"RU",
     "wof:geomhash":"060e8e58abce3fd3a7c21261a5bd7b62",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326455965,
-    "wof:lastmodified":1566613267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bikulovo",
     "wof:parent_id":1108737047,
     "wof:placetype":"locality",

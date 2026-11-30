@@ -26,6 +26,12 @@
     "lbl:bbox":"32.99849,54.52687,33.03849,54.56687",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098910862903: \"abe3d87c-aa43-4f98-bd59-8dc0d25b6c02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812838
+        "gn:id":812838,
+        "ovtr:id":"abe3d87c-aa43-4f98-bd59-8dc0d25b6c02"
     },
     "wof:country":"RU",
     "wof:geomhash":"d0e7ab9be8ce405673ea7f1738a21376",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327258903,
-    "wof:lastmodified":1566613698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volkovo-Tegor'ye",
     "wof:parent_id":1108733477,
     "wof:placetype":"locality",

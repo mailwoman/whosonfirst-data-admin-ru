@@ -26,6 +26,12 @@
     "lbl:bbox":"35.24032,56.64808,35.28032,56.68808",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848351376610: \"83a7f7b9-666e-41d7-957d-90b0fee666f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6660794
+        "gn:id":6660794,
+        "ovtr:id":"83a7f7b9-666e-41d7-957d-90b0fee666f6"
     },
     "wof:country":"RU",
     "wof:geomhash":"bf5eaead5edc79637d6f15bfdec98544",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242805159,
-    "wof:lastmodified":1566631537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Byl'tsyno",
     "wof:parent_id":1108736787,
     "wof:placetype":"locality",

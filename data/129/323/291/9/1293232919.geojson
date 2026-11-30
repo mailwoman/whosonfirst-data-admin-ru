@@ -26,6 +26,12 @@
     "lbl:bbox":"29.4973,56.9782,29.5373,57.0182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262825855373: \"ad196dbe-e546-4297-9f69-a9e4d187a320\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7597433
+        "gn:id":7597433,
+        "ovtr:id":"ad196dbe-e546-4297-9f69-a9e4d187a320"
     },
     "wof:country":"RU",
     "wof:geomhash":"eb1525aae46c5752e59232d5e01b1ad4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293232919,
-    "wof:lastmodified":1566619447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kas'yanovo",
     "wof:parent_id":1108735529,
     "wof:placetype":"locality",

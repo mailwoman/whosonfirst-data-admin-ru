@@ -26,6 +26,12 @@
     "lbl:bbox":"33.11944,54.08306,33.15944,54.12306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8771178843857: \"afe411b9-b59f-42b4-ba66-faac2477ae86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":813434
+        "gn:id":813434,
+        "ovtr:id":"afe411b9-b59f-42b4-ba66-faac2477ae86"
     },
     "wof:country":"RU",
     "wof:geomhash":"30f919dd2ccd310c4d5307694a4c4800",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209843257,
-    "wof:lastmodified":1566623673,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pokrovo-Danilovsky",
     "wof:parent_id":890485717,
     "wof:placetype":"locality",

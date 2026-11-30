@@ -26,6 +26,12 @@
     "lbl:bbox":"36.92612,57.84263,36.96612,57.88263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470262916959: \"ec77a84e-7a7e-4e76-b1d0-66ae8e29df74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":544844
+        "gn:id":544844,
+        "ovtr:id":"ec77a84e-7a7e-4e76-b1d0-66ae8e29df74"
     },
     "wof:country":"RU",
     "wof:geomhash":"57d9937bb8a289beec4e6f7e4f5a071f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243099249,
-    "wof:lastmodified":1566631189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korkoshevo",
     "wof:parent_id":1108736711,
     "wof:placetype":"locality",

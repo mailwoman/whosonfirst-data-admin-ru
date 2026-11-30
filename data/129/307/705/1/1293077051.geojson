@@ -26,6 +26,12 @@
     "lbl:bbox":"46.84187,43.19961,46.88187,43.23961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695841854370: \"e554cfeb-8c9e-4353-945e-739ec7e00fd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":486315
+        "gn:id":486315,
+        "ovtr:id":"e554cfeb-8c9e-4353-945e-739ec7e00fd9"
     },
     "wof:country":"RU",
     "wof:geomhash":"595d4d53eeac5a45981935722dd7c1b8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293077051,
-    "wof:lastmodified":1566618612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sultan-Yangiyurt",
     "wof:parent_id":1108734473,
     "wof:placetype":"locality",

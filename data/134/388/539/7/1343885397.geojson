@@ -26,6 +26,12 @@
     "lbl:bbox":"33.45229,56.37685,33.49229,56.41685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454809945933: \"869fdbfc-22eb-4cd7-b6aa-fbb9d2ea4acd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":551821
+        "gn:id":551821,
+        "ovtr:id":"869fdbfc-22eb-4cd7-b6aa-fbb9d2ea4acd"
     },
     "wof:country":"RU",
     "wof:geomhash":"e70140f17bb445416db952f0e684e9ff",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343885397,
-    "wof:lastmodified":1566618450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kastrovo",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

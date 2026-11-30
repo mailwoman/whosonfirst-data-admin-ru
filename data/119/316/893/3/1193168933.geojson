@@ -26,6 +26,12 @@
     "lbl:bbox":"31.7456,55.51595,31.7856,55.55595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254461492682: \"6968e18a-f5a0-4a56-900b-e6dbb2a94e5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":811265
+        "gn:id":811265,
+        "ovtr:id":"6968e18a-f5a0-4a56-900b-e6dbb2a94e5f"
     },
     "wof:country":"RU",
     "wof:geomhash":"f439b56112117f1da035b28bfdae91c8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193168933,
-    "wof:lastmodified":1566625857,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peresel'ye",
     "wof:parent_id":1108733357,
     "wof:placetype":"locality",

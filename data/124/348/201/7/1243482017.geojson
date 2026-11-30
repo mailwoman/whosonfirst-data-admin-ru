@@ -26,6 +26,12 @@
     "lbl:bbox":"34.04366,55.5998,34.08366,55.6398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021423555038: \"b0e563a8-8c14-4395-b3bf-edea616d5bb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812324
+        "gn:id":812324,
+        "ovtr:id":"b0e563a8-8c14-4395-b3bf-edea616d5bb6"
     },
     "wof:country":"RU",
     "wof:geomhash":"e40893732ecc343d82d5ffb7914c3d99",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243482017,
-    "wof:lastmodified":1566632012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Snosnoye",
     "wof:parent_id":1108735495,
     "wof:placetype":"locality",

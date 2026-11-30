@@ -26,6 +26,12 @@
     "lbl:bbox":"37.03,59.51333,37.07,59.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280191218373: \"0b75372c-8451-4a91-b05c-68a023ff0d9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465523
+        "gn:id":465523,
+        "ovtr:id":"0b75372c-8451-4a91-b05c-68a023ff0d9e"
     },
     "wof:country":"RU",
     "wof:geomhash":"2cd8c5691a434be76dc4aadcd6da5618",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344183937,
-    "wof:lastmodified":1566617976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakazar'ye",
     "wof:parent_id":1108734179,
     "wof:placetype":"locality",

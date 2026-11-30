@@ -26,6 +26,12 @@
     "lbl:bbox":"42.17852,59.06744,42.21852,59.10744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062929471043: \"2b8f6545-a7af-46f5-8def-e25fae31a003\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464040
+        "gn:id":464040,
+        "ovtr:id":"2b8f6545-a7af-46f5-8def-e25fae31a003"
     },
     "wof:country":"RU",
     "wof:geomhash":"53d3b13d9f3b951d0f751f1ba444127a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209858541,
-    "wof:lastmodified":1566623989,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zayatskoye",
     "wof:parent_id":1108736689,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"54.29944,55.25333,54.33944,55.29333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892357805995: \"95f89072-dba2-49ae-96d8-8e397e17cc9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":578391
+        "gn:id":578391,
+        "ovtr:id":"95f89072-dba2-49ae-96d8-8e397e17cc9f"
     },
     "wof:country":"RU",
     "wof:geomhash":"f26830a3a31e0ca6bbca45c478e71a11",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209700429,
-    "wof:lastmodified":1566623731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaza-Kuyanovo",
     "wof:parent_id":1108733989,
     "wof:placetype":"locality",

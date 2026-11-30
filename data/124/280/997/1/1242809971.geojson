@@ -26,6 +26,12 @@
     "lbl:bbox":"29.93728,58.80579,29.97728,58.84579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186629676339: \"9281305a-c946-45eb-abcd-c4f452d2199b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":508873
+        "gn:id":508873,
+        "ovtr:id":"9281305a-c946-45eb-abcd-c4f452d2199b"
     },
     "wof:country":"RU",
     "wof:geomhash":"6ace8de2fffeebbd5f3bf2ab2507c903",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242809971,
-    "wof:lastmodified":1566631457,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ploskovo",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.91062,52.3656,36.95062,52.4056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335675801353: \"cc4cc540-ffa1-4f37-a502-2b69ba0c5d79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476733
+        "gn:id":476733,
+        "ovtr:id":"cc4cc540-ffa1-4f37-a502-2b69ba0c5d79"
     },
     "wof:country":"RU",
     "wof:geomhash":"ab3d76e0b6fc4f55a423813d63099d15",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326455695,
-    "wof:lastmodified":1566613228,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasil'-Plotki",
     "wof:parent_id":1108734545,
     "wof:placetype":"locality",

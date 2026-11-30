@@ -26,6 +26,12 @@
     "lbl:bbox":"39.2647,60.3952,39.3047,60.4352",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841786030261: \"f7eb0441-ae57-4d4c-9b5f-cea358a76166\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":482795
+        "gn:id":482795,
+        "ovtr:id":"f7eb0441-ae57-4d4c-9b5f-cea358a76166"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b5ed0cbafa2357faa7fc2fae5eabb42",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242805105,
-    "wof:lastmodified":1566631481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tingotoma",
     "wof:parent_id":1108737719,
     "wof:placetype":"locality",

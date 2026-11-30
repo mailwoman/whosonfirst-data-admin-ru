@@ -26,6 +26,12 @@
     "lbl:bbox":"36.46833,55.38167,36.50833,55.42167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036431456456: \"f44f09aa-47f2-476f-bdbc-19831ec8ff78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818654
+        "gn:id":818654,
+        "ovtr:id":"f44f09aa-47f2-476f-bdbc-19831ec8ff78"
     },
     "wof:country":"RU",
     "wof:geomhash":"f1b1990154e1d47b2c17c7034acaf406",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226359859,
-    "wof:lastmodified":1566635345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belikovo",
     "wof:parent_id":890487147,
     "wof:placetype":"locality",

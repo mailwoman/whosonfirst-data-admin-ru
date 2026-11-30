@@ -26,6 +26,12 @@
     "lbl:bbox":"39.07688,56.10457,39.11688,56.14457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839945959219: \"9c903a80-4e7d-4c11-93a7-5e8cec69b469\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7077442
+        "gn:id":7077442,
+        "ovtr:id":"9c903a80-4e7d-4c11-93a7-5e8cec69b469"
     },
     "wof:country":"RU",
     "wof:geomhash":"8e0c5ba03c1ed32ab057f2001e8d2ee9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260107871,
-    "wof:lastmodified":1566626624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Myzzhelevo",
     "wof:parent_id":890480119,
     "wof:placetype":"locality",

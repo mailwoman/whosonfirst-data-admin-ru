@@ -26,6 +26,12 @@
     "lbl:bbox":"34.88639,54.33778,34.92639,54.37778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402747769224: \"c684ccdb-afb1-4d7a-9016-70cedb407a8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6284311
+        "gn:id":6284311,
+        "ovtr:id":"c684ccdb-afb1-4d7a-9016-70cedb407a8a"
     },
     "wof:country":"RU",
     "wof:geomhash":"dbac47565e7a75cffb5003b6d1e62e0d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360152017,
-    "wof:lastmodified":1566629037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karos'kovo",
     "wof:parent_id":1108735109,
     "wof:placetype":"locality",

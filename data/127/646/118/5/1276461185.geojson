@@ -26,6 +26,12 @@
     "lbl:bbox":"28.30857,58.99728,28.34857,59.03728",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995265384516: \"84e0eb72-7283-4655-a655-16acbb907127\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465962
+        "gn:id":465962,
+        "ovtr:id":"84e0eb72-7283-4655-a655-16acbb907127"
     },
     "wof:country":"RU",
     "wof:geomhash":"72bf4fe5152c3a2ed597ed05bc4b835a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276461185,
-    "wof:lastmodified":1566622393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaberez'ye",
     "wof:parent_id":1108736641,
     "wof:placetype":"locality",

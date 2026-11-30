@@ -26,6 +26,12 @@
     "lbl:bbox":"40.08,57.46333,40.12,57.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628672143010: \"9c13b184-0a3b-4347-b802-a7993cbff3ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":532099
+        "gn:id":532099,
+        "ovtr:id":"9c13b184-0a3b-4347-b802-a7993cbff3ad"
     },
     "wof:country":"RU",
     "wof:geomhash":"d37e08640f6be99af4aaeecfa52656e6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242998023,
-    "wof:lastmodified":1566632859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makeyevskoye",
     "wof:parent_id":1108734101,
     "wof:placetype":"locality",

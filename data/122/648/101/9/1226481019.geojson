@@ -26,6 +26,12 @@
     "lbl:bbox":"40.78374,57.31681,40.82374,57.35681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882681701302: \"344eebf2-d7fd-48e0-9fbd-9702d175ef7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6642196
+        "gn:id":6642196,
+        "ovtr:id":"344eebf2-d7fd-48e0-9fbd-9702d175ef7b"
     },
     "wof:country":"RU",
     "wof:geomhash":"32a89de46cfcc3f10a67425213db28a1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226481019,
-    "wof:lastmodified":1566636307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivanovskoye",
     "wof:parent_id":1108735347,
     "wof:placetype":"locality",

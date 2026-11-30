@@ -26,6 +26,12 @@
     "lbl:bbox":"128.38963,50.83775,128.42963,50.87775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679198555740: \"bb3296f0-fb4f-41ae-9248-caa74b320063\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641424
+        "gn:id":6641424,
+        "ovtr:id":"bb3296f0-fb4f-41ae-9248-caa74b320063"
     },
     "wof:country":"RU",
     "wof:geomhash":"e8ad7ef2579cbad36c27414a96b236ca",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343565941,
-    "wof:lastmodified":1566617630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizinnoye",
     "wof:parent_id":1108732939,
     "wof:placetype":"locality",

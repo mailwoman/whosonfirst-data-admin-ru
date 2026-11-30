@@ -26,6 +26,12 @@
     "lbl:bbox":"50.5484,56.3479,50.5884,56.3879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904844323451: \"926fe990-cfc7-402b-a82f-1b35a902bb34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8048874
+        "gn:id":8048874,
+        "ovtr:id":"926fe990-cfc7-402b-a82f-1b35a902bb34"
     },
     "wof:country":"RU",
     "wof:geomhash":"3c3d5c789894d6f013ea1da64cad8ae8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343288707,
-    "wof:lastmodified":1566618322,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakcha-Saray",
     "wof:parent_id":1108734787,
     "wof:placetype":"locality",

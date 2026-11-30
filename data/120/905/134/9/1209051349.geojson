@@ -26,6 +26,12 @@
     "lbl:bbox":"54.16805,61.11743,54.20805,61.15743",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764640519503: \"984d0563-cda4-4996-8120-68652a72424c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474786
+        "gn:id":474786,
+        "ovtr:id":"984d0563-cda4-4996-8120-68652a72424c"
     },
     "wof:country":"RU",
     "wof:geomhash":"6154963adcd56c1085acec10b36a3867",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209051349,
-    "wof:lastmodified":1566624578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Voch",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.50056,51.25924,39.54056,51.29924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8958111501182: \"6a318633-091a-4ee2-b410-fc2bb51b589f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475324
+        "gn:id":475324,
+        "ovtr:id":"6a318633-091a-4ee2-b410-fc2bb51b589f"
     },
     "wof:country":"RU",
     "wof:geomhash":"cf440d3163fc6e6369b3ad9fa4430461",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243281203,
-    "wof:lastmodified":1566633089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Mar'ino",
     "wof:parent_id":1108734295,
     "wof:placetype":"locality",

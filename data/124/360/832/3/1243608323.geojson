@@ -26,6 +26,12 @@
     "lbl:bbox":"48.67,57.29,48.71,57.33",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161459725657: \"6abf8dc7-40dd-462a-ab68-95c9031aba58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6421298
+        "gn:id":6421298,
+        "ovtr:id":"6abf8dc7-40dd-462a-ab68-95c9031aba58"
     },
     "wof:country":"RU",
     "wof:geomhash":"333e44409a6d2497a7fb835bb1256858",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243608323,
-    "wof:lastmodified":1566632391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lyument'yevo",
     "wof:parent_id":1108735881,
     "wof:placetype":"locality",

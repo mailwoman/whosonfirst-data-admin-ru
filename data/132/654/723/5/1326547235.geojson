@@ -26,6 +26,12 @@
     "lbl:bbox":"37.18918,52.69888,37.22918,52.73888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270394148479: \"ff65ebd8-3ae9-416d-8892-67dd2664eb5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":495572
+        "gn:id":495572,
+        "ovtr:id":"ff65ebd8-3ae9-416d-8892-67dd2664eb5a"
     },
     "wof:country":"RU",
     "wof:geomhash":"4be9b6cc700858d772fc8643af0e089c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326547235,
-    "wof:lastmodified":1566614582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shatilova",
     "wof:parent_id":1108737385,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.32836,56.69348,33.36836,56.73348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625994783414: \"04c1648a-9c93-4988-a7a6-bd2f719802f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822966
+        "gn:id":822966,
+        "ovtr:id":"04c1648a-9c93-4988-a7a6-bd2f719802f9"
     },
     "wof:country":"RU",
     "wof:geomhash":"661b739e534cd98ba0776a6aaf0e539d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343693537,
-    "wof:lastmodified":1566617582,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kartoshino",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

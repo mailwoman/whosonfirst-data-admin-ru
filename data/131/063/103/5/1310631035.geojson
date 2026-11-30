@@ -26,6 +26,12 @@
     "lbl:bbox":"42.77621,52.02401,42.81621,52.06401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159716621086: \"18799402-b946-4834-8dae-2bd6d4866bea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476945
+        "gn:id":476945,
+        "ovtr:id":"18799402-b946-4834-8dae-2bd6d4866bea"
     },
     "wof:country":"RU",
     "wof:geomhash":"0a33438264df080ad36c5d6a4cc32372",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310631035,
-    "wof:lastmodified":1566628128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varvarilka",
     "wof:parent_id":1108737115,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"21.78927,54.81335,21.82927,54.85335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769343757004: \"3d8d982d-a9d3-44ac-b7fc-6081836419b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825536
+        "gn:id":825536,
+        "ovtr:id":"3d8d982d-a9d3-44ac-b7fc-6081836419b2"
     },
     "wof:country":"RU",
     "wof:geomhash":"dd9d853409dc1900030002d1d3cc85f5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310273493,
-    "wof:lastmodified":1566628284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Udarnoye",
     "wof:parent_id":1108733251,
     "wof:placetype":"locality",

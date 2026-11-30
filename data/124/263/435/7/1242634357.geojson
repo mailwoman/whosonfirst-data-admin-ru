@@ -26,6 +26,12 @@
     "lbl:bbox":"34.4563,53.98223,34.4963,54.02223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333895409585: \"a72c54ce-6ef4-4d15-baf5-3d8f79ca5064\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814272
+        "gn:id":814272,
+        "ovtr:id":"a72c54ce-6ef4-4d15-baf5-3d8f79ca5064"
     },
     "wof:country":"RU",
     "wof:geomhash":"96b04780af67c7da27e47f2f9db0142d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242634357,
-    "wof:lastmodified":1566632827,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khreniki",
     "wof:parent_id":1108734971,
     "wof:placetype":"locality",

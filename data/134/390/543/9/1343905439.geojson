@@ -26,6 +26,12 @@
     "lbl:bbox":"42.01444,43.41,42.05444,43.45",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932802626226: \"d27e3c00-dfa0-441f-8764-e2d5be86c2be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":869055
+        "gn:id":869055,
+        "ovtr:id":"d27e3c00-dfa0-441f-8764-e2d5be86c2be"
     },
     "wof:country":"RU",
     "wof:geomhash":"1e7a751e926090c7846862466e6657b4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343905439,
-    "wof:lastmodified":1566616332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Uchkulan",
     "wof:parent_id":890487001,
     "wof:placetype":"locality",

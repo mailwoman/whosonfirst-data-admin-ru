@@ -26,6 +26,12 @@
     "lbl:bbox":"36.40521,50.44095,36.44521,50.48095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087353285829: \"16c00fca-f01c-4bc7-812d-7353e1938458\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":807260
+        "gn:id":807260,
+        "ovtr:id":"16c00fca-f01c-4bc7-812d-7353e1938458"
     },
     "wof:country":"RU",
     "wof:geomhash":"e22e00bd85208e86429e7bd0af5ee664",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327222901,
-    "wof:lastmodified":1566613649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bondyrevka",
     "wof:parent_id":1108732931,
     "wof:placetype":"locality",

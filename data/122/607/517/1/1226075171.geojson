@@ -26,6 +26,12 @@
     "lbl:bbox":"40.54166,55.84249,40.58166,55.88249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504617765615: \"a5c1a734-b5ff-4cce-a2bb-62d69d76944e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":504359
+        "gn:id":504359,
+        "ovtr:id":"a5c1a734-b5ff-4cce-a2bb-62d69d76944e"
     },
     "wof:country":"RU",
     "wof:geomhash":"feed60d436ce53c99c5a259276c51289",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226075171,
-    "wof:lastmodified":1566636607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pshenitsyno",
     "wof:parent_id":1108733959,
     "wof:placetype":"locality",

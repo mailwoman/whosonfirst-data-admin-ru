@@ -26,6 +26,12 @@
     "lbl:bbox":"37.29884,52.54316,37.33884,52.58316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478919354222: \"0ce04df3-8e9d-45ba-903c-2869d3b08e95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":466275
+        "gn:id":466275,
+        "ovtr:id":"0ce04df3-8e9d-45ba-903c-2869d3b08e95"
     },
     "wof:country":"RU",
     "wof:geomhash":"6029af57d83cad4e70062275e40302a1",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209632323,
-    "wof:lastmodified":1566623400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yurty Nizhne-Zhernovskiye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

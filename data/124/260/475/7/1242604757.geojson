@@ -26,6 +26,12 @@
     "lbl:bbox":"37.17287,52.49597,37.21287,52.53597",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169236648918: \"bd3a2091-0021-4291-9355-5a44a167e919\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463161
+        "gn:id":463161,
+        "ovtr:id":"bd3a2091-0021-4291-9355-5a44a167e919"
     },
     "wof:country":"RU",
     "wof:geomhash":"54ae8317543085d5198f28b87528070a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242604757,
-    "wof:lastmodified":1566631840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhernovets",
     "wof:parent_id":1108735917,
     "wof:placetype":"locality",

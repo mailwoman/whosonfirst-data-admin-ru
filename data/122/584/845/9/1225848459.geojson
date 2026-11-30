@@ -26,6 +26,12 @@
     "lbl:bbox":"40.16583,44.89361,40.20583,44.93361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128779059166: \"236aa581-2b6e-44c0-ba20-e9ae62ab1a12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":871211
+        "gn:id":871211,
+        "ovtr:id":"236aa581-2b6e-44c0-ba20-e9ae62ab1a12"
     },
     "wof:country":"RU",
     "wof:geomhash":"54fabf0d2f96aa7cca081eb7d6940ad8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225848459,
-    "wof:lastmodified":1566636788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semeno-Makarovskiy",
     "wof:parent_id":1108733585,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.03854,51.40432,41.07854,51.44432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772987960070: \"95345c1a-314c-4de5-bc55-36f518e8ec09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":540626
+        "gn:id":540626,
+        "ovtr:id":"95345c1a-314c-4de5-bc55-36f518e8ec09"
     },
     "wof:country":"RU",
     "wof:geomhash":"9d4059619e70add58d554fee6d8e38d4",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226068451,
-    "wof:lastmodified":1566636478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kruglyy",
     "wof:parent_id":1108732737,
     "wof:placetype":"locality",

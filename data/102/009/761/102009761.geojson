@@ -16,6 +16,12 @@
     "lbl:longitude":49.660612,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196119060468: \"3abaef85-64fe-4191-811a-8ad6720ea753\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":54.596651,
     "mps:longitude":49.660612,
     "mz:hierarchy_label":1,
@@ -60,7 +66,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":555900,
-        "gp:id":2012936
+        "gp:id":2012936,
+        "ovtr:id":"3abaef85-64fe-4191-811a-8ad6720ea753"
     },
     "wof:country":"RU",
     "wof:geomhash":"665829d075a02680ed9e5066c6b0bb34",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":102009761,
-    "wof:lastmodified":1566615236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iske-Ryazyap",
     "wof:parent_id":890486659,
     "wof:placetype":"locality",

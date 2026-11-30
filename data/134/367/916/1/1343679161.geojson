@@ -26,6 +26,12 @@
     "lbl:bbox":"32.81276,58.04515,32.85276,58.08515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175403214968: \"3a3dc659-fa5c-4eca-984f-48d259100461\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476098
+        "gn:id":476098,
+        "ovtr:id":"3a3dc659-fa5c-4eca-984f-48d259100461"
     },
     "wof:country":"RU",
     "wof:geomhash":"b8aea484280702ee226efc2e3d9c89a7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343679161,
-    "wof:lastmodified":1566617741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Velikiy Dvor",
     "wof:parent_id":1108737291,
     "wof:placetype":"locality",

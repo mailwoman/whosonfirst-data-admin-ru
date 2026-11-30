@@ -26,6 +26,12 @@
     "lbl:bbox":"40.21988,57.74009,40.25988,57.78009",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733773627205: \"40913a17-defe-492a-8891-7c5cedf45e07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641658
+        "gn:id":6641658,
+        "ovtr:id":"40913a17-defe-492a-8891-7c5cedf45e07"
     },
     "wof:country":"RU",
     "wof:geomhash":"a8212cc1a021e16a069c0f2a121cb420",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276153053,
-    "wof:lastmodified":1566622341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matveytsevo",
     "wof:parent_id":1108735333,
     "wof:placetype":"locality",

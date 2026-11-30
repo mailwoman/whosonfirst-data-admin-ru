@@ -26,6 +26,12 @@
     "lbl:bbox":"56.024,58.3353,56.064,58.3753",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024274541283: \"d1818e75-e0e0-4961-861f-73258dccaa84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6663837
+        "gn:id":6663837,
+        "ovtr:id":"d1818e75-e0e0-4961-861f-73258dccaa84"
     },
     "wof:country":"RU",
     "wof:geomhash":"c112007eb9a05c90161ad0d9aa3d3e94",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293237757,
-    "wof:lastmodified":1566619454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petryshata",
     "wof:parent_id":1108733981,
     "wof:placetype":"locality",

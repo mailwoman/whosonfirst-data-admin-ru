@@ -26,6 +26,12 @@
     "lbl:bbox":"41.47721,51.50973,41.51721,51.54973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283149682701: \"7a1ebde1-b7c8-4060-8554-c4e515634738\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464610
+        "gn:id":464610,
+        "ovtr:id":"7a1ebde1-b7c8-4060-8554-c4e515634738"
     },
     "wof:country":"RU",
     "wof:geomhash":"c0af7850360b2d98ec42f8fc21cec45d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326747875,
-    "wof:lastmodified":1566613325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarech'ye",
     "wof:parent_id":1108736995,
     "wof:placetype":"locality",

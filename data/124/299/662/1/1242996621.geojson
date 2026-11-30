@@ -26,6 +26,12 @@
     "lbl:bbox":"36.46085,53.4142,36.50085,53.4542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398756235702: \"4e199c8d-95a4-498b-9fa8-34172cb76891\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481469
+        "gn:id":481469,
+        "ovtr:id":"4e199c8d-95a4-498b-9fa8-34172cb76891"
     },
     "wof:country":"RU",
     "wof:geomhash":"e2933fa597a548568481a769e332f241",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1242996621,
-    "wof:lastmodified":1566632884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troitskoye-Bachurino",
     "wof:parent_id":1108733261,
     "wof:placetype":"locality",

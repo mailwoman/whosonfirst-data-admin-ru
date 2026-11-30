@@ -26,6 +26,12 @@
     "lbl:bbox":"40.02347,57.79817,40.06347,57.83817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8642328361875: \"1b07fe83-3156-4bd3-b000-9f161f33a6c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":827877
+        "gn:id":827877,
+        "ovtr:id":"1b07fe83-3156-4bd3-b000-9f161f33a6c6"
     },
     "wof:country":"RU",
     "wof:geomhash":"4e4d59b01083e52efc4d176390125a29",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1193053315,
-    "wof:lastmodified":1566625703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Stepantsevo",
     "wof:parent_id":1108734101,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"29.14235,57.53939,29.18235,57.57939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454832410007: \"88fa1996-70e2-48b2-b713-f13b00d53270\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":532372
+        "gn:id":532372,
+        "ovtr:id":"88fa1996-70e2-48b2-b713-f13b00d53270"
     },
     "wof:country":"RU",
     "wof:geomhash":"5e5e1b43ad274fac2897ac7732111c98",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276136569,
-    "wof:lastmodified":1566622039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lyutyye Bolota",
     "wof:parent_id":1108735943,
     "wof:placetype":"locality",

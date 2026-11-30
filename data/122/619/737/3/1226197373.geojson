@@ -26,6 +26,12 @@
     "lbl:bbox":"35.28837,54.23556,35.32837,54.27556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220258110356: \"ac06c264-b93b-4435-a45a-258eacc35c08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467173
+        "gn:id":467173,
+        "ovtr:id":"ac06c264-b93b-4435-a45a-258eacc35c08"
     },
     "wof:country":"RU",
     "wof:geomhash":"a76c13f191cc8ebe407edd2302d51804",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226197373,
-    "wof:lastmodified":1566634737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeropkino",
     "wof:parent_id":1108735109,
     "wof:placetype":"locality",

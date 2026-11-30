@@ -26,6 +26,12 @@
     "lbl:bbox":"40.63829,58.00759,40.67829,58.04759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8026952394140: \"6b52312a-98c3-41e6-bb9c-20c8ff048f5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6312794
+        "gn:id":6312794,
+        "ovtr:id":"6b52312a-98c3-41e6-bb9c-20c8ff048f5b"
     },
     "wof:country":"RU",
     "wof:geomhash":"821d13f1b5a023bf50c6625623468305",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293719093,
-    "wof:lastmodified":1566619529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivanikovo",
     "wof:parent_id":1108734965,
     "wof:placetype":"locality",

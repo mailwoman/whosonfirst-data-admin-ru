@@ -26,6 +26,12 @@
     "lbl:bbox":"28.6453,56.1964,28.6853,56.2364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144405088935: \"389bdf1c-4ca8-4790-b8d3-6031dbd9febc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7080944
+        "gn:id":7080944,
+        "ovtr:id":"389bdf1c-4ca8-4790-b8d3-6031dbd9febc"
     },
     "wof:country":"RU",
     "wof:geomhash":"53539d5a021ce331b581d6b979383232",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242703029,
-    "wof:lastmodified":1566632493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pligovki",
     "wof:parent_id":890486921,
     "wof:placetype":"locality",

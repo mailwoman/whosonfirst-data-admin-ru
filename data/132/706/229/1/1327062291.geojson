@@ -26,6 +26,12 @@
     "lbl:bbox":"31.245,57.8699,31.285,57.9099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951652187168: \"ed5f1e0d-445c-4022-9782-7c141d7d1d0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7609885
+        "gn:id":7609885,
+        "ovtr:id":"ed5f1e0d-445c-4022-9782-7c141d7d1d0e"
     },
     "wof:country":"RU",
     "wof:geomhash":"a8eb446bcd209bdac92751cb83376a14",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327062291,
-    "wof:lastmodified":1566612866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yevdoksino",
     "wof:parent_id":1108736803,
     "wof:placetype":"locality",

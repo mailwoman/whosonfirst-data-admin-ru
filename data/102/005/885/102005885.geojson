@@ -15,6 +15,12 @@
     "lbl:longitude":39.793225,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350264053847: \"4e0637e8-ab96-4038-a60b-bfb5956ede18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.188517,
     "mps:longitude":39.793225,
     "mz:hierarchy_label":1,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gp:id":2104817
+        "gp:id":2104817,
+        "ovtr:id":"4e0637e8-ab96-4038-a60b-bfb5956ede18"
     },
     "wof:country":"RU",
     "wof:geomhash":"ed53d2d3fabe83100ef41b37a4dcba97",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":102005885,
-    "wof:lastmodified":1566615647,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Ikorets",
     "wof:parent_id":1108733023,
     "wof:placetype":"locality",

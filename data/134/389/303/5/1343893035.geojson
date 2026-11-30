@@ -26,6 +26,12 @@
     "lbl:bbox":"52.5471,53.9044,52.5871,53.9444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987028188107: \"c39b4141-da12-4391-a0ed-7126e31bfdcf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7496713
+        "gn:id":7496713,
+        "ovtr:id":"c39b4141-da12-4391-a0ed-7126e31bfdcf"
     },
     "wof:country":"RU",
     "wof:geomhash":"0a1b07bba0a16a49f28feeb279f11be9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343893035,
-    "wof:lastmodified":1566618179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shedorozhnyy",
     "wof:parent_id":1108736461,
     "wof:placetype":"locality",

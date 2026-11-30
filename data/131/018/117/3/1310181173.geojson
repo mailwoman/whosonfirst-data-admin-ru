@@ -26,6 +26,12 @@
     "lbl:bbox":"47.33374,42.0243,47.37374,42.0643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928674336860: \"0b0a2039-6b7b-45bf-819f-42dd894f6d25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":870193
+        "gn:id":870193,
+        "ovtr:id":"0b0a2039-6b7b-45bf-819f-42dd894f6d25"
     },
     "wof:country":"RU",
     "wof:geomhash":"6d3fe2936808e0cb7123fdc5a60930bf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310181173,
-    "wof:lastmodified":1566628295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuddamakhi",
     "wof:parent_id":1108732651,
     "wof:placetype":"locality",

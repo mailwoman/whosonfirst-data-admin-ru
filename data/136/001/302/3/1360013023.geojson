@@ -26,6 +26,12 @@
     "lbl:bbox":"34.36356,58.63523,34.40356,58.67523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911564908751: \"e330cc18-6423-40c6-b1fa-2ed0d8bc7dc6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":487082
+        "gn:id":487082,
+        "ovtr:id":"e330cc18-6423-40c6-b1fa-2ed0d8bc7dc6"
     },
     "wof:country":"RU",
     "wof:geomhash":"2c1369a1257c249523f157db12d2d2f1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360013023,
-    "wof:lastmodified":1566629352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stryapova",
     "wof:parent_id":1108735211,
     "wof:placetype":"locality",

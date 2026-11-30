@@ -26,6 +26,12 @@
     "lbl:bbox":"37.2975,58.3925,37.3375,58.4325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8558747478181: \"c08adef0-b335-427b-b277-9c08ed6834b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7591158
+        "gn:id":7591158,
+        "ovtr:id":"c08adef0-b335-427b-b277-9c08ed6834b9"
     },
     "wof:country":"RU",
     "wof:geomhash":"3e2f6f71a5d7edeab6f29783afc848b7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326455687,
-    "wof:lastmodified":1566613237,
+    "wof:lastmodified":1796066469,
     "wof:name":"Filippovo",
     "wof:parent_id":890483691,
     "wof:placetype":"locality",

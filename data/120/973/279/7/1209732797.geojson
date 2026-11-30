@@ -26,6 +26,12 @@
     "lbl:bbox":"34.89315,55.96796,34.93315,56.00796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673103202049: \"f3c65ee3-b2d7-4512-96db-bf51f7367135\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":813707
+        "gn:id":813707,
+        "ovtr:id":"f3c65ee3-b2d7-4512-96db-bf51f7367135"
     },
     "wof:country":"RU",
     "wof:geomhash":"57635bcf8e2ec66138c05d683bdfae2e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209732797,
-    "wof:lastmodified":1566624826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Ustinovo",
     "wof:parent_id":1108738345,
     "wof:placetype":"locality",

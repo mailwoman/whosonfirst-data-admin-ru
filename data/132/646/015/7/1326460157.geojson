@@ -26,6 +26,12 @@
     "lbl:bbox":"34.41397,55.26431,34.45397,55.30431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840276239810: \"33b007d3-4df1-4c15-9dc7-e710303a036c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":811566
+        "gn:id":811566,
+        "ovtr:id":"33b007d3-4df1-4c15-9dc7-e710303a036c"
     },
     "wof:country":"RU",
     "wof:geomhash":"2e46f0571e06769ffd316a7e164dad32",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326460157,
-    "wof:lastmodified":1566614192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seleyevo",
     "wof:parent_id":1108737499,
     "wof:placetype":"locality",

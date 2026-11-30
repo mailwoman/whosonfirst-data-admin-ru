@@ -26,6 +26,12 @@
     "lbl:bbox":"60.51404,52.53779,60.55404,52.57779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645216324011: \"d5808b57-52d2-445c-bec3-4f0e32b3bf84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1544765
+        "gn:id":1544765,
+        "ovtr:id":"d5808b57-52d2-445c-bec3-4f0e32b3bf84"
     },
     "wof:country":"RU",
     "wof:geomhash":"859c9443571f3f71bd7de7e8fe3d9106",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1326801499,
-    "wof:lastmodified":1636496890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaozernyy",
     "wof:parent_id":1108733101,
     "wof:placetype":"locality",

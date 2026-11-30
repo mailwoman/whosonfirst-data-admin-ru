@@ -26,6 +26,12 @@
     "lbl:bbox":"33.06698,59.68381,33.10698,59.72381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756782853863: \"bf119b2c-2164-461c-aee4-29eabb5db712\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":565149
+        "gn:id":565149,
+        "ovtr:id":"bf119b2c-2164-461c-aee4-29eabb5db712"
     },
     "wof:country":"RU",
     "wof:geomhash":"a5a8b42c59eab01b74bcefedd7185b7f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327259171,
-    "wof:lastmodified":1566613706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doroshevo",
     "wof:parent_id":890483069,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.13314,50.83588,39.17314,50.87588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024981476428: \"f1d4d772-ad7a-4b3c-95a0-a10cc9d18e05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":798307
+        "gn:id":798307,
+        "ovtr:id":"f1d4d772-ad7a-4b3c-95a0-a10cc9d18e05"
     },
     "wof:country":"RU",
     "wof:geomhash":"3338bab942fc4cd753c7146988bfcfe1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343587955,
-    "wof:lastmodified":1566617685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pavlovskiy",
     "wof:parent_id":1108735723,
     "wof:placetype":"locality",

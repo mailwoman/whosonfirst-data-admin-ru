@@ -26,6 +26,12 @@
     "lbl:bbox":"42.74101,56.79386,42.78101,56.83386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818368280591: \"0c770ba6-f7fe-494e-ac8a-24d38d94fa4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":571963
+        "gn:id":571963,
+        "ovtr:id":"0c770ba6-f7fe-494e-ac8a-24d38d94fa4d"
     },
     "wof:country":"RU",
     "wof:geomhash":"3cbe11486b87a3c62d1292dd1f391f44",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326699077,
-    "wof:lastmodified":1566613352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Bortnoye",
     "wof:parent_id":1108737343,
     "wof:placetype":"locality",

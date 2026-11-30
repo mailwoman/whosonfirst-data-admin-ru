@@ -26,6 +26,12 @@
     "lbl:bbox":"28.34116,57.3526,28.38116,57.3926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891856272711: \"61da2fea-564a-4973-8684-76e6c318cebc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7093796
+        "gn:id":7093796,
+        "ovtr:id":"61da2fea-564a-4973-8684-76e6c318cebc"
     },
     "wof:country":"RU",
     "wof:geomhash":"c4acf9de07bd5e8c365bcd7c19a90ac9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1210033631,
-    "wof:lastmodified":1566625244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molinkino",
     "wof:parent_id":1108735729,
     "wof:placetype":"locality",

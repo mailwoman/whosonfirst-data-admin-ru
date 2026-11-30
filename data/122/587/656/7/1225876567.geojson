@@ -26,6 +26,12 @@
     "lbl:bbox":"37.1513,57.7829,37.1913,57.8229",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593837664475: \"2784a398-483a-4c72-ac5b-572c1b71cf0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7585815
+        "gn:id":7585815,
+        "ovtr:id":"2784a398-483a-4c72-ac5b-572c1b71cf0d"
     },
     "wof:country":"RU",
     "wof:geomhash":"efd7127984287e2a0650e032b642855c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225876567,
-    "wof:lastmodified":1566635640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boldyrikha",
     "wof:parent_id":1108736711,
     "wof:placetype":"locality",

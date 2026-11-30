@@ -26,6 +26,12 @@
     "lbl:bbox":"30.57586,55.89163,30.61586,55.93163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985790256776: \"0a84bf34-83b3-44d1-bcc1-5b32d274a39b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467024
+        "gn:id":467024,
+        "ovtr:id":"0a84bf34-83b3-44d1-bcc1-5b32d274a39b"
     },
     "wof:country":"RU",
     "wof:geomhash":"309828d4835bd2806f029921625f0bc1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276256685,
-    "wof:lastmodified":1566622092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yesipovo",
     "wof:parent_id":1108737269,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.48046,41.76651,48.52046,41.80651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519833936852: \"5a066be0-f538-45ca-8445-2461922e9a94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":570062
+        "gn:id":570062,
+        "ovtr:id":"5a066be0-f538-45ca-8445-2461922e9a94"
     },
     "wof:country":"RU",
     "wof:geomhash":"f195de1c54faafcef21f8b60ab3c7cec",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1310081617,
-    "wof:lastmodified":1566628195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chakhchakhkazmalyar",
     "wof:parent_id":890487897,
     "wof:placetype":"locality",

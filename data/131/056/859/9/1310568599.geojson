@@ -26,6 +26,12 @@
     "lbl:bbox":"36.40917,55.19528,36.44917,55.23528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752355175082: \"9f24053b-e024-47c2-a8d3-ce4a24626b11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816233
+        "gn:id":816233,
+        "ovtr:id":"9f24053b-e024-47c2-a8d3-ce4a24626b11"
     },
     "wof:country":"RU",
     "wof:geomhash":"4d222cb2c840a2039856eec22e94b505",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310568599,
-    "wof:lastmodified":1566628941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verdovka",
     "wof:parent_id":890484205,
     "wof:placetype":"locality",

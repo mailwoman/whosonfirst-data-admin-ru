@@ -26,6 +26,12 @@
     "lbl:bbox":"43.25399,53.79497,43.29399,53.83497",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590091236225: \"536f47bb-c0e8-4fc4-a6f2-ea9d50b968cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":480964
+        "gn:id":480964,
+        "ovtr:id":"536f47bb-c0e8-4fc4-a6f2-ea9d50b968cf"
     },
     "wof:country":"RU",
     "wof:geomhash":"ba0340bf7b3774c978eafea61d93aa7b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259711013,
-    "wof:lastmodified":1566633888,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsepayevo",
     "wof:parent_id":1108736771,
     "wof:placetype":"locality",

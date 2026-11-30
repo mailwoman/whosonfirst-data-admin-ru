@@ -26,6 +26,12 @@
     "lbl:bbox":"28.89857,59.38673,28.93857,59.42673",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342476033336: \"d51a20da-5ee5-4fb9-8f71-f5f8b60bdfdf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":515215
+        "gn:id":515215,
+        "ovtr:id":"d51a20da-5ee5-4fb9-8f71-f5f8b60bdfdf"
     },
     "wof:country":"RU",
     "wof:geomhash":"a34833f60a3d988bf585a9c5a3fbd9da",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293131289,
-    "wof:lastmodified":1566619729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Onstapel'",
     "wof:parent_id":890481557,
     "wof:placetype":"locality",

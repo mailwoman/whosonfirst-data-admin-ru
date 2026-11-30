@@ -26,6 +26,12 @@
     "lbl:bbox":"85.25302,52.61522,85.29302,52.65522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8552070593271: \"ea08687e-5c34-413b-b8fd-3f5a6c2c6b4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610737
+        "gn:id":6610737,
+        "ovtr:id":"ea08687e-5c34-413b-b8fd-3f5a6c2c6b4f"
     },
     "wof:country":"RU",
     "wof:geomhash":"15a9aed528b5dfd3b7cc6babbbb30f48",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260283343,
-    "wof:lastmodified":1566626560,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yagodnyy",
     "wof:parent_id":1108732997,
     "wof:placetype":"locality",

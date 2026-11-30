@@ -26,6 +26,12 @@
     "lbl:bbox":"37.86166,54.2874,37.90166,54.3274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851918852526: \"fda853fa-6925-42f6-9309-bb9e2859969b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502402
+        "gn:id":7502402,
+        "ovtr:id":"fda853fa-6925-42f6-9309-bb9e2859969b"
     },
     "wof:country":"RU",
     "wof:geomhash":"3354b11ef213777e3f9a317db8e8bf8a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242809645,
-    "wof:lastmodified":1566631459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volyntsevskiy",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

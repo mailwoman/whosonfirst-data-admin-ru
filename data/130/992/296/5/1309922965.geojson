@@ -26,6 +26,12 @@
     "lbl:bbox":"41.06865,48.11493,41.10865,48.15493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697082422149: \"a9a639ff-3352-413b-ba11-bbf04a9b1dfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":581369
+        "gn:id":581369,
+        "ovtr:id":"a9a639ff-3352-413b-ba11-bbf04a9b1dfd"
     },
     "wof:country":"RU",
     "wof:geomhash":"7bdb6c5b35f2f70941c6c1acde7c5838",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1309922965,
-    "wof:lastmodified":1566630126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Apanaskino",
     "wof:parent_id":1108732947,
     "wof:placetype":"locality",

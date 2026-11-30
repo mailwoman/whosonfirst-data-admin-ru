@@ -26,6 +26,12 @@
     "lbl:bbox":"37.92262,52.03846,37.96262,52.07846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648563332064: \"c7ec04d8-e3ec-4411-9fe7-ff38eeb2c492\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":575677
+        "gn:id":575677,
+        "ovtr:id":"c7ec04d8-e3ec-4411-9fe7-ff38eeb2c492"
     },
     "wof:country":"RU",
     "wof:geomhash":"e667d8218db6d302909d2d0f5e1b4e23",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243199777,
-    "wof:lastmodified":1566633190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogdanovo",
     "wof:parent_id":1108737619,
     "wof:placetype":"locality",

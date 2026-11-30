@@ -26,6 +26,12 @@
     "lbl:bbox":"33.85595,54.13583,33.89595,54.17583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550843334141: \"c406836c-cc8d-4e1f-8873-733c771fb839\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":497181
+        "gn:id":497181,
+        "ovtr:id":"c406836c-cc8d-4e1f-8873-733c771fb839"
     },
     "wof:country":"RU",
     "wof:geomhash":"eed7d4805fea67435367ecf4d51ab7ef",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242928407,
-    "wof:lastmodified":1566631694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semireva",
     "wof:parent_id":1108734775,
     "wof:placetype":"locality",

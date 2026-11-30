@@ -26,6 +26,12 @@
     "lbl:bbox":"106.19333,53.72389,106.23333,53.76389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513506221228: \"b7f97a1b-283b-4e20-bec3-4f414b1abc9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2050710
+        "gn:id":2050710,
+        "ovtr:id":"b7f97a1b-283b-4e20-bec3-4f414b1abc9b"
     },
     "wof:country":"RU",
     "wof:geomhash":"9ee5fa9d8211f6de6c3483df90ce57aa",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293742799,
-    "wof:lastmodified":1566620677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korsukovo",
     "wof:parent_id":1108734173,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"31.88909,53.87121,31.92909,53.91121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904117818988: \"57884942-9a27-4789-ba2f-7f15f6b4babe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":560777
+        "gn:id":560777,
+        "ovtr:id":"57884942-9a27-4789-ba2f-7f15f6b4babe"
     },
     "wof:country":"RU",
     "wof:geomhash":"c111b0d64dc88b8c3265902aa1890675",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276781323,
-    "wof:lastmodified":1566622240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goleyevka",
     "wof:parent_id":1108736615,
     "wof:placetype":"locality",

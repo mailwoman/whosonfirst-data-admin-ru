@@ -26,6 +26,12 @@
     "lbl:bbox":"39.47855,57.62359,39.51855,57.66359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388746252894: \"db5c25ea-8412-4b8c-a499-93c393a27c0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7079108
+        "gn:id":7079108,
+        "ovtr:id":"db5c25ea-8412-4b8c-a499-93c393a27c0f"
     },
     "wof:country":"RU",
     "wof:geomhash":"60ec8ea3337452b4b632ff5c9beca273",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260313841,
-    "wof:lastmodified":1566626249,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Simanovo",
     "wof:parent_id":1108734101,
     "wof:placetype":"locality",

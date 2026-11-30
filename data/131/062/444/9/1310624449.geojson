@@ -26,6 +26,12 @@
     "lbl:bbox":"38.4507,59.8853,38.4907,59.9253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571282989993: \"5166dbb2-4c91-4f74-9b86-a9f939d01021\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7494805
+        "gn:id":7494805,
+        "ovtr:id":"5166dbb2-4c91-4f74-9b86-a9f939d01021"
     },
     "wof:country":"RU",
     "wof:geomhash":"b586fbda6e379bf90a627c8897fe265b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310624449,
-    "wof:lastmodified":1566627910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golyshevo",
     "wof:parent_id":890480135,
     "wof:placetype":"locality",

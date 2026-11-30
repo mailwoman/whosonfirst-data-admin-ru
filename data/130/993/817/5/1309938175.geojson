@@ -26,6 +26,12 @@
     "lbl:bbox":"39.13669,58.26222,39.17669,58.30222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976055986447: \"4f4c9b88-f550-425f-a17d-e4eb16001b43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":544953
+        "gn:id":544953,
+        "ovtr:id":"4f4c9b88-f550-425f-a17d-e4eb16001b43"
     },
     "wof:country":"RU",
     "wof:geomhash":"2ed3de359ea175391ea53d9d94a52db3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309938175,
-    "wof:lastmodified":1566630154,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kordinskoye",
     "wof:parent_id":890483297,
     "wof:placetype":"locality",

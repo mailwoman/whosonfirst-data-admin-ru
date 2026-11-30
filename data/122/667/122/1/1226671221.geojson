@@ -26,6 +26,12 @@
     "lbl:bbox":"29.18169,58.46762,29.22169,58.50762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069042456440: \"7408b2c8-f878-4204-8630-5fe989e8ac82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573905
+        "gn:id":573905,
+        "ovtr:id":"7408b2c8-f878-4204-8630-5fe989e8ac82"
     },
     "wof:country":"RU",
     "wof:geomhash":"e143cb949433473a9d16f4f92fd0ed2c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226671221,
-    "wof:lastmodified":1566635315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Zakhon'ye",
     "wof:parent_id":1108735891,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"44.85653,55.66727,44.89653,55.70727",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572218485672: \"b089eab7-eefe-497b-a054-4cd943dea538\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":552311
+        "gn:id":552311,
+        "ovtr:id":"b089eab7-eefe-497b-a054-4cd943dea538"
     },
     "wof:country":"RU",
     "wof:geomhash":"cc21d0372f176af8710eef223ebbf7e4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259510459,
-    "wof:lastmodified":1566634280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karmazovo",
     "wof:parent_id":1108733069,
     "wof:placetype":"locality",

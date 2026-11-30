@@ -26,6 +26,12 @@
     "lbl:bbox":"29.23333,60.86987,29.27333,60.90987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532036138594: \"edb7357d-4c9c-48f7-a005-0dc681fbb02e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8128842
+        "gn:id":8128842,
+        "ovtr:id":"edb7357d-4c9c-48f7-a005-0dc681fbb02e"
     },
     "wof:country":"RU",
     "wof:geomhash":"d207985f30cc597bd3da9e5b9f053e4e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260105523,
-    "wof:lastmodified":1566626601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zemlyanichnoye",
     "wof:parent_id":890485873,
     "wof:placetype":"locality",

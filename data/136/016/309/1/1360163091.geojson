@@ -26,6 +26,12 @@
     "lbl:bbox":"33.98794,52.67693,34.02794,52.71693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696120068279: \"c3af31ab-de6d-4fae-a12b-8adf5c14625e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820074
+        "gn:id":820074,
+        "ovtr:id":"c3af31ab-de6d-4fae-a12b-8adf5c14625e"
     },
     "wof:country":"RU",
     "wof:geomhash":"7ff56d4ae69685c99d24ee4cdc593c85",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360163091,
-    "wof:lastmodified":1566629580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Novoselki",
     "wof:parent_id":1108737093,
     "wof:placetype":"locality",

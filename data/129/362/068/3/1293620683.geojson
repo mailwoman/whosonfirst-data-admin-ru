@@ -26,6 +26,12 @@
     "lbl:bbox":"43.09743,56.09286,43.13743,56.13286",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193002224523: \"00929d26-87a8-4ff7-8c4e-a8452e2795d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6607311
+        "gn:id":6607311,
+        "ovtr:id":"00929d26-87a8-4ff7-8c4e-a8452e2795d4"
     },
     "wof:country":"RU",
     "wof:geomhash":"0216f700d8ed960379507e819d58dc5e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293620683,
-    "wof:lastmodified":1566618868,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Kozhukhovo",
     "wof:parent_id":1108735789,
     "wof:placetype":"locality",

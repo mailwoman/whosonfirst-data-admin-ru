@@ -26,6 +26,12 @@
     "lbl:bbox":"37.87677,59.32752,37.91677,59.36752",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8524580501407: \"4955b0eb-e5a9-4c46-ad74-6d72e1cebf1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467192
+        "gn:id":467192,
+        "ovtr:id":"4955b0eb-e5a9-4c46-ad74-6d72e1cebf1e"
     },
     "wof:country":"RU",
     "wof:geomhash":"ecd5f904284479e79c8b218c9bd4b81d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309729289,
-    "wof:lastmodified":1566630460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermolovskaya",
     "wof:parent_id":1108733241,
     "wof:placetype":"locality",

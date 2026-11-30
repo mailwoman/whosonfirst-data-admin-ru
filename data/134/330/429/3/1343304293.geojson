@@ -26,6 +26,12 @@
     "lbl:bbox":"63.40278,54.90944,63.44278,54.94944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365731434206: \"635dbf52-ff9d-453d-a62f-de62cd53f593\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1499670
+        "gn:id":1499670,
+        "ovtr:id":"635dbf52-ff9d-453d-a62f-de62cd53f593"
     },
     "wof:country":"RU",
     "wof:geomhash":"a72e905d10abf952f30a9555570b914a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343304293,
-    "wof:lastmodified":1566615997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malysheva",
     "wof:parent_id":1108732657,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.9748,57.8329,39.0148,57.8729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8715643859492: \"5af66103-e494-4dc3-a730-b830c705a1b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587354
+        "gn:id":7587354,
+        "ovtr:id":"5af66103-e494-4dc3-a730-b830c705a1b6"
     },
     "wof:country":"RU",
     "wof:geomhash":"bf879f4b13dc25160e2e7c8f0518982b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1193033435,
-    "wof:lastmodified":1566625605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aleksandrovka Pustyn'",
     "wof:parent_id":1108733075,
     "wof:placetype":"locality",

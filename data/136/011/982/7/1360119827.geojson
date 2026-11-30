@@ -26,6 +26,12 @@
     "lbl:bbox":"44.4903,56.39172,44.5303,56.43172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048796264513: \"6b51cf7c-bdd5-43ce-9540-f715b0c8817c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6418702
+        "gn:id":6418702,
+        "ovtr:id":"6b51cf7c-bdd5-43ce-9540-f715b0c8817c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b6a0134023cad7a9ae2109716d70468d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360119827,
-    "wof:lastmodified":1566629519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vatoma",
     "wof:parent_id":1108733627,
     "wof:placetype":"locality",

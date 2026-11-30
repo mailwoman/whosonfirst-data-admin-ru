@@ -26,6 +26,12 @@
     "lbl:bbox":"36.20163,55.71739,36.24163,55.75739",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176061042793: \"d8c2b02a-2836-4f07-9c8b-9ae7426b9b8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484945
+        "gn:id":484945,
+        "ovtr:id":"d8c2b02a-2836-4f07-9c8b-9ae7426b9b8e"
     },
     "wof:country":"RU",
     "wof:geomhash":"4d1e2d2d606ed1e8906fcd0c4c93abfe",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209442371,
-    "wof:lastmodified":1566625128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tabolovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

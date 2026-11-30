@@ -26,6 +26,12 @@
     "lbl:bbox":"35.39089,52.67809,35.43089,52.71809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071888707301: \"caab8772-f09d-4e8f-8bb5-32dafdb65f58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":461841
+        "gn:id":461841,
+        "ovtr:id":"caab8772-f09d-4e8f-8bb5-32dafdb65f58"
     },
     "wof:country":"RU",
     "wof:geomhash":"be3250e4ec89b8a35193d1dc13fb1313",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209642121,
-    "wof:lastmodified":1566623508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zvyagintseva",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

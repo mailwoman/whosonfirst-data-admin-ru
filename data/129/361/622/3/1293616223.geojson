@@ -26,6 +26,12 @@
     "lbl:bbox":"38.9298,57.6049,38.9698,57.6449",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941163068692: \"7795dbe4-24a2-4e16-a8dc-602cb311d15a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587739
+        "gn:id":7587739,
+        "ovtr:id":"7795dbe4-24a2-4e16-a8dc-602cb311d15a"
     },
     "wof:country":"RU",
     "wof:geomhash":"fcef718a0fc0938c6fa0ffebf15c6e83",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293616223,
-    "wof:lastmodified":1566619900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gertseno",
     "wof:parent_id":1108733075,
     "wof:placetype":"locality",

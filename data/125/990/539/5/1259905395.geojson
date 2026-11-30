@@ -26,6 +26,12 @@
     "lbl:bbox":"40.71451,55.0599,40.75451,55.0999",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428818691792: \"63547454-ae5f-4226-9f17-01fb3270a019\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517426
+        "gn:id":517426,
+        "ovtr:id":"63547454-ae5f-4226-9f17-01fb3270a019"
     },
     "wof:country":"RU",
     "wof:geomhash":"0ee36c58a13e4210da7c94724a60940c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259905395,
-    "wof:lastmodified":1566633493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Savino",
     "wof:parent_id":890483545,
     "wof:placetype":"locality",

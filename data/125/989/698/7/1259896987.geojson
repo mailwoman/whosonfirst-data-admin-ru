@@ -26,6 +26,12 @@
     "lbl:bbox":"33.59889,58.60556,33.63889,58.64556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538159847591: \"6560647f-9792-4717-97f7-4e5fbdfd063e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467946
+        "gn:id":467946,
+        "ovtr:id":"6560647f-9792-4717-97f7-4e5fbdfd063e"
     },
     "wof:country":"RU",
     "wof:geomhash":"6d34e5e9ad5a8bb6164ac198dba68bb0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259896987,
-    "wof:lastmodified":1566634404,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeligovo",
     "wof:parent_id":890481601,
     "wof:placetype":"locality",

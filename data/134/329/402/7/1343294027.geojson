@@ -26,6 +26,12 @@
     "lbl:bbox":"36.589,56.6259,36.629,56.6659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248125716613: \"e06d44d2-6952-4043-afaf-14a742c7dbf1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7601207
+        "gn:id":7601207,
+        "ovtr:id":"e06d44d2-6952-4043-afaf-14a742c7dbf1"
     },
     "wof:country":"RU",
     "wof:geomhash":"c8d354985e94c4247a6d5ac7e427802f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343294027,
-    "wof:lastmodified":1566618136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Osinovki",
     "wof:parent_id":890480051,
     "wof:placetype":"locality",

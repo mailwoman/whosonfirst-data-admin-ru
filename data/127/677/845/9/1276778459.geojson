@@ -25,6 +25,12 @@
     "lbl:bbox":"43.63246,54.17147,43.67246,54.21147",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8985091219982: \"abc4baba-6dc4-4030-a05a-f2ed4fa8bd8d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6544963
+        "gn:id":6544963,
+        "ovtr:id":"abc4baba-6dc4-4030-a05a-f2ed4fa8bd8d"
     },
     "wof:country":"RU",
     "wof:geomhash":"bc86d992ed2710f92a36996f64e239c5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276778459,
-    "wof:lastmodified":1566622572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Mamongino",
     "wof:parent_id":1108734639,
     "wof:placetype":"locality",

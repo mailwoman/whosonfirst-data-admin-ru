@@ -26,6 +26,12 @@
     "lbl:bbox":"43.52233,55.1923,43.56233,55.2323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724373149326: \"d22df974-217c-42d9-88c2-8dcf286e47f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419764
+        "gn:id":6419764,
+        "ovtr:id":"d22df974-217c-42d9-88c2-8dcf286e47f0"
     },
     "wof:country":"RU",
     "wof:geomhash":"54eecca8c97791a9d7641bda34e10a16",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310132831,
-    "wof:lastmodified":1566627713,
+    "wof:lastmodified":1796066469,
     "wof:name":"Onucheno",
     "wof:parent_id":890485359,
     "wof:placetype":"locality",

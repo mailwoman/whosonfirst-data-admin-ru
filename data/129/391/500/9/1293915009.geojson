@@ -26,6 +26,12 @@
     "lbl:bbox":"36.32536,54.19097,36.36536,54.23097",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438727235671: \"a3afa59f-b4a6-4d88-8987-d4bb98b82f97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6663073
+        "gn:id":6663073,
+        "ovtr:id":"a3afa59f-b4a6-4d88-8987-d4bb98b82f97"
     },
     "wof:country":"RU",
     "wof:geomhash":"44b3d23027b6eab4c87ba7a8a79a5ec1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293915009,
-    "wof:lastmodified":1566618770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Severo-Ageyevskiy",
     "wof:parent_id":1108735801,
     "wof:placetype":"locality",

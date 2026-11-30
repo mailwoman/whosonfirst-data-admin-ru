@@ -26,6 +26,12 @@
     "lbl:bbox":"41.52323,57.09919,41.56323,57.13919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589528525007: \"3067b5e3-c26f-4702-a050-390da3382380\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483914
+        "gn:id":483914,
+        "ovtr:id":"3067b5e3-c26f-4702-a050-390da3382380"
     },
     "wof:country":"RU",
     "wof:geomhash":"55ec53d91303a5cabeb02890bf2d63d3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343922037,
-    "wof:lastmodified":1566617433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taymanikha",
     "wof:parent_id":890478715,
     "wof:placetype":"locality",

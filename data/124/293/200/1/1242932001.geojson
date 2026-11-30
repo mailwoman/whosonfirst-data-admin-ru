@@ -26,6 +26,12 @@
     "lbl:bbox":"42.03834,57.07933,42.07834,57.11933",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580647480328: \"3be1e3b9-b36c-475c-8729-ef876d6e3ea9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6423664
+        "gn:id":6423664,
+        "ovtr:id":"3be1e3b9-b36c-475c-8729-ef876d6e3ea9"
     },
     "wof:country":"RU",
     "wof:geomhash":"f598d1324337a2ae3892f7939e7bb75a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242932001,
-    "wof:lastmodified":1566631889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tropinskoye",
     "wof:parent_id":1108737425,
     "wof:placetype":"locality",

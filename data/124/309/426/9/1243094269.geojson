@@ -26,6 +26,12 @@
     "lbl:bbox":"38.67816,59.10067,38.71816,59.14067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391508037032: \"70d40f93-528d-46ee-84bf-4cded3af46ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7494222
+        "gn:id":7494222,
+        "ovtr:id":"70d40f93-528d-46ee-84bf-4cded3af46ba"
     },
     "wof:country":"RU",
     "wof:geomhash":"df10e6a35c6022e716186530b48f3637",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243094269,
-    "wof:lastmodified":1566631206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Savenskoye",
     "wof:parent_id":1108736539,
     "wof:placetype":"locality",

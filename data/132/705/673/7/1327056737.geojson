@@ -26,6 +26,12 @@
     "lbl:bbox":"36.68921,55.25177,36.72921,55.29177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305331566094: \"fa1b2022-1fe3-49e5-92da-88b8a22ca691\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":566892
+        "gn:id":566892,
+        "ovtr:id":"fa1b2022-1fe3-49e5-92da-88b8a22ca691"
     },
     "wof:country":"RU",
     "wof:geomhash":"33bd7a7c150d96078cf125d417e25858",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327056737,
-    "wof:lastmodified":1566613891,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dedeneva",
     "wof:parent_id":890487147,
     "wof:placetype":"locality",

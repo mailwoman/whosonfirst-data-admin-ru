@@ -26,6 +26,12 @@
     "lbl:bbox":"28.7617,57.069,28.8017,57.109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088966387714: \"c1adbe15-a9a4-4551-a400-7fc6899bb491\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7094308
+        "gn:id":7094308,
+        "ovtr:id":"c1adbe15-a9a4-4551-a400-7fc6899bb491"
     },
     "wof:country":"RU",
     "wof:geomhash":"f7ea68c516ef59c89cd2a046dc1de716",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209240557,
-    "wof:lastmodified":1566623829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chortova Gora",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

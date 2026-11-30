@@ -26,6 +26,12 @@
     "lbl:bbox":"54.60169,55.95843,54.64169,55.99843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353463158708: \"8e7da886-5f4e-41bb-975f-83ad4deed68e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474807
+        "gn:id":474807,
+        "ovtr:id":"8e7da886-5f4e-41bb-975f-83ad4deed68e"
     },
     "wof:country":"RU",
     "wof:geomhash":"3a5519c804eb0f7f412c7e5d7a1771d7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259969655,
-    "wof:lastmodified":1566633376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Tykhtem",
     "wof:parent_id":1108734213,
     "wof:placetype":"locality",

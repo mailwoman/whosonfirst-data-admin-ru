@@ -26,6 +26,12 @@
     "lbl:bbox":"38.41333,55.08,38.45333,55.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8523509761972: \"c262f628-65c2-4d84-ac72-7034c77d5fb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":544626
+        "gn:id":544626,
+        "ovtr:id":"c262f628-65c2-4d84-ac72-7034c77d5fb2"
     },
     "wof:country":"RU",
     "wof:geomhash":"35aa4f9089c2b81296961818a82aa74b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343578425,
-    "wof:lastmodified":1566617537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korosteli",
     "wof:parent_id":890487041,
     "wof:placetype":"locality",

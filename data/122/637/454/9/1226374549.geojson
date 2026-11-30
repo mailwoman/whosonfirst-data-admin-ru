@@ -26,6 +26,12 @@
     "lbl:bbox":"29.96078,59.40098,30.00078,59.44098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197621729424: \"0551cd56-a8eb-4079-bc9c-a4a4d824a71b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6643993
+        "gn:id":6643993,
+        "ovtr:id":"0551cd56-a8eb-4079-bc9c-a4a4d824a71b"
     },
     "wof:country":"RU",
     "wof:geomhash":"99314674809afd8592b5583d081a3465",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226374549,
-    "wof:lastmodified":1566636387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Koleno",
     "wof:parent_id":890484439,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.36333,53.98,54.40333,54.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571098348945: \"3ac83c70-70c2-4f43-9a48-f811de91200a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":561050
+        "gn:id":561050,
+        "ovtr:id":"3ac83c70-70c2-4f43-9a48-f811de91200a"
     },
     "wof:country":"RU",
     "wof:geomhash":"72cf046ab9d1df3ab98e4d600771a2c9",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1259605627,
-    "wof:lastmodified":1566634179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glukhovskaya",
     "wof:parent_id":1108732927,
     "wof:placetype":"locality",

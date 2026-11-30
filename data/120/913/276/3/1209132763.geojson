@@ -26,6 +26,12 @@
     "lbl:bbox":"36.80388,53.24461,36.84388,53.28461",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629494220575: \"e7c46ebc-1e21-44c6-9c3f-22dc0861d67e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":582332
+        "gn:id":582332,
+        "ovtr:id":"e7c46ebc-1e21-44c6-9c3f-22dc0861d67e"
     },
     "wof:country":"RU",
     "wof:geomhash":"ad9a1ffcb5f9c190dc9c691c5a29dc50",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209132763,
-    "wof:lastmodified":1566624109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alyab'yevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

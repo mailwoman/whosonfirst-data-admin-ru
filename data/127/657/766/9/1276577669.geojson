@@ -26,6 +26,12 @@
     "lbl:bbox":"48.21944,56.17528,48.25944,56.21528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966460571701: \"3be578c4-b3b1-4328-83e4-c81cf4471f2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6313939
+        "gn:id":6313939,
+        "ovtr:id":"3be578c4-b3b1-4328-83e4-c81cf4471f2b"
     },
     "wof:country":"RU",
     "wof:geomhash":"995acee60eca205d512eacecefbfd2d3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276577669,
-    "wof:lastmodified":1566621842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nilolayevskiy",
     "wof:parent_id":1108738415,
     "wof:placetype":"locality",

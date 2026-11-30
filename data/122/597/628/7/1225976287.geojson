@@ -26,6 +26,12 @@
     "lbl:bbox":"32.34682,54.51075,32.38682,54.55075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320239531450: \"dd99d3ea-eb00-46da-ae8e-dd3bd67fa63d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814707
+        "gn:id":814707,
+        "ovtr:id":"dd99d3ea-eb00-46da-ae8e-dd3bd67fa63d"
     },
     "wof:country":"RU",
     "wof:geomhash":"dd4645035ca5e3b74451e84e773bb21e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225976287,
-    "wof:lastmodified":1566635742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dementeyevo",
     "wof:parent_id":1108735899,
     "wof:placetype":"locality",

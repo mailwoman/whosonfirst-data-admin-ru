@@ -26,6 +26,12 @@
     "lbl:bbox":"36.53704,54.44652,36.57704,54.48652",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426388768925: \"524658c9-263d-4069-aa35-ceb97dfceab4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488676
+        "gn:id":488676,
+        "ovtr:id":"524658c9-263d-4069-aa35-ceb97dfceab4"
     },
     "wof:country":"RU",
     "wof:geomhash":"913bbcd547a22dbc86197663b691087f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310261817,
-    "wof:lastmodified":1566628476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroselivanovo",
     "wof:parent_id":890483063,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.47083,58.6475,33.51083,58.6875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378779847354: \"9ac7dcf3-c006-4e30-8c95-cfdf9b166129\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":507363
+        "gn:id":507363,
+        "ovtr:id":"9ac7dcf3-c006-4e30-8c95-cfdf9b166129"
     },
     "wof:country":"RU",
     "wof:geomhash":"b93e01e6f8f713d8439178a91827abf3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309937737,
-    "wof:lastmodified":1566630223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pokrovskoye",
     "wof:parent_id":1108734969,
     "wof:placetype":"locality",

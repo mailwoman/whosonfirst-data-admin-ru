@@ -26,6 +26,12 @@
     "lbl:bbox":"30.3552,58.628,30.3952,58.668",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969455575873: \"68604b39-ea05-4505-b4b0-f169869cae94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":578734
+        "gn:id":578734,
+        "ovtr:id":"68604b39-ea05-4505-b4b0-f169869cae94"
     },
     "wof:country":"RU",
     "wof:geomhash":"f96384a30a289baefd8f7b0e29e50f9a",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1344184527,
-    "wof:lastmodified":1566617955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batetska",
     "wof:parent_id":1108732907,
     "wof:placetype":"locality",

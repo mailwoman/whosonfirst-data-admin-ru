@@ -26,6 +26,12 @@
     "lbl:bbox":"31.16333,59.24667,31.20333,59.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8926405087449: \"c8d293f2-7dd8-41b2-ae06-57cbd5eda774\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":485946
+        "gn:id":485946,
+        "ovtr:id":"c8d293f2-7dd8-41b2-ae06-57cbd5eda774"
     },
     "wof:country":"RU",
     "wof:geomhash":"e86adbde42f4e2ffa53b5d9b83f21ad4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327458721,
-    "wof:lastmodified":1566614741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sust'ye Konets",
     "wof:parent_id":890480069,
     "wof:placetype":"locality",

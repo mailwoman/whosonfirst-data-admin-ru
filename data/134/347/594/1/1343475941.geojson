@@ -26,6 +26,12 @@
     "lbl:bbox":"32.5418,53.9834,32.5818,54.0234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971368020411: \"553b5f5a-d86a-47cb-b7e4-dd08fa34d33f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":540400
+        "gn:id":540400,
+        "ovtr:id":"553b5f5a-d86a-47cb-b7e4-dd08fa34d33f"
     },
     "wof:country":"RU",
     "wof:geomhash":"651b5e5438859a2886f21017cfcd581a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343475941,
-    "wof:lastmodified":1566617169,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krutoyarki",
     "wof:parent_id":1108736615,
     "wof:placetype":"locality",

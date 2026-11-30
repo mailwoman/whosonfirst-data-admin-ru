@@ -26,6 +26,12 @@
     "lbl:bbox":"36.45444,55.35444,36.49444,55.39444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346072077945: \"fff77370-96e8-4165-913b-a8f744ae5396\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818617
+        "gn:id":818617,
+        "ovtr:id":"fff77370-96e8-4165-913b-a8f744ae5396"
     },
     "wof:country":"RU",
     "wof:geomhash":"c3e9e2c5f6e4bbb4a5bc2877a8031cab",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259500683,
-    "wof:lastmodified":1566633985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasil'chikovo",
     "wof:parent_id":890487147,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.95267,53.4427,35.99267,53.4827",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604149015460: \"ce05c7b9-cd0e-498d-a21c-50f4b69dabe1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816609
+        "gn:id":816609,
+        "ovtr:id":"ce05c7b9-cd0e-498d-a21c-50f4b69dabe1"
     },
     "wof:country":"RU",
     "wof:geomhash":"cc4cc5306d63c2eea068bc16788c207d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259399773,
-    "wof:lastmodified":1566633414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uspenskiy",
     "wof:parent_id":1108733089,
     "wof:placetype":"locality",

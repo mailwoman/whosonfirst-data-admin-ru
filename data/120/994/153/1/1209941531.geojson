@@ -26,6 +26,12 @@
     "lbl:bbox":"31.0909,55.54823,31.1309,55.58823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539969459089: \"1cf115f8-2f3f-4be8-a439-fcea48b7a4ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475042
+        "gn:id":475042,
+        "ovtr:id":"1cf115f8-2f3f-4be8-a439-fcea48b7a4ce"
     },
     "wof:country":"RU",
     "wof:geomhash":"1d8b8f255fe923b8558ecda05c35777a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209941531,
-    "wof:lastmodified":1566624497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Sekachi",
     "wof:parent_id":1108737323,
     "wof:placetype":"locality",

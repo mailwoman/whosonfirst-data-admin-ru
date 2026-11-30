@@ -26,6 +26,12 @@
     "lbl:bbox":"36.65696,51.24588,36.69696,51.28588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619074563608: \"86a5831a-e49e-4909-a917-6c8f5197fdb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6747548
+        "gn:id":6747548,
+        "ovtr:id":"86a5831a-e49e-4909-a917-6c8f5197fdb3"
     },
     "wof:country":"RU",
     "wof:geomhash":"ba7f462994ca3f4fea9f29799a11a160",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276362079,
-    "wof:lastmodified":1566622950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ozerskiy",
     "wof:parent_id":1108735985,
     "wof:placetype":"locality",

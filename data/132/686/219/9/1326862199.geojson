@@ -26,6 +26,12 @@
     "lbl:bbox":"32.40324,53.76748,32.44324,53.80748",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040267983889: \"24a18d29-2773-4ffb-95e8-0ee78bdefa9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817285
+        "gn:id":817285,
+        "ovtr:id":"24a18d29-2773-4ffb-95e8-0ee78bdefa9f"
     },
     "wof:country":"RU",
     "wof:geomhash":"08162c6a72fe8eff5efc63d79892ad00",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326862199,
-    "wof:lastmodified":1566613096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zimnitsa",
     "wof:parent_id":1108736615,
     "wof:placetype":"locality",

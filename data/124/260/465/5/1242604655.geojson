@@ -26,6 +26,12 @@
     "lbl:bbox":"35.56655,53.05684,35.60655,53.09684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820562444991: \"7eb7d637-2350-415c-ba75-90a010ff2e7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517493
+        "gn:id":517493,
+        "ovtr:id":"7eb7d637-2350-415c-ba75-90a010ff2e7b"
     },
     "wof:country":"RU",
     "wof:geomhash":"8a6dd5ce77d9e4d243f5b31af7594237",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242604655,
-    "wof:lastmodified":1566631807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novomarkovo",
     "wof:parent_id":1108737185,
     "wof:placetype":"locality",

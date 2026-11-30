@@ -26,6 +26,12 @@
     "lbl:bbox":"35.50352,56.07371,35.54352,56.11371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482927359919: \"c06c1422-c49f-4b7f-8596-2f3012b91a3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":857164
+        "gn:id":857164,
+        "ovtr:id":"c06c1422-c49f-4b7f-8596-2f3012b91a3c"
     },
     "wof:country":"RU",
     "wof:geomhash":"d99647561299fb0e94faee06ff37f306",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310137927,
-    "wof:lastmodified":1566627708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelizarovo",
     "wof:parent_id":1108736495,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.94809,57.48935,40.98809,57.52935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425147585197: \"f54aef1b-5c3b-46e7-abd2-c564a6ce604c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6642305
+        "gn:id":6642305,
+        "ovtr:id":"f54aef1b-5c3b-46e7-abd2-c564a6ce604c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b9ff67984085b777b2e6a0b54e5f6cdc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226381289,
-    "wof:lastmodified":1566636672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Berendeyevo",
     "wof:parent_id":1108735347,
     "wof:placetype":"locality",

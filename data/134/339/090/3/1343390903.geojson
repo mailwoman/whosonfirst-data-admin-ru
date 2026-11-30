@@ -26,6 +26,12 @@
     "lbl:bbox":"36.35536,54.16733,36.39536,54.20733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183848126475: \"a2219d9e-b580-4ac2-831c-60e0c0b7ed29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819871
+        "gn:id":819871,
+        "ovtr:id":"a2219d9e-b580-4ac2-831c-60e0c0b7ed29"
     },
     "wof:country":"RU",
     "wof:geomhash":"81eb05cbbc1b8bbf60b79a70525334b2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343390903,
-    "wof:lastmodified":1566616089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostryy Klin",
     "wof:parent_id":1108736859,
     "wof:placetype":"locality",

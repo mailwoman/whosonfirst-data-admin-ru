@@ -26,6 +26,12 @@
     "lbl:bbox":"33.38194,54.96657,33.42194,55.00657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428290845533: \"39a0b6ed-0aa7-4e21-97f8-e9f3cd243b52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":529018
+        "gn:id":529018,
+        "ovtr:id":"39a0b6ed-0aa7-4e21-97f8-e9f3cd243b52"
     },
     "wof:country":"RU",
     "wof:geomhash":"45e5eb7f6cd9f6a5dfcad83d9223bc08",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293417613,
-    "wof:lastmodified":1566619302,
+    "wof:lastmodified":1796066469,
     "wof:name":"Martinkovo",
     "wof:parent_id":1108733411,
     "wof:placetype":"locality",

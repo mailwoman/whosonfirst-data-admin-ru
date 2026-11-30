@@ -26,6 +26,12 @@
     "lbl:bbox":"43.59212,54.67333,43.63212,54.71333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540336658725: \"15379b84-f060-4a75-b7c2-3137b301c022\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659094
+        "gn:id":6659094,
+        "ovtr:id":"15379b84-f060-4a75-b7c2-3137b301c022"
     },
     "wof:country":"RU",
     "wof:geomhash":"31553453ddd0c54ca3b0b17c925c50d4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259510835,
-    "wof:lastmodified":1566634232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryye Shaly",
     "wof:parent_id":1108733475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.23351,56.49624,40.27351,56.53624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711693463233: \"60b4e581-91b1-4171-93e9-07ae9eec9008\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7042649
+        "gn:id":7042649,
+        "ovtr:id":"60b4e581-91b1-4171-93e9-07ae9eec9008"
     },
     "wof:country":"RU",
     "wof:geomhash":"9293651427de6739397e43068e4584b3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276301147,
-    "wof:lastmodified":1566622781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratnitskoye",
     "wof:parent_id":1108733567,
     "wof:placetype":"locality",

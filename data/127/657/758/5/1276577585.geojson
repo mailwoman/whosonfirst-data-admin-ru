@@ -26,6 +26,12 @@
     "lbl:bbox":"33.56436,55.91086,33.60436,55.95086",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808238863168: \"f0703684-80f3-4b7d-90e7-e72cb5b8054e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814452
+        "gn:id":814452,
+        "ovtr:id":"f0703684-80f3-4b7d-90e7-e72cb5b8054e"
     },
     "wof:country":"RU",
     "wof:geomhash":"8144616dd56ff2c364267ba6adfe2dbc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276577585,
-    "wof:lastmodified":1566621838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trepatskoye",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

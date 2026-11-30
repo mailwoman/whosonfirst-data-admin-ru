@@ -26,6 +26,12 @@
     "lbl:bbox":"45.19759,52.18338,45.23759,52.22338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648132469594: \"a4f4671e-4754-45b5-9f80-dba42351850d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467826
+        "gn:id":467826,
+        "ovtr:id":"a4f4671e-4754-45b5-9f80-dba42351850d"
     },
     "wof:country":"RU",
     "wof:geomhash":"0ba1d8c0dbaced3e46bc027ca163a400",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193033503,
-    "wof:lastmodified":1566625591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelkhovka",
     "wof:parent_id":1108735849,
     "wof:placetype":"locality",

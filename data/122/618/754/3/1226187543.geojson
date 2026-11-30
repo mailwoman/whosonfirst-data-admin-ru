@@ -26,6 +26,12 @@
     "lbl:bbox":"48.2835,57.9644,48.3235,58.0044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659187155946: \"3bd21d95-4d56-473f-a3ff-f02deaf005c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6422056
+        "gn:id":6422056,
+        "ovtr:id":"3bd21d95-4d56-473f-a3ff-f02deaf005c9"
     },
     "wof:country":"RU",
     "wof:geomhash":"03c488277d59590408e3c82ba1ac3ff8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226187543,
-    "wof:lastmodified":1566634875,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pozdnyaki",
     "wof:parent_id":1108734621,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.61333,52.94667,37.65333,52.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510027346538: \"b39f9744-ab00-4c4f-81e7-b16353a47259\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":516151
+        "gn:id":516151,
+        "ovtr:id":"b39f9744-ab00-4c4f-81e7-b16353a47259"
     },
     "wof:country":"RU",
     "wof:geomhash":"7662db15e5ded4fadd1a398d11d6d57b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326562021,
-    "wof:lastmodified":1566613376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ogibalovo",
     "wof:parent_id":1108735491,
     "wof:placetype":"locality",

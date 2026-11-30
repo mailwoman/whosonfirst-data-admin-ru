@@ -26,6 +26,12 @@
     "lbl:bbox":"31.54481,54.71333,31.58481,54.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325574181840: \"054e284e-eca6-4a68-9483-f3b7902ef723\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465560
+        "gn:id":465560,
+        "ovtr:id":"054e284e-eca6-4a68-9483-f3b7902ef723"
     },
     "wof:country":"RU",
     "wof:geomhash":"fbc148259913c3624cab4822a5d2c210",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310037529,
-    "wof:lastmodified":1566628500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zagusin'ye",
     "wof:parent_id":1108736669,
     "wof:placetype":"locality",

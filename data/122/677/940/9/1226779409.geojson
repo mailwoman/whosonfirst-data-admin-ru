@@ -27,6 +27,12 @@
     "lbl:bbox":"38.13,56.66333,38.17,56.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724507260146: \"9d3e9897-9549-4274-b694-9da8a83814c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":563054
+        "gn:id":563054,
+        "ovtr:id":"9d3e9897-9549-4274-b694-9da8a83814c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"6ab05d0f9bf4fc71a477e14c82808af6",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226779409,
-    "wof:lastmodified":1566636242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fedortsevo",
     "wof:parent_id":890480075,
     "wof:placetype":"locality",

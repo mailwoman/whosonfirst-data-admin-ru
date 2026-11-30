@@ -26,6 +26,12 @@
     "lbl:bbox":"40.31637,58.74155,40.35637,58.78155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922192838214: \"ce7d951e-18da-4ded-91b4-52a8e7857f6a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6313443
+        "gn:id":6313443,
+        "ovtr:id":"ce7d951e-18da-4ded-91b4-52a8e7857f6a"
     },
     "wof:country":"RU",
     "wof:geomhash":"fe5f5a7f5dca6e46ce50a86ed69ee9e0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344184165,
-    "wof:lastmodified":1566617994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yunosheskoye",
     "wof:parent_id":1108733937,
     "wof:placetype":"locality",

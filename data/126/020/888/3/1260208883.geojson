@@ -26,6 +26,12 @@
     "lbl:bbox":"29.89389,58.24444,29.93389,58.28444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780696555030: \"04c2b29b-e212-42e8-9497-eb3acdd683de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":529755
+        "gn:id":529755,
+        "ovtr:id":"04c2b29b-e212-42e8-9497-eb3acdd683de"
     },
     "wof:country":"RU",
     "wof:geomhash":"0737c6d1826c712b6a8ef319d6493cb8",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260208883,
-    "wof:lastmodified":1566626435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyy Utorgosh",
     "wof:parent_id":1108736589,
     "wof:placetype":"locality",

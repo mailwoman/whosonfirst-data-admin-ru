@@ -26,6 +26,12 @@
     "lbl:bbox":"48.43014,58.44732,48.47014,58.48732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440619488842: \"63ed3ae8-1da8-481c-91d8-95f596f0e6b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6311615
+        "gn:id":6311615,
+        "ovtr:id":"63ed3ae8-1da8-481c-91d8-95f596f0e6b4"
     },
     "wof:country":"RU",
     "wof:geomhash":"8b4e78f020e4b8432f4a66b77873ceee",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259524663,
-    "wof:lastmodified":1566633553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shekovatovshchina",
     "wof:parent_id":1108734621,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.27934,55.27511,34.31934,55.31511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366464910731: \"38071613-2963-4f15-8770-34cfca8251fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7451246
+        "gn:id":7451246,
+        "ovtr:id":"38071613-2963-4f15-8770-34cfca8251fb"
     },
     "wof:country":"RU",
     "wof:geomhash":"8080358c9043ea15618bb6a74fd2bbf6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310137791,
-    "wof:lastmodified":1566627691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fedyayevo",
     "wof:parent_id":1108737499,
     "wof:placetype":"locality",

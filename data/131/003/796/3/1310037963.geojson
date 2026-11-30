@@ -26,6 +26,12 @@
     "lbl:bbox":"44.94504,56.12941,44.98504,56.16941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108539315273: \"a41ae640-211e-4633-ad56-2f3fc9598dbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6418615
+        "gn:id":6418615,
+        "ovtr:id":"a41ae640-211e-4633-ad56-2f3fc9598dbd"
     },
     "wof:country":"RU",
     "wof:geomhash":"be41734a88b255f9a65f9cedd8ca8171",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310037963,
-    "wof:lastmodified":1566628511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kerzhenskiy",
     "wof:parent_id":890485349,
     "wof:placetype":"locality",

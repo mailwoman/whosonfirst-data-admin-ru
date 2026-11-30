@@ -26,6 +26,12 @@
     "lbl:bbox":"28.59354,59.0259,28.63354,59.0659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118282153071: \"0634b2c6-faaf-4ecb-8b92-8ab1bc66d47d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465301
+        "gn:id":465301,
+        "ovtr:id":"0634b2c6-faaf-4ecb-8b92-8ab1bc66d47d"
     },
     "wof:country":"RU",
     "wof:geomhash":"b7f85293db7247c93817bb259c72108a",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1327449011,
-    "wof:lastmodified":1566614595,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaklep'ye",
     "wof:parent_id":1108736641,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.0151,56.53578,35.0551,56.57578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180888954472: \"75ef6f5b-ec21-4b30-b360-e6d1558f15d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659166
+        "gn:id":6659166,
+        "ovtr:id":"75ef6f5b-ec21-4b30-b360-e6d1558f15d0"
     },
     "wof:country":"RU",
     "wof:geomhash":"2d936366e5645c821246176848b7e41e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259715813,
-    "wof:lastmodified":1566633867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zmeyevy Gorki",
     "wof:parent_id":1108736787,
     "wof:placetype":"locality",

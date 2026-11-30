@@ -26,6 +26,12 @@
     "lbl:bbox":"52.44677,54.34133,52.48677,54.38133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448616912378: \"12a5ca70-9e0e-4c85-8a10-97abaccaf074\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":500360
+        "gn:id":500360,
+        "ovtr:id":"12a5ca70-9e0e-4c85-8a10-97abaccaf074"
     },
     "wof:country":"RU",
     "wof:geomhash":"54f78ffff3fb769f338bac61282dde57",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1327057301,
-    "wof:lastmodified":1566613879,
+    "wof:lastmodified":1796066469,
     "wof:name":"Russko-Dobrino",
     "wof:parent_id":1108734497,
     "wof:placetype":"locality",

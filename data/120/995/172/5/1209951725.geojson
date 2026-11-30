@@ -26,6 +26,12 @@
     "lbl:bbox":"32.76699,54.66523,32.80699,54.70523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780425936076: \"86be69bd-e617-45ed-a46c-8c6a14784749\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7092449
+        "gn:id":7092449,
+        "ovtr:id":"86be69bd-e617-45ed-a46c-8c6a14784749"
     },
     "wof:country":"RU",
     "wof:geomhash":"76b23bfe2ac0cb16ae1a3ab87d001b4f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209951725,
-    "wof:lastmodified":1566624199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taleyevka",
     "wof:parent_id":1108733593,
     "wof:placetype":"locality",

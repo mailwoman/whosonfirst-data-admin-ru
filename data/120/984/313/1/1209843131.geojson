@@ -26,6 +26,12 @@
     "lbl:bbox":"42.2675,45.22417,42.3075,45.26417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704822677805: \"4dddf876-c893-4889-baf3-763be823d309\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":841176
+        "gn:id":841176,
+        "ovtr:id":"4dddf876-c893-4889-baf3-763be823d309"
     },
     "wof:country":"RU",
     "wof:geomhash":"e1611666938dbfbed557f8a0e7447a0c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209843131,
-    "wof:lastmodified":1566623669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhnedubovskiy",
     "wof:parent_id":1108736603,
     "wof:placetype":"locality",

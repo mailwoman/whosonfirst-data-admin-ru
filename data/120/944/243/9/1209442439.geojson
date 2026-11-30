@@ -26,6 +26,12 @@
     "lbl:bbox":"35.5294,52.3966,35.5694,52.4366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153838242249: \"6f956888-2832-46e7-a0b0-1651bc67352a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817007
+        "gn:id":817007,
+        "ovtr:id":"6f956888-2832-46e7-a0b0-1651bc67352a"
     },
     "wof:country":"RU",
     "wof:geomhash":"3fb2bb3000a721f45172edcb9267205b",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209442439,
-    "wof:lastmodified":1566625061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gromovo Dubrava",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

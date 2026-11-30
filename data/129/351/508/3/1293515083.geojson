@@ -26,6 +26,12 @@
     "lbl:bbox":"37.43741,54.74898,37.47741,54.78898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329059527227: \"a6d069b2-2f65-4f59-9323-f65194b802c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6722757
+        "gn:id":6722757,
+        "ovtr:id":"a6d069b2-2f65-4f59-9323-f65194b802c8"
     },
     "wof:country":"RU",
     "wof:geomhash":"d1ce22f3cb3db396fb9764cc103bafbc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293515083,
-    "wof:lastmodified":1566620210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chegodayevo",
     "wof:parent_id":890487357,
     "wof:placetype":"locality",

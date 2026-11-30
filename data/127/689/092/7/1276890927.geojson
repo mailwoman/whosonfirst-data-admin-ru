@@ -26,6 +26,12 @@
     "lbl:bbox":"37.49709,54.92745,37.53709,54.96745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980626196305: \"0441556f-22e3-406c-96d6-b33f9302954e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":505576
+        "gn:id":505576,
+        "ovtr:id":"0441556f-22e3-406c-96d6-b33f9302954e"
     },
     "wof:country":"RU",
     "wof:geomhash":"233331e542a048006706743e116ad2b8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276890927,
-    "wof:lastmodified":1566621295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pravoye Yashcherevo",
     "wof:parent_id":890481785,
     "wof:placetype":"locality",

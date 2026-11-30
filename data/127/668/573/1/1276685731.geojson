@@ -27,6 +27,12 @@
     "lbl:bbox":"30.53,58.26333,30.57,58.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857637328970: \"2f6546da-070e-4d98-8f2b-b0ddd8a49e6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474872
+        "gn:id":474872,
+        "ovtr:id":"2f6546da-070e-4d98-8f2b-b0ddd8a49e6c"
     },
     "wof:country":"RU",
     "wof:geomhash":"a7dc9bd5f4e7fb78001717d4965abbca",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276685731,
-    "wof:lastmodified":1566621760,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Prikhon",
     "wof:parent_id":1108736589,
     "wof:placetype":"locality",

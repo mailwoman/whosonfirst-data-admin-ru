@@ -26,6 +26,12 @@
     "lbl:bbox":"54.02802,57.94227,54.06802,57.98227",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205947555444: \"7e86f99a-e177-48a2-9ded-95ec27a1c0da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6844308
+        "gn:id":6844308,
+        "ovtr:id":"7e86f99a-e177-48a2-9ded-95ec27a1c0da"
     },
     "wof:country":"RU",
     "wof:geomhash":"6bf563b2779aa5009b34c433948a3e80",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310242057,
-    "wof:lastmodified":1566627456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zheltoni",
     "wof:parent_id":1108734331,
     "wof:placetype":"locality",

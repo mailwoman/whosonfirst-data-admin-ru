@@ -26,6 +26,12 @@
     "lbl:bbox":"32.3496,55.6153,32.3896,55.6553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830314231403: \"e0b8a70d-7127-400f-8148-6a0d09a3f059\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812974
+        "gn:id":812974,
+        "ovtr:id":"e0b8a70d-7127-400f-8148-6a0d09a3f059"
     },
     "wof:country":"RU",
     "wof:geomhash":"c10773e266d2cea0c97e6eadb10c54fe",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343294119,
-    "wof:lastmodified":1566618129,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shcheboltayevo",
     "wof:parent_id":1108733429,
     "wof:placetype":"locality",

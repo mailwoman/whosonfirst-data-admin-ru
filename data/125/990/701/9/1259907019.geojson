@@ -26,6 +26,12 @@
     "lbl:bbox":"37.3214,54.14934,37.3614,54.18934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949598170549: \"1266a7c2-53cc-48b5-98e0-4f688848c756\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502313
+        "gn:id":7502313,
+        "ovtr:id":"1266a7c2-53cc-48b5-98e0-4f688848c756"
     },
     "wof:country":"RU",
     "wof:geomhash":"d2e71f93f2e35e9fa8c2890c0ae9ff5c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259907019,
-    "wof:lastmodified":1566633458,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Khlynovo",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

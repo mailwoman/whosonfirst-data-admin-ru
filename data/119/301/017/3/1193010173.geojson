@@ -26,6 +26,12 @@
     "lbl:bbox":"40.7956,61.7885,40.8356,61.8285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397389230467: \"d5995a9d-5cba-411b-8c79-24d57a3da865\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8223561
+        "gn:id":8223561,
+        "ovtr:id":"d5995a9d-5cba-411b-8c79-24d57a3da865"
     },
     "wof:country":"RU",
     "wof:geomhash":"0dfe4474785bfe7f34ae9af54e5bc595",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193010173,
-    "wof:lastmodified":1566625457,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dronevskaya",
     "wof:parent_id":1108735405,
     "wof:placetype":"locality",

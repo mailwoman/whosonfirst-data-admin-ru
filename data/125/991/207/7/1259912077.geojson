@@ -26,6 +26,12 @@
     "lbl:bbox":"28.7061,56.5308,28.7461,56.5708",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147941063728: \"d7ec2686-ab10-4cad-8e4f-b8bc619b3098\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7080645
+        "gn:id":7080645,
+        "ovtr:id":"d7ec2686-ab10-4cad-8e4f-b8bc619b3098"
     },
     "wof:country":"RU",
     "wof:geomhash":"14b85f259dd995d3f333eee67169ed87",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259912077,
-    "wof:lastmodified":1566633364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koloshino",
     "wof:parent_id":1108735693,
     "wof:placetype":"locality",

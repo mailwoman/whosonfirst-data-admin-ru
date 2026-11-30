@@ -26,6 +26,12 @@
     "lbl:bbox":"46.59053,43.44198,46.63053,43.48198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8427279617757: \"40827096-a032-4523-ada2-c4637deb0eb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":796936
+        "gn:id":796936,
+        "ovtr:id":"40827096-a032-4523-ada2-c4637deb0eb4"
     },
     "wof:country":"RU",
     "wof:geomhash":"f463b142a77c6b6a01e033cfc181ca4a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344220297,
-    "wof:lastmodified":1566616359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirpichkutan",
     "wof:parent_id":1108734357,
     "wof:placetype":"locality",

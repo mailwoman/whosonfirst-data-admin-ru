@@ -47,6 +47,10 @@
             "citation":"GeoNames row 11886891: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11886891"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8311212054766: \"e9ffc23c-6e31-4ffe-a623-e6f29297d2cb\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11886891
+        "gn:id":11886891,
+        "ovtr:id":"e9ffc23c-6e31-4ffe-a623-e6f29297d2cb"
     },
     "wof:country":"RU",
     "wof:geomhash":"bd962c8bea6ce501800310139f50857d",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895093090,
-    "wof:lastmodified":1795933096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fedorovskiy",
     "wof:parent_id":890480111,
     "wof:placetype":"locality",

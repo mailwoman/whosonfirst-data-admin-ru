@@ -26,6 +26,12 @@
     "lbl:bbox":"42.4803,50.8645,42.5203,50.9045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431051873494: \"aa095fdd-e883-4e88-af2e-badb6dc01284\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":552415
+        "gn:id":552415,
+        "ovtr:id":"aa095fdd-e883-4e88-af2e-badb6dc01284"
     },
     "wof:country":"RU",
     "wof:geomhash":"fdf3a6420bf69d4264f1367fb5e69e02",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343503477,
-    "wof:lastmodified":1566617451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karkhinskiy",
     "wof:parent_id":1108735519,
     "wof:placetype":"locality",

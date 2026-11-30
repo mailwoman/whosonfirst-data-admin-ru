@@ -26,6 +26,12 @@
     "lbl:bbox":"38.36902,55.13989,38.40902,55.17989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601048092199: \"33e2a74c-ca51-42ad-987c-541e6eb433ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":526406
+        "gn:id":526406,
+        "ovtr:id":"33e2a74c-ca51-42ad-987c-541e6eb433ed"
     },
     "wof:country":"RU",
     "wof:geomhash":"4cf606f1411188c1eebf46895feb7589",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259615085,
-    "wof:lastmodified":1566634056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manyayevo",
     "wof:parent_id":890487149,
     "wof:placetype":"locality",

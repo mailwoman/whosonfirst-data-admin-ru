@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4141,58.3968,46.4541,58.4368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274833900993: \"cf12aea6-a317-4a13-b515-a1f980e20319\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7429209
+        "gn:id":7429209,
+        "ovtr:id":"cf12aea6-a317-4a13-b515-a1f980e20319"
     },
     "wof:country":"RU",
     "wof:geomhash":"fc3d8ae4a23304bb8ff788dbeeb907a2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310453281,
-    "wof:lastmodified":1566628276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sazonovo",
     "wof:parent_id":1108735933,
     "wof:placetype":"locality",

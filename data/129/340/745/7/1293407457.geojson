@@ -26,6 +26,12 @@
     "lbl:bbox":"36.18513,51.1535,36.22513,51.1935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740826024777: \"4c274ac5-dbd1-4cb3-8590-bc459f809ba7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":805942
+        "gn:id":805942,
+        "ovtr:id":"4c274ac5-dbd1-4cb3-8590-bc459f809ba7"
     },
     "wof:country":"RU",
     "wof:geomhash":"6da89b7581f17438a00e2b51a6febf13",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293407457,
-    "wof:lastmodified":1566619688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zapsel'ye",
     "wof:parent_id":1108735589,
     "wof:placetype":"locality",

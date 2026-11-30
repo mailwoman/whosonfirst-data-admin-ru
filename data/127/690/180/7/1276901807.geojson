@@ -26,6 +26,12 @@
     "lbl:bbox":"34.27603,56.73637,34.31603,56.77637",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983444461845: \"1ef403f7-945a-4837-a9d4-ca12aab5d9b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463563
+        "gn:id":463563,
+        "ovtr:id":"1ef403f7-945a-4837-a9d4-ca12aab5d9b0"
     },
     "wof:country":"RU",
     "wof:geomhash":"97be51e073547188b69d57ddb6a51233",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276901807,
-    "wof:lastmodified":1566622683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhagreyevo",
     "wof:parent_id":1108736787,
     "wof:placetype":"locality",

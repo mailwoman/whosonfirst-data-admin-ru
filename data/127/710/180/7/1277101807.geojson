@@ -26,6 +26,12 @@
     "lbl:bbox":"39.48507,46.94856,39.52507,46.98856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072225182510: \"890d4d91-c619-4a1d-afe7-117048d10a73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476592
+        "gn:id":476592,
+        "ovtr:id":"890d4d91-c619-4a1d-afe7-117048d10a73"
     },
     "wof:country":"RU",
     "wof:geomhash":"f387543d8db768aed06dbc45ac9902bf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277101807,
-    "wof:lastmodified":1566623015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasil'yevo-Petrovskiy",
     "wof:parent_id":1108732827,
     "wof:placetype":"locality",

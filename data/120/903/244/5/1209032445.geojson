@@ -26,6 +26,12 @@
     "lbl:bbox":"33.06167,57.73444,33.10167,57.77444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8079842437144: \"e66770fe-07de-4442-a416-bc480499acf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573239
+        "gn:id":573239,
+        "ovtr:id":"e66770fe-07de-4442-a416-bc480499acf3"
     },
     "wof:country":"RU",
     "wof:geomhash":"e3d6cac68795e56d0c5532072ae5b9b3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209032445,
-    "wof:lastmodified":1566624291,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Ukleyno",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

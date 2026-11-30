@@ -26,6 +26,12 @@
     "lbl:bbox":"90.38084,54.445,90.42084,54.485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807434893407: \"cf1f6a24-1c57-4fe8-99ce-c37c318be260\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487011
+        "gn:id":1487011,
+        "ovtr:id":"cf1f6a24-1c57-4fe8-99ce-c37c318be260"
     },
     "wof:country":"RU",
     "wof:geomhash":"37120dcad93690d8a159e46e4d619a27",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209652411,
-    "wof:lastmodified":1566623312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vlas'yevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

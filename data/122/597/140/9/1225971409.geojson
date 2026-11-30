@@ -26,6 +26,12 @@
     "lbl:bbox":"41.51968,49.54652,41.55968,49.58652",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249989026588: \"186d81f3-ce2e-429e-acc1-c1350584fb65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472926
+        "gn:id":472926,
+        "ovtr:id":"186d81f3-ce2e-429e-acc1-c1350584fb65"
     },
     "wof:country":"RU",
     "wof:geomhash":"c69ce3c37ffc143c23ea3d271fe3f3a2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225971409,
-    "wof:lastmodified":1566635813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vodyanskiy",
     "wof:parent_id":1108736599,
     "wof:placetype":"locality",

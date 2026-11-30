@@ -26,6 +26,12 @@
     "lbl:bbox":"118.6471,50.3107,118.6871,50.3507",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377086503530: \"8ce8ad8c-6a87-4722-a2c1-3dae3d704f04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2017856
+        "gn:id":2017856,
+        "ovtr:id":"8ce8ad8c-6a87-4722-a2c1-3dae3d704f04"
     },
     "wof:country":"RU",
     "wof:geomhash":"81e4011fd10b803072ef595b6db116b7",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226376925,
-    "wof:lastmodified":1566636386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pogodayevo",
     "wof:parent_id":1108735969,
     "wof:placetype":"locality",

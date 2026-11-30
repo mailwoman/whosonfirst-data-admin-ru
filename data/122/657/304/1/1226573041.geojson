@@ -26,6 +26,12 @@
     "lbl:bbox":"36.81954,52.27176,36.85954,52.31176",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768430432039: \"7c708e6d-b5b9-4af7-91e5-000c42aaa044\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517687
+        "gn:id":517687,
+        "ovtr:id":"7c708e6d-b5b9-4af7-91e5-000c42aaa044"
     },
     "wof:country":"RU",
     "wof:geomhash":"6671bed193dcc8594735abb760bc519c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226573041,
-    "wof:lastmodified":1566635476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoyakovlevka",
     "wof:parent_id":1108734545,
     "wof:placetype":"locality",

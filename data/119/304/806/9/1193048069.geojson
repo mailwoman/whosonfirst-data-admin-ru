@@ -26,6 +26,12 @@
     "lbl:bbox":"38.3606,57.631,38.4006,57.671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554819418089: \"ed1f16ed-843e-426a-a5c6-c19fbed23bba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587685
+        "gn:id":7587685,
+        "ovtr:id":"ed1f16ed-843e-426a-a5c6-c19fbed23bba"
     },
     "wof:country":"RU",
     "wof:geomhash":"b58fe0c97608eee547bcb5f5baad043c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1193048069,
-    "wof:lastmodified":1566625685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Mel'nichnoye",
     "wof:parent_id":890484379,
     "wof:placetype":"locality",

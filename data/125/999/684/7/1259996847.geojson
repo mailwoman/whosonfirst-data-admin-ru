@@ -26,6 +26,12 @@
     "lbl:bbox":"43.80648,56.65918,43.84648,56.69918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508124097278: \"5fc65244-26c2-4e83-b55f-1dd3505ed7c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608448
+        "gn:id":6608448,
+        "ovtr:id":"5fc65244-26c2-4e83-b55f-1dd3505ed7c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"c8974c5dd2447f61ae263d566c89f867",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259996847,
-    "wof:lastmodified":1566633576,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyalovskoye",
     "wof:parent_id":1108733627,
     "wof:placetype":"locality",

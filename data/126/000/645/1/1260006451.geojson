@@ -26,6 +26,12 @@
     "lbl:bbox":"31.17162,55.26911,31.21162,55.30911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708269396242: \"4fa3b86a-d5b8-4929-97e5-a9f7b71ece4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":811378
+        "gn:id":811378,
+        "ovtr:id":"4fa3b86a-d5b8-4929-97e5-a9f7b71ece4d"
     },
     "wof:country":"RU",
     "wof:geomhash":"d722dd22437d47d98a39ccb7c244238c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260006451,
-    "wof:lastmodified":1566626118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dyundina",
     "wof:parent_id":1108736327,
     "wof:placetype":"locality",

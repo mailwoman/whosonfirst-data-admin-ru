@@ -26,6 +26,12 @@
     "lbl:bbox":"33.19527,66.27879,33.23527,66.31879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820169286100: \"a2f130dc-de89-4da2-a4be-e485a5629a7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":871422
+        "gn:id":871422,
+        "ovtr:id":"a2f130dc-de89-4da2-a4be-e485a5629a7c"
     },
     "wof:country":"RU",
     "wof:geomhash":"533691ebb20b2981bc50cf362b6770da",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226403667,
-    "wof:lastmodified":1566636076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malinovaya Varaka",
     "wof:parent_id":890486183,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.275,57.95556,40.315,57.99556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980228743920: \"8976ab9d-ee59-4a22-baa6-ddb638cef5f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641150
+        "gn:id":6641150,
+        "ovtr:id":"8976ab9d-ee59-4a22-baa6-ddb638cef5f6"
     },
     "wof:country":"RU",
     "wof:geomhash":"8bac826fd726f809b0d572e0378b4a68",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193169099,
-    "wof:lastmodified":1566625816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grogorkovo",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

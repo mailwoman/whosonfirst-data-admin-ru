@@ -26,6 +26,12 @@
     "lbl:bbox":"30.65209,55.69883,30.69209,55.73883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282977062117: \"883f692f-b932-4a51-89a0-edc6d6573cc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":811185
+        "gn:id":811185,
+        "ovtr:id":"883f692f-b932-4a51-89a0-edc6d6573cc4"
     },
     "wof:country":"RU",
     "wof:geomhash":"215682fb75ed09a55be7764b80a35d9f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344274327,
-    "wof:lastmodified":1566618035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klinkova",
     "wof:parent_id":1108737269,
     "wof:placetype":"locality",

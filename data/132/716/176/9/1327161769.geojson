@@ -26,6 +26,12 @@
     "lbl:bbox":"32.35581,54.8891,32.39581,54.9291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921432472075: \"dcf3679d-a635-4c03-8dc7-3d4814d2369c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":815073
+        "gn:id":815073,
+        "ovtr:id":"dcf3679d-a635-4c03-8dc7-3d4814d2369c"
     },
     "wof:country":"RU",
     "wof:geomhash":"9f6fdc1453528ace463252c67f252091",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327161769,
-    "wof:lastmodified":1566614872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voloshnya",
     "wof:parent_id":890483075,
     "wof:placetype":"locality",

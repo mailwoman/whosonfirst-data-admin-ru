@@ -26,6 +26,12 @@
     "lbl:bbox":"43.16611,45.60944,43.20611,45.64944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191548858314: \"cfeae99b-42d4-49db-ace8-fa152ebdda9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":466130
+        "gn:id":466130,
+        "ovtr:id":"cfeae99b-42d4-49db-ace8-fa152ebdda9c"
     },
     "wof:country":"RU",
     "wof:geomhash":"c2ccd0000079ff8c6b66d2aad07ad342",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276582125,
-    "wof:lastmodified":1566621571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yusup-Kulakskiy",
     "wof:parent_id":1108734005,
     "wof:placetype":"locality",

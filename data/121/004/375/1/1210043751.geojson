@@ -26,6 +26,12 @@
     "lbl:bbox":"31.53968,54.40631,31.57968,54.44631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450559648644: \"d35bd591-fc93-4199-9e11-5f2ab8712fd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472299
+        "gn:id":472299,
+        "ovtr:id":"d35bd591-fc93-4199-9e11-5f2ab8712fd8"
     },
     "wof:country":"RU",
     "wof:geomhash":"770483464015f29af573924ec5075f9c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1210043751,
-    "wof:lastmodified":1566625369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voloyedovo",
     "wof:parent_id":1108734659,
     "wof:placetype":"locality",

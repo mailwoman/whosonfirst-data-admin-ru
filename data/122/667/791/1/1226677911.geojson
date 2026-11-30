@@ -26,6 +26,12 @@
     "lbl:bbox":"32.18869,54.67718,32.22869,54.71718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682044950474: \"b25a2147-63d0-4fd2-899e-882dc72c700d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":815281
+        "gn:id":815281,
+        "ovtr:id":"b25a2147-63d0-4fd2-899e-882dc72c700d"
     },
     "wof:country":"RU",
     "wof:geomhash":"c9f919b717b0e1e956499f5bbf9d8e6c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226677911,
-    "wof:lastmodified":1566635235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barshchevshchina",
     "wof:parent_id":1108736669,
     "wof:placetype":"locality",

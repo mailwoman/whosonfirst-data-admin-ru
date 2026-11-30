@@ -26,6 +26,12 @@
     "lbl:bbox":"44.07724,55.75608,44.11724,55.79608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638076835454: \"4f4b7f11-8d70-45d7-bee3-aadff65448ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484066
+        "gn:id":484066,
+        "ovtr:id":"4f4b7f11-8d70-45d7-bee3-aadff65448ab"
     },
     "wof:country":"RU",
     "wof:geomhash":"691aba0863249f61c2d36779d8bef0f4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226677879,
-    "wof:lastmodified":1566635314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatarskoye",
     "wof:parent_id":1108733329,
     "wof:placetype":"locality",

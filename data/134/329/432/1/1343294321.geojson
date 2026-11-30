@@ -26,6 +26,12 @@
     "lbl:bbox":"41.2583,55.7072,41.2983,55.7472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123770023834: \"b863431f-cb5c-4b81-b71d-b6c3a42cc5d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":518307
+        "gn:id":518307,
+        "ovtr:id":"b863431f-cb5c-4b81-b71d-b6c3a42cc5d4"
     },
     "wof:country":"RU",
     "wof:geomhash":"3a67927749aade0502a7c0fe3eede7cb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343294321,
-    "wof:lastmodified":1566618138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novopokrovskoye",
     "wof:parent_id":1108733959,
     "wof:placetype":"locality",

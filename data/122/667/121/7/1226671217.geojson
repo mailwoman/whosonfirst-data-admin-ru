@@ -26,6 +26,12 @@
     "lbl:bbox":"37.7091,51.5631,37.7491,51.6031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473819247949: \"b8f5c968-b14c-4ff4-bbb9-af91cab52bd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474658
+        "gn:id":474658,
+        "ovtr:id":"b8f5c968-b14c-4ff4-bbb9-af91cab52bd5"
     },
     "wof:country":"RU",
     "wof:geomhash":"40af54fa5b2e1473d59320e1ac1cb8c7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226671217,
-    "wof:lastmodified":1566635270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhnyaya Kleshenka",
     "wof:parent_id":1108733917,
     "wof:placetype":"locality",

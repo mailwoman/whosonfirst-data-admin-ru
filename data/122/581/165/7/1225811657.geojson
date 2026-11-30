@@ -26,6 +26,12 @@
     "lbl:bbox":"47.15098,43.64081,47.19098,43.68081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842609640188: \"0daeebd9-0ae6-4ef6-a40f-7c937f58fafa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484658
+        "gn:id":484658,
+        "ovtr:id":"0daeebd9-0ae6-4ef6-a40f-7c937f58fafa"
     },
     "wof:country":"RU",
     "wof:geomhash":"307f1fce5213c02725b02ea26b66e566",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225811657,
-    "wof:lastmodified":1566635551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamazatyube Staroye",
     "wof:parent_id":1108732831,
     "wof:placetype":"locality",

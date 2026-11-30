@@ -26,6 +26,12 @@
     "lbl:bbox":"38.0277,52.95943,38.0677,52.99943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129992912884: \"6077c6e7-1496-43c8-82a6-e7fa5f554404\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":537051
+        "gn:id":537051,
+        "ovtr:id":"6077c6e7-1496-43c8-82a6-e7fa5f554404"
     },
     "wof:country":"RU",
     "wof:geomhash":"91c3b3986fc037834a0f43de759247ef",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1327161775,
-    "wof:lastmodified":1566614866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamskaya",
     "wof:parent_id":1108736785,
     "wof:placetype":"locality",

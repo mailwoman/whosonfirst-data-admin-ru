@@ -26,6 +26,12 @@
     "lbl:bbox":"32.64792,53.25476,32.68792,53.29476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282991136157: \"d22c3fb7-4a49-49fb-bc18-2ea65f2132c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814974
+        "gn:id":814974,
+        "ovtr:id":"d22c3fb7-4a49-49fb-bc18-2ea65f2132c1"
     },
     "wof:country":"RU",
     "wof:geomhash":"cd9c022d176530c4deb4b864a73bba4a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226130969,
-    "wof:lastmodified":1566635897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svobodnyy Trud",
     "wof:parent_id":1108736845,
     "wof:placetype":"locality",

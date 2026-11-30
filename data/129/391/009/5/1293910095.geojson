@@ -26,6 +26,12 @@
     "lbl:bbox":"36.09536,53.10874,36.13536,53.14874",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396518942006: \"baee3057-dfac-43ca-be57-c8ff909e6ab5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820974
+        "gn:id":820974,
+        "ovtr:id":"baee3057-dfac-43ca-be57-c8ff909e6ab5"
     },
     "wof:country":"RU",
     "wof:geomhash":"a4f9dae4c932bb5ed24a448482f8cde4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293910095,
-    "wof:lastmodified":1566618745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arsen'yevo",
     "wof:parent_id":890480091,
     "wof:placetype":"locality",

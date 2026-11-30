@@ -16,6 +16,12 @@
     "lbl:longitude":42.323715,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100943871997: \"56c83044-3a4c-4304-bb75-7689862ac20d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":43.929444,
     "mps:longitude":42.323715,
     "mz:hierarchy_label":1,
@@ -51,7 +57,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":537324,
-        "gp:id":2034607
+        "gp:id":2034607,
+        "ovtr:id":"56c83044-3a4c-4304-bb75-7689862ac20d"
     },
     "wof:country":"RU",
     "wof:geomhash":"525e1050190d035bfe2959dff2cc9c4b",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":102016149,
-    "wof:lastmodified":1566615465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyzylpokun",
     "wof:parent_id":890486059,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.57901,54.01967,37.61901,54.05967",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179985393633: \"56870357-b131-4e1b-9a10-fb292930a5f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465274
+        "gn:id":465274,
+        "ovtr:id":"56870357-b131-4e1b-9a10-fb292930a5f4"
     },
     "wof:country":"RU",
     "wof:geomhash":"9bbc3e159831488b8c9050226d687a5c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243390541,
-    "wof:lastmodified":1566631366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zalesnyy",
     "wof:parent_id":1108736569,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"43.15292,53.76119,43.19292,53.80119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255320823316: \"b47bc4e7-c2d6-4fd2-a7ba-511e10df4858\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484078
+        "gn:id":484078,
+        "ovtr:id":"b47bc4e7-c2d6-4fd2-a7ba-511e10df4858"
     },
     "wof:country":"RU",
     "wof:geomhash":"72426268366dfc86001a0fb2254e823f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310237077,
-    "wof:lastmodified":1566627477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatarskiy Sheldais",
     "wof:parent_id":1108736771,
     "wof:placetype":"locality",

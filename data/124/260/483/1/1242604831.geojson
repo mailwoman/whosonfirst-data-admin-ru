@@ -26,6 +26,12 @@
     "lbl:bbox":"32.24847,54.2066,32.28847,54.2466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010171001404: \"4ccb9154-4ff3-447f-bb08-ae93519f06e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7092602
+        "gn:id":7092602,
+        "ovtr:id":"4ccb9154-4ff3-447f-bb08-ae93519f06e2"
     },
     "wof:country":"RU",
     "wof:geomhash":"a1a608be4a2ad3101dd1bd4e3cd83204",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242604831,
-    "wof:lastmodified":1566631790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vodotok",
     "wof:parent_id":1108734365,
     "wof:placetype":"locality",

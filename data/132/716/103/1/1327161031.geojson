@@ -26,6 +26,12 @@
     "lbl:bbox":"42.3039,54.3732,42.3439,54.4132",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216978593767: \"d11ee78a-1183-4dd7-8e1b-097d63387bf5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":521077
+        "gn:id":521077,
+        "ovtr:id":"d11ee78a-1183-4dd7-8e1b-097d63387bf5"
     },
     "wof:country":"RU",
     "wof:geomhash":"1b0bb5e806d5abae82ea8d1d53f0b239",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327161031,
-    "wof:lastmodified":1566614793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhnenikol'sk",
     "wof:parent_id":1108734175,
     "wof:placetype":"locality",

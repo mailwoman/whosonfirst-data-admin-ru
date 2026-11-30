@@ -26,6 +26,12 @@
     "lbl:bbox":"40.06096,57.28802,40.10096,57.32802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678196246762: \"49ae39dc-3a94-4317-b801-6c4920855647\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":558371
+        "gn:id":558371,
+        "ovtr:id":"49ae39dc-3a94-4317-b801-6c4920855647"
     },
     "wof:country":"RU",
     "wof:geomhash":"389d1ec44632e846f1b3aa8e01f9d708",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310626221,
-    "wof:lastmodified":1566627909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grudtsyno",
     "wof:parent_id":1108733565,
     "wof:placetype":"locality",

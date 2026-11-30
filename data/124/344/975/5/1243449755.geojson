@@ -26,6 +26,12 @@
     "lbl:bbox":"54.39667,55.01333,54.43667,55.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772087868231: \"65d6cc13-281a-4bfe-b439-5206f6fd2af5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488254
+        "gn:id":488254,
+        "ovtr:id":"65d6cc13-281a-4bfe-b439-5206f6fd2af5"
     },
     "wof:country":"RU",
     "wof:geomhash":"826e1f241798479f5e0c708385cd8fc4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243449755,
-    "wof:lastmodified":1566633266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Uzmyashevo",
     "wof:parent_id":1108733215,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"65.01947,54.43831,65.05947,54.47831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8983222332321: \"2d0562b1-8a69-49cd-b3e8-4bd3f22a6b2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1541719
+        "gn:id":1541719,
+        "ovtr:id":"2d0562b1-8a69-49cd-b3e8-4bd3f22a6b2c"
     },
     "wof:country":"RU",
     "wof:geomhash":"5321592b6bafc8e1362b28c4f1f8643f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226193553,
-    "wof:lastmodified":1566634739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhavaronki",
     "wof:parent_id":1108738429,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"29.32703,57.73032,29.36703,57.77032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786777574175: \"affbd684-7e47-484d-a41f-6b80ef2f082c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":511381
+        "gn:id":511381,
+        "ovtr:id":"affbd684-7e47-484d-a41f-6b80ef2f082c"
     },
     "wof:country":"RU",
     "wof:geomhash":"37ce679e834539778f0c66aad9d52c26",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226677957,
-    "wof:lastmodified":1566635285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pererovna",
     "wof:parent_id":1108735943,
     "wof:placetype":"locality",

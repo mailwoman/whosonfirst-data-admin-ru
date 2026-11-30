@@ -26,6 +26,12 @@
     "lbl:bbox":"36.25417,51.64944,36.29417,51.68944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617010456430: \"663d0e46-03af-4179-8ae4-47543a13a47c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":565484
+        "gn:id":565484,
+        "ovtr:id":"663d0e46-03af-4179-8ae4-47543a13a47c"
     },
     "wof:country":"RU",
     "wof:geomhash":"340b608bd7ccdaaf9f7edcea30e8fa6a",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293026263,
-    "wof:lastmodified":1566620371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolmachevo",
     "wof:parent_id":890483701,
     "wof:placetype":"locality",

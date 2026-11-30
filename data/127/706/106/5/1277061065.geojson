@@ -26,6 +26,12 @@
     "lbl:bbox":"56.88668,53.41733,56.92668,53.45733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761498937602: \"6c620d8c-2870-497a-9e2d-744529f70abd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":469348
+        "gn:id":469348,
+        "ovtr:id":"6c620d8c-2870-497a-9e2d-744529f70abd"
     },
     "wof:country":"RU",
     "wof:geomhash":"fb99d9e73dee5609fd11dfb3e7ec041a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277061065,
-    "wof:lastmodified":1566620974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaltran",
     "wof:parent_id":1108734019,
     "wof:placetype":"locality",

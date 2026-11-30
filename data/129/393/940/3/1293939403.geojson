@@ -26,6 +26,12 @@
     "lbl:bbox":"20.69139,54.75819,20.73139,54.79819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218788653654: \"cc494955-8ec7-4dd3-9937-3e6e07e80e0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468893
+        "gn:id":468893,
+        "ovtr:id":"cc494955-8ec7-4dd3-9937-3e6e07e80e0c"
     },
     "wof:country":"RU",
     "wof:geomhash":"19d1fa4dcc39ccdaccc249da55e99632",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293939403,
-    "wof:lastmodified":1566620283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaroslavskoye",
     "wof:parent_id":1108733955,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.4459,57.0447,38.4859,57.0847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467384102791: \"425be7b5-05b8-4cc6-a58e-0e39cf4ce96c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588395
+        "gn:id":7588395,
+        "ovtr:id":"425be7b5-05b8-4cc6-a58e-0e39cf4ce96c"
     },
     "wof:country":"RU",
     "wof:geomhash":"d125ce2c481458f3cfbf6289552a20a3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343975173,
-    "wof:lastmodified":1566616262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kargashino",
     "wof:parent_id":1108735423,
     "wof:placetype":"locality",

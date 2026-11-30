@@ -26,6 +26,12 @@
     "lbl:bbox":"37.78139,53.01206,37.82139,53.05206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688511743092: \"e7da71ee-1bbd-4003-a0ef-6641212a210e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821141
+        "gn:id":821141,
+        "ovtr:id":"e7da71ee-1bbd-4003-a0ef-6641212a210e"
     },
     "wof:country":"RU",
     "wof:geomhash":"3f810a7fd62b251f643311f0dc719d7e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276792337,
-    "wof:lastmodified":1566622478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sergiyevka",
     "wof:parent_id":1108735491,
     "wof:placetype":"locality",

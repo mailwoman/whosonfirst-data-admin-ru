@@ -26,6 +26,12 @@
     "lbl:bbox":"33.89583,58.54889,33.93583,58.58889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8239023432623: \"2c47a33e-06f8-46e7-bc6c-fc7bea407097\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":505225
+        "gn:id":505225,
+        "ovtr:id":"2c47a33e-06f8-46e7-bc6c-fc7bea407097"
     },
     "wof:country":"RU",
     "wof:geomhash":"4c2c7cbdb03d889e9492f8587a446a09",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326857737,
-    "wof:lastmodified":1566614146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Priozer'ye",
     "wof:parent_id":890481601,
     "wof:placetype":"locality",

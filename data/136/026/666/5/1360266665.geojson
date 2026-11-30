@@ -26,6 +26,12 @@
     "lbl:bbox":"46.38,55.76333,46.42,55.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981953207253: \"cbb03ab3-2a4a-40e8-ba0f-229e21ed3823\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":572376
+        "gn:id":572376,
+        "ovtr:id":"cbb03ab3-2a4a-40e8-ba0f-229e21ed3823"
     },
     "wof:country":"RU",
     "wof:geomhash":"c89f58a70efd74a4e537183d1e2df52c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360266665,
-    "wof:lastmodified":1566629646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borkhatkino",
     "wof:parent_id":1108734063,
     "wof:placetype":"locality",

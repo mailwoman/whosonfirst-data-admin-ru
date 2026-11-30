@@ -26,6 +26,12 @@
     "lbl:bbox":"31.74721,59.83435,31.78721,59.87435",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126000273961: \"2c99377f-0942-4f8e-8932-818ba5d05b9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":513783
+        "gn:id":513783,
+        "ovtr:id":"2c99377f-0942-4f8e-8932-818ba5d05b9f"
     },
     "wof:country":"RU",
     "wof:geomhash":"b97f1508a9f13858d7fe08a32140b8e7",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259701003,
-    "wof:lastmodified":1566633654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ovdokalo",
     "wof:parent_id":890484443,
     "wof:placetype":"locality",

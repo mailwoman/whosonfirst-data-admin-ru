@@ -26,6 +26,12 @@
     "lbl:bbox":"42.91423,57.30103,42.95423,57.34103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277688920342: \"acf93ae3-3e28-4f29-8b01-d4f689516285\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6424274
+        "gn:id":6424274,
+        "ovtr:id":"acf93ae3-3e28-4f29-8b01-d4f689516285"
     },
     "wof:country":"RU",
     "wof:geomhash":"210d583119e1d8bf615148f7a8d81b1a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193095671,
-    "wof:lastmodified":1566625433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermolovo",
     "wof:parent_id":1108734135,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.1086,57.6279,55.1486,57.6679",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166428963561: \"59c1a39e-0b82-409f-9e64-3dd225322561\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6267028
+        "gn:id":6267028,
+        "ovtr:id":"59c1a39e-0b82-409f-9e64-3dd225322561"
     },
     "wof:country":"RU",
     "wof:geomhash":"613b94a65d089ba202fe881a64a0935d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276686545,
-    "wof:lastmodified":1566621784,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staraya Selishcha",
     "wof:parent_id":890483683,
     "wof:placetype":"locality",

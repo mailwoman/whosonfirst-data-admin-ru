@@ -26,6 +26,12 @@
     "lbl:bbox":"44.83159,56.78585,44.87159,56.82585",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666382016535: \"0320661b-acd8-40b9-a995-f56b32c6f4ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419008
+        "gn:id":6419008,
+        "ovtr:id":"0320661b-acd8-40b9-a995-f56b32c6f4ee"
     },
     "wof:country":"RU",
     "wof:geomhash":"10891492d6e7e6bc94db699e02895386",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242804533,
-    "wof:lastmodified":1566631478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shaya Dmitriyevka",
     "wof:parent_id":1108736427,
     "wof:placetype":"locality",

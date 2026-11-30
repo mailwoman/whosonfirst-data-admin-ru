@@ -26,6 +26,12 @@
     "lbl:bbox":"34.22629,56.99437,34.26629,57.03437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979950460220: \"5767da4b-cc25-466e-9034-fc319ff64507\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":479917
+        "gn:id":479917,
+        "ovtr:id":"5767da4b-cc25-466e-9034-fc319ff64507"
     },
     "wof:country":"RU",
     "wof:geomhash":"c807ea61e59152f721cc358b7f803326",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226374939,
-    "wof:lastmodified":1566636418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tysyatskoye",
     "wof:parent_id":1108734853,
     "wof:placetype":"locality",

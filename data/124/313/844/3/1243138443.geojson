@@ -26,6 +26,12 @@
     "lbl:bbox":"48.08125,41.60364,48.12125,41.64364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344754321106: \"8c178efe-106f-4e71-b145-57205ac1f8ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":466669
+        "gn:id":466669,
+        "ovtr:id":"8c178efe-106f-4e71-b145-57205ac1f8ea"
     },
     "wof:country":"RU",
     "wof:geomhash":"c7b3b9de9908b58254e968d1230040c3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243138443,
-    "wof:lastmodified":1566632144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yukhari-Kartas",
     "wof:parent_id":1108736835,
     "wof:placetype":"locality",

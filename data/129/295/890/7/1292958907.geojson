@@ -27,6 +27,12 @@
     "lbl:bbox":"22.40972,54.40139,22.44972,54.44139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877159896293: \"cd9950d1-ae44-4f2e-b986-2eeae2264ea8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":826241
+        "gn:id":826241,
+        "ovtr:id":"cd9950d1-ae44-4f2e-b986-2eeae2264ea8"
     },
     "wof:country":"RU",
     "wof:geomhash":"bca18a719fba526445ac9a8607253e36",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1292958907,
-    "wof:lastmodified":1566619137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dimitriyevka",
     "wof:parent_id":1108735351,
     "wof:placetype":"locality",

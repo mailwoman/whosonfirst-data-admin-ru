@@ -26,6 +26,12 @@
     "lbl:bbox":"43.88056,43.62417,43.92056,43.66417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230176783766: \"6f262714-6493-4a13-a717-a58ea296c8e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":518665
+        "gn:id":518665,
+        "ovtr:id":"6f262714-6493-4a13-a717-a58ea296c8e7"
     },
     "wof:country":"RU",
     "wof:geomhash":"09a6e010eec90e39115fae4fea3ec3bc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343718185,
-    "wof:lastmodified":1566617037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novokurskiy",
     "wof:parent_id":1108735015,
     "wof:placetype":"locality",

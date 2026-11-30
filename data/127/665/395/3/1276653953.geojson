@@ -26,6 +26,12 @@
     "lbl:bbox":"46.57541,61.20834,46.61541,61.24834",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795557024914: \"d96ae058-4897-4b8e-8480-79d2d9b5c1f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472210
+        "gn:id":472210,
+        "ovtr:id":"d96ae058-4897-4b8e-8480-79d2d9b5c1f8"
     },
     "wof:country":"RU",
     "wof:geomhash":"1013e8d61823f6906787849bd141ba38",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276653953,
-    "wof:lastmodified":1566622838,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vondokur'ye",
     "wof:parent_id":1108734627,
     "wof:placetype":"locality",

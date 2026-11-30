@@ -26,6 +26,12 @@
     "lbl:bbox":"55.70135,53.95117,55.74135,53.99117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988157123091: \"3608b016-7530-4585-b4d5-7aa90de26b07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7045146
+        "gn:id":7045146,
+        "ovtr:id":"3608b016-7530-4585-b4d5-7aa90de26b07"
     },
     "wof:country":"RU",
     "wof:geomhash":"488d9e97ba62cd3b276e3e9a8b508365",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260279175,
-    "wof:lastmodified":1566626478,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumerovo",
     "wof:parent_id":1108732817,
     "wof:placetype":"locality",

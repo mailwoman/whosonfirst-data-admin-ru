@@ -26,6 +26,12 @@
     "lbl:bbox":"36.03942,54.7884,36.07942,54.8284",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353474216083: \"94c454f0-df91-4267-88bf-2b8b73711b4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6645548
+        "gn:id":6645548,
+        "ovtr:id":"94c454f0-df91-4267-88bf-2b8b73711b4e"
     },
     "wof:country":"RU",
     "wof:geomhash":"768bf68fcbc19a875d9afb7591595cc8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226806163,
-    "wof:lastmodified":1566634846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Bolyntovo",
     "wof:parent_id":890484207,
     "wof:placetype":"locality",

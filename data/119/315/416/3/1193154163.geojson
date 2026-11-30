@@ -26,6 +26,12 @@
     "lbl:bbox":"36.5983,51.09781,36.6383,51.13781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373690717119: \"043fac79-dce3-4f09-ad80-f1915ff41e3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":806063
+        "gn:id":806063,
+        "ovtr:id":"043fac79-dce3-4f09-ad80-f1915ff41e3e"
     },
     "wof:country":"RU",
     "wof:geomhash":"a0fc593bec7fe44e810387ee29680d35",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193154163,
-    "wof:lastmodified":1566625525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serebryanoye",
     "wof:parent_id":1108735985,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.06503,55.39473,37.10503,55.43473",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457502944889: \"87ac9945-f9eb-4946-bec5-f7131a24140c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6417022
+        "gn:id":6417022,
+        "ovtr:id":"87ac9945-f9eb-4946-bec5-f7131a24140c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b8897ca8d520ff84bc06fe710cf5cebb",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226070355,
-    "wof:lastmodified":1566636642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poselok Dom Otdykha Pleskovo",
     "wof:parent_id":1108735435,
     "wof:placetype":"locality",

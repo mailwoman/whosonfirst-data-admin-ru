@@ -26,6 +26,12 @@
     "lbl:bbox":"41.0717,49.78152,41.1117,49.82152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181307391310: \"e9f19621-ad39-4bd6-93b9-78b63def180a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":811501
+        "gn:id":811501,
+        "ovtr:id":"e9f19621-ad39-4bd6-93b9-78b63def180a"
     },
     "wof:country":"RU",
     "wof:geomhash":"b794fc6505570c0d28f6487efe95df8e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360109855,
-    "wof:lastmodified":1566629622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Surovskiy",
     "wof:parent_id":1108737331,
     "wof:placetype":"locality",

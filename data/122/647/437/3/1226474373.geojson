@@ -26,6 +26,12 @@
     "lbl:bbox":"56.98309,56.55825,57.02309,56.59825",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001858146406: \"3e7e64a8-54c0-4b24-b71a-6956b9bd2029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":478020
+        "gn:id":478020,
+        "ovtr:id":"3e7e64a8-54c0-4b24-b71a-6956b9bd2029"
     },
     "wof:country":"RU",
     "wof:geomhash":"961855d93b4633beee67cb76cb148a0f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226474373,
-    "wof:lastmodified":1566636000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ust'-Namenka",
     "wof:parent_id":1108735635,
     "wof:placetype":"locality",

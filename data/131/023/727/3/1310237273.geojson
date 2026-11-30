@@ -26,6 +26,12 @@
     "lbl:bbox":"31.69287,55.17942,31.73287,55.21942",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237440394632: \"ca86a510-87de-4b0f-9e20-271a9ec5f7bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":511347
+        "gn:id":511347,
+        "ovtr:id":"ca86a510-87de-4b0f-9e20-271a9ec5f7bf"
     },
     "wof:country":"RU",
     "wof:geomhash":"b13528a8fe3896d40357643e2b162492",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310237273,
-    "wof:lastmodified":1566627573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Peresudy",
     "wof:parent_id":1108733357,
     "wof:placetype":"locality",

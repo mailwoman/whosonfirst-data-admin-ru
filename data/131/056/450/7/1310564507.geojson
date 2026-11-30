@@ -26,6 +26,12 @@
     "lbl:bbox":"47.34083,42.27583,47.38083,42.31583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474000198712: \"f3898817-86d0-4ba0-b9e3-742bdc88f9ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":870095
+        "gn:id":870095,
+        "ovtr:id":"f3898817-86d0-4ba0-b9e3-742bdc88f9ad"
     },
     "wof:country":"RU",
     "wof:geomhash":"7d2ad7892407bbc30816f898ce7df535",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310564507,
-    "wof:lastmodified":1566628947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaraymakhi",
     "wof:parent_id":1108732651,
     "wof:placetype":"locality",

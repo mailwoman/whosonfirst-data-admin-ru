@@ -26,6 +26,12 @@
     "lbl:bbox":"35.53607,53.98817,35.57607,54.02817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834273975158: \"4545e5f6-f18e-4dd8-9749-830435ac8291\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814799
+        "gn:id":814799,
+        "ovtr:id":"4545e5f6-f18e-4dd8-9749-830435ac8291"
     },
     "wof:country":"RU",
     "wof:geomhash":"acf1dee2387ca67a071dd45cdbd1aa13",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243035331,
-    "wof:lastmodified":1566632247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chileyevo",
     "wof:parent_id":1108736831,
     "wof:placetype":"locality",

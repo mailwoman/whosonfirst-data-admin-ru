@@ -26,6 +26,12 @@
     "lbl:bbox":"39.10267,50.80685,39.14267,50.84685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898067826962: \"fd5dbaa8-51bb-49ca-b944-5d92500d730c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6726115
+        "gn:id":6726115,
+        "ovtr:id":"fd5dbaa8-51bb-49ca-b944-5d92500d730c"
     },
     "wof:country":"RU",
     "wof:geomhash":"e8d6df830304ecb9af0eaf56766a85f0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260210737,
-    "wof:lastmodified":1566626701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elevatornyy",
     "wof:parent_id":1108735723,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.51326,54.95332,35.55326,54.99332",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600782465143: \"c44bc893-5ea8-4dc0-b1a8-c5e3630d50bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6421362
+        "gn:id":6421362,
+        "ovtr:id":"c44bc893-5ea8-4dc0-b1a8-c5e3630d50bd"
     },
     "wof:country":"RU",
     "wof:geomhash":"f14d072cbf80f7a94a36450a9cedbf9e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226001689,
-    "wof:lastmodified":1566636557,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhiznennyye Volny",
     "wof:parent_id":1108734059,
     "wof:placetype":"locality",

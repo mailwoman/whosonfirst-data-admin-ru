@@ -26,6 +26,12 @@
     "lbl:bbox":"34.21603,56.71316,34.25603,56.75316",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278417768693: \"be33bbc0-8960-46b4-ab8c-1fafb75904de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":451965
+        "gn:id":451965,
+        "ovtr:id":"be33bbc0-8960-46b4-ab8c-1fafb75904de"
     },
     "wof:country":"RU",
     "wof:geomhash":"a9b2d4f2d066c4c835c4e3ad71f5d78a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293327899,
-    "wof:lastmodified":1566620139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Khoroshevo",
     "wof:parent_id":1108736787,
     "wof:placetype":"locality",

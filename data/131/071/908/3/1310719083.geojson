@@ -26,6 +26,12 @@
     "lbl:bbox":"53.22054,56.64551,53.26054,56.68551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520835259863: \"06f358df-fd8d-4b94-aef5-da294bd7fd22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677945
+        "gn:id":6677945,
+        "ovtr:id":"06f358df-fd8d-4b94-aef5-da294bd7fd22"
     },
     "wof:country":"RU",
     "wof:geomhash":"a1134a5f07ba4d34a1d7599a9b18680a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310719083,
-    "wof:lastmodified":1566627818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyy Ural",
     "wof:parent_id":1108737961,
     "wof:placetype":"locality",

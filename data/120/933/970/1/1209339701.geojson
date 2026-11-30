@@ -26,6 +26,12 @@
     "lbl:bbox":"36.43528,51.68278,36.47528,51.72278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916599867947: \"c9a0a1fa-75e0-44dc-8a38-bee5f971e5b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":538268
+        "gn:id":538268,
+        "ovtr:id":"c9a0a1fa-75e0-44dc-8a38-bee5f971e5b4"
     },
     "wof:country":"RU",
     "wof:geomhash":"03235ebecb3461bb9e0911da4d7bee2b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209339701,
-    "wof:lastmodified":1566624719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kutepovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

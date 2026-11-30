@@ -26,6 +26,12 @@
     "lbl:bbox":"48.0993,41.61177,48.1393,41.65177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757691035906: \"99978762-78fb-4adc-9f84-dbe6c8039dab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":580656
+        "gn:id":580656,
+        "ovtr:id":"99978762-78fb-4adc-9f84-dbe6c8039dab"
     },
     "wof:country":"RU",
     "wof:geomhash":"ae7ed2855eb63888174664b283875045",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276298265,
-    "wof:lastmodified":1566621377,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashaga-Kartas",
     "wof:parent_id":1108736835,
     "wof:placetype":"locality",

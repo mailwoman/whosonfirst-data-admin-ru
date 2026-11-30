@@ -26,6 +26,12 @@
     "lbl:bbox":"41.04806,56.94,41.08806,56.98",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808988737998: \"08ea26d8-56d1-4c24-ba98-e5af92200a84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6423503
+        "gn:id":6423503,
+        "ovtr:id":"08ea26d8-56d1-4c24-ba98-e5af92200a84"
     },
     "wof:country":"RU",
     "wof:geomhash":"277fcf814169c0b77b9310e6428dcddf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293159369,
-    "wof:lastmodified":1566619456,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yasunikha",
     "wof:parent_id":890481975,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.55578,57.29179,32.59578,57.33179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128079431053: \"ceedc3be-f08e-455c-b1ab-b66120acedd6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":500281
+        "gn:id":500281,
+        "ovtr:id":"ceedc3be-f08e-455c-b1ab-b66120acedd6"
     },
     "wof:country":"RU",
     "wof:geomhash":"8081a22cd973da839d10961ccdfbf079",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326762389,
-    "wof:lastmodified":1566614063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rvenitsy",
     "wof:parent_id":890479399,
     "wof:placetype":"locality",

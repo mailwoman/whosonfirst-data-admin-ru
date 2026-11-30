@@ -26,6 +26,12 @@
     "lbl:bbox":"61.0624,56.6557,61.1024,56.6957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149072808201: \"e1c19022-f492-4aad-af95-bc66cae8cc18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,6 +72,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1536656,
+        "ovtr:id":"e1c19022-f492-4aad-af95-bc66cae8cc18",
         "wk:page":"Uralsky%2C_Sverdlovsk_Oblast"
     },
     "wof:country":"RU",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1242803001,
-    "wof:lastmodified":1566631449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ural'skiy",
     "wof:parent_id":1108735247,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.5945,57.6272,53.6345,57.6672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271048740937: \"1ea83f68-7e9d-44b1-8951-2f3861a3023d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8255312
+        "gn:id":8255312,
+        "ovtr:id":"1ea83f68-7e9d-44b1-8951-2f3861a3023d"
     },
     "wof:country":"RU",
     "wof:geomhash":"a4d35059c0ebd707c2106dfb1f4aae6f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343697647,
-    "wof:lastmodified":1566617579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nagovitsyno",
     "wof:parent_id":1108733351,
     "wof:placetype":"locality",

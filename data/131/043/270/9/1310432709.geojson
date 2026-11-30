@@ -26,6 +26,12 @@
     "lbl:bbox":"43.10145,55.92752,43.14145,55.96752",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592232015643: \"71f88982-c6b6-4082-9b68-e554258c1c3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":576051
+        "gn:id":576051,
+        "ovtr:id":"71f88982-c6b6-4082-9b68-e554258c1c3e"
     },
     "wof:country":"RU",
     "wof:geomhash":"4b9e18188af195065176876454c8dc8e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310432709,
-    "wof:lastmodified":1566628409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Davydovo",
     "wof:parent_id":1108735789,
     "wof:placetype":"locality",

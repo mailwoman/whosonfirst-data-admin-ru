@@ -26,6 +26,12 @@
     "lbl:bbox":"29.77566,57.98533,29.81566,58.02533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853951649421: \"fc36ebc7-a040-43f4-b64c-c3bcf210b1bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475091
+        "gn:id":475091,
+        "ovtr:id":"fc36ebc7-a040-43f4-b64c-c3bcf210b1bd"
     },
     "wof:country":"RU",
     "wof:geomhash":"85b6032a0676207cc61d61872fe17765",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276675667,
-    "wof:lastmodified":1566621594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Kozlovichi",
     "wof:parent_id":1108735943,
     "wof:placetype":"locality",

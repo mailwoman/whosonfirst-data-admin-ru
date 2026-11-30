@@ -26,6 +26,12 @@
     "lbl:bbox":"32.80202,58.65693,32.84202,58.69693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971864794592: \"a792b048-54b0-4791-96da-a9e44868f845\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":512444
+        "gn:id":512444,
+        "ovtr:id":"a792b048-54b0-4791-96da-a9e44868f845"
     },
     "wof:country":"RU",
     "wof:geomhash":"e936313e6766225d9d0558cc2d368252",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243294131,
-    "wof:lastmodified":1566632990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parykhalovo",
     "wof:parent_id":1108735039,
     "wof:placetype":"locality",

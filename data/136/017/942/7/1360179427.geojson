@@ -26,6 +26,12 @@
     "lbl:bbox":"39.20263,62.0929,39.24263,62.1329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8942015187089: \"cdf909d8-be0d-4c05-be89-385532d0864a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":538467
+        "gn:id":538467,
+        "ovtr:id":"cdf909d8-be0d-4c05-be89-385532d0864a"
     },
     "wof:country":"RU",
     "wof:geomhash":"403d66c1476ac5085be280be3d4f359e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360179427,
-    "wof:lastmodified":1566629596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuryatorskaya",
     "wof:parent_id":1108735889,
     "wof:placetype":"locality",

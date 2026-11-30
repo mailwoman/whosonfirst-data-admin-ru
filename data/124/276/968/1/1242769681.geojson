@@ -26,6 +26,12 @@
     "lbl:bbox":"41.6536,63.9132,41.6936,63.9532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8026038197985: \"86e14868-63c4-49be-8713-6fd81ef89f3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8072566
+        "gn:id":8072566,
+        "ovtr:id":"86e14868-63c4-49be-8713-6fd81ef89f3c"
     },
     "wof:country":"RU",
     "wof:geomhash":"089a0183f0fead24fb7680ffe9a66a47",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242769681,
-    "wof:lastmodified":1566632577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goldobykha",
     "wof:parent_id":1108734375,
     "wof:placetype":"locality",

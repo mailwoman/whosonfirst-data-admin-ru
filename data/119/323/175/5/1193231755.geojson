@@ -26,6 +26,12 @@
     "lbl:bbox":"49.29833,62.81194,49.33833,62.85194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609743253164: \"44b497b1-e43f-4117-8e77-ea4cab413def\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471220
+        "gn:id":471220,
+        "ovtr:id":"44b497b1-e43f-4117-8e77-ea4cab413def"
     },
     "wof:country":"RU",
     "wof:geomhash":"1d67d2ddc0fd62588ac914ff1702b911",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193231755,
-    "wof:lastmodified":1566625496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vozhskiy",
     "wof:parent_id":1108737141,
     "wof:placetype":"locality",

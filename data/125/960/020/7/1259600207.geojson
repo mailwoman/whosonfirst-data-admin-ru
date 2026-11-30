@@ -26,6 +26,12 @@
     "lbl:bbox":"37.37273,52.62984,37.41273,52.66984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309574127763: \"b91e014e-b10b-4883-bac9-25ee6f17f84e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":554347
+        "gn:id":554347,
+        "ovtr:id":"b91e014e-b10b-4883-bac9-25ee6f17f84e"
     },
     "wof:country":"RU",
     "wof:geomhash":"2739dfc9cbda2c847d10c4d42f061b8e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259600207,
-    "wof:lastmodified":1566634181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalchanka",
     "wof:parent_id":1108737385,
     "wof:placetype":"locality",

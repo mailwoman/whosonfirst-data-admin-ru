@@ -26,6 +26,12 @@
     "lbl:bbox":"36.86004,53.2455,36.90004,53.2855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776195382870: \"528654ad-d36b-4172-9f22-3ed84cd42c74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821392
+        "gn:id":821392,
+        "ovtr:id":"528654ad-d36b-4172-9f22-3ed84cd42c74"
     },
     "wof:country":"RU",
     "wof:geomhash":"d18800866404a40498a820492068eb7d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209747457,
-    "wof:lastmodified":1566624937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Proletarskiy",
     "wof:parent_id":1108735081,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"27.74177,56.84705,27.78177,56.88705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660412086308: \"6c70a0a8-a301-4a0f-8829-bb0c05961f1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":561249
+        "gn:id":561249,
+        "ovtr:id":"6c70a0a8-a301-4a0f-8829-bb0c05961f1c"
     },
     "wof:country":"RU",
     "wof:geomhash":"46f65e84ba9849a067b5c2ee0ec51b96",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310526779,
-    "wof:lastmodified":1566628096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glemzeno",
     "wof:parent_id":1108736041,
     "wof:placetype":"locality",

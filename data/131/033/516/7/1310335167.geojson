@@ -26,6 +26,12 @@
     "lbl:bbox":"27.87318,59.07697,27.91318,59.11697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667664835428: \"c8d2bb69-5b1d-42b4-b61d-3b54a3cdbae4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":545542
+        "gn:id":545542,
+        "ovtr:id":"c8d2bb69-5b1d-42b4-b61d-3b54a3cdbae4"
     },
     "wof:country":"RU",
     "wof:geomhash":"48fb4679e413931030926ee84841e8e9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310335167,
-    "wof:lastmodified":1566628841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kondusi",
     "wof:parent_id":1108736641,
     "wof:placetype":"locality",

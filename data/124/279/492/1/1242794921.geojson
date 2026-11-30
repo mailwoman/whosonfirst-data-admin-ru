@@ -26,6 +26,12 @@
     "lbl:bbox":"34.59145,55.4571,34.63145,55.4971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299769005678: \"f9ef69d2-6700-4585-80c1-011e22669fe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":470725
+        "gn:id":470725,
+        "ovtr:id":"f9ef69d2-6700-4585-80c1-011e22669fe2"
     },
     "wof:country":"RU",
     "wof:geomhash":"e0313b1f8bc106dcc08188797bf361af",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242794921,
-    "wof:lastmodified":1566632569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyatskoye",
     "wof:parent_id":890483073,
     "wof:placetype":"locality",

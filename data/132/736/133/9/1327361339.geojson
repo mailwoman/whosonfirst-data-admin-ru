@@ -26,6 +26,12 @@
     "lbl:bbox":"38.59472,57.15222,38.63472,57.19222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938025291618: \"389a958f-38a3-4d23-a5d8-7df0ec3c82e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488686
+        "gn:id":488686,
+        "ovtr:id":"389a958f-38a3-4d23-a5d8-7df0ec3c82e4"
     },
     "wof:country":"RU",
     "wof:geomhash":"825cb2b6809b3bc063fb6268021ff6ac",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1327361339,
-    "wof:lastmodified":1566612972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Starorayevo",
     "wof:parent_id":890484379,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"44.24361,56.67083,44.28361,56.71083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330837166268: \"8366bd0f-d544-42e3-a6b3-fe9684a8d8d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6418894
+        "gn:id":6418894,
+        "ovtr:id":"8366bd0f-d544-42e3-a6b3-fe9684a8d8d0"
     },
     "wof:country":"RU",
     "wof:geomhash":"4d35e59d5b3f46092b9c00637be5ca1c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344184941,
-    "wof:lastmodified":1566618004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karavayki",
     "wof:parent_id":1108736427,
     "wof:placetype":"locality",

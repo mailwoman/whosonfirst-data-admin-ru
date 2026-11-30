@@ -26,6 +26,12 @@
     "lbl:bbox":"36.73684,55.29349,36.77684,55.33349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779957133557: \"ab670184-9e78-4c5e-ad88-8dae38baf911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818489
+        "gn:id":818489,
+        "ovtr:id":"ab670184-9e78-4c5e-ad88-8dae38baf911"
     },
     "wof:country":"RU",
     "wof:geomhash":"e782a4b7cb1f2059fb1c95ae89506d1e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327365979,
-    "wof:lastmodified":1566613013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeryukhino",
     "wof:parent_id":890487147,
     "wof:placetype":"locality",

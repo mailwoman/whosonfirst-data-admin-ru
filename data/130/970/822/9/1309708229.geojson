@@ -26,6 +26,12 @@
     "lbl:bbox":"54.287,53.987,54.327,54.027",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8323960270490: \"fb0a3440-d060-4e92-8f59-a87e044c1a26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8534922
+        "gn:id":8534922,
+        "ovtr:id":"fb0a3440-d060-4e92-8f59-a87e044c1a26"
     },
     "wof:country":"RU",
     "wof:geomhash":"cfb37637c74e16fc6139e16e9bccc1da",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309708229,
-    "wof:lastmodified":1566630002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poselok Tsentral'noy Usad'by Plemzavoda Imeni Maksima Gor'kogo",
     "wof:parent_id":1108732927,
     "wof:placetype":"locality",

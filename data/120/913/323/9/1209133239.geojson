@@ -26,6 +26,12 @@
     "lbl:bbox":"40.70447,55.84527,40.74447,55.88527",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989367113779: \"f8236bd9-c829-4dcd-b857-702fda74084d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":547807
+        "gn:id":547807,
+        "ovtr:id":"f8236bd9-c829-4dcd-b857-702fda74084d"
     },
     "wof:country":"RU",
     "wof:geomhash":"e70914aba3eafe412532d0a59fb4d180",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209133239,
-    "wof:lastmodified":1566624075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klavdina",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

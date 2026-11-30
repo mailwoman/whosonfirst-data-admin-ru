@@ -26,6 +26,12 @@
     "lbl:bbox":"33.83556,58.47861,33.87556,58.51861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102806425564: \"e88bfdc4-6eac-4700-ad9a-20830e1f3550\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":530115
+        "gn:id":530115,
+        "ovtr:id":"e88bfdc4-6eac-4700-ad9a-20830e1f3550"
     },
     "wof:country":"RU",
     "wof:geomhash":"66929a9f711f91719e3fa28511e04675",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276366961,
-    "wof:lastmodified":1566622952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Lesa",
     "wof:parent_id":890481601,
     "wof:placetype":"locality",

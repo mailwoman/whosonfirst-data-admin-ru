@@ -26,6 +26,12 @@
     "lbl:bbox":"35.57038,54.59047,35.61038,54.63047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408881393564: \"536cdc30-f278-4dcd-8afb-1ca0f7a7f889\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816329
+        "gn:id":816329,
+        "ovtr:id":"536cdc30-f278-4dcd-8afb-1ca0f7a7f889"
     },
     "wof:country":"RU",
     "wof:geomhash":"66e6b4bda59fde2cb23a4a49937bb0af",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226297733,
-    "wof:lastmodified":1566634987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeremino",
     "wof:parent_id":1108734127,
     "wof:placetype":"locality",

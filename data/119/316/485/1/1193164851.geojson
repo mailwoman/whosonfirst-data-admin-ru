@@ -26,6 +26,12 @@
     "lbl:bbox":"42.72919,59.3756,42.76919,59.4156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734652399639: \"264769b7-99e1-413d-964e-96877990d3c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467218
+        "gn:id":467218,
+        "ovtr:id":"264769b7-99e1-413d-964e-96877990d3c9"
     },
     "wof:country":"RU",
     "wof:geomhash":"e000d1b840a9ff5256e7eac5b16c4624",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193164851,
-    "wof:lastmodified":1566625828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermolitsa",
     "wof:parent_id":1108737075,
     "wof:placetype":"locality",

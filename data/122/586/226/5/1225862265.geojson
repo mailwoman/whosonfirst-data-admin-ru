@@ -26,6 +26,12 @@
     "lbl:bbox":"44.989,57.3484,45.029,57.3884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622288067868: \"0a0326ea-fc15-462b-935a-0a39a6ececca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7608270
+        "gn:id":7608270,
+        "ovtr:id":"0a0326ea-fc15-462b-935a-0a39a6ececca"
     },
     "wof:country":"RU",
     "wof:geomhash":"cec9673d95d63ca4c4bcea9e1816f3cf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225862265,
-    "wof:lastmodified":1566635522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plyushchitsyno",
     "wof:parent_id":1108737301,
     "wof:placetype":"locality",

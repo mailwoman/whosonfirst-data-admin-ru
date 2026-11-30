@@ -26,6 +26,12 @@
     "lbl:bbox":"46.194,60.7423,46.234,60.7823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136302213726: \"de482642-c47c-459e-8933-478cfdd03696\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7512773
+        "gn:id":7512773,
+        "ovtr:id":"de482642-c47c-459e-8933-478cfdd03696"
     },
     "wof:country":"RU",
     "wof:geomhash":"11cf10ab22d0ffac95547fa867531a4e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209842707,
-    "wof:lastmodified":1566623688,
+    "wof:lastmodified":1796066469,
     "wof:name":"Medenitsino",
     "wof:parent_id":1108737321,
     "wof:placetype":"locality",

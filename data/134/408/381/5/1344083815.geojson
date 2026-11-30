@@ -26,6 +26,12 @@
     "lbl:bbox":"39.13336,55.35942,39.17336,55.39942",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899219891735: \"a4356d6f-9276-412d-904c-0f9a410b1139\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":584345
+        "gn:id":584345,
+        "ovtr:id":"a4356d6f-9276-412d-904c-0f9a410b1139"
     },
     "wof:country":"RU",
     "wof:geomhash":"8e9cd4e9796d2d4514c6fec7795c83e6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344083815,
-    "wof:lastmodified":1566616620,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abryudkovo",
     "wof:parent_id":890484099,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.56549,56.76367,34.60549,56.80367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296961905658: \"14cda6b3-50f7-4fa3-b68a-3722ac33f432\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":452098
+        "gn:id":452098,
+        "ovtr:id":"14cda6b3-50f7-4fa3-b68a-3722ac33f432"
     },
     "wof:country":"RU",
     "wof:geomhash":"36462eac0c8ad57d9b0e3999d825c572",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242604661,
-    "wof:lastmodified":1566631859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bocherovo",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.65127,51.26576,36.69127,51.30576",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973930728333: \"99d1335a-654b-4839-b3d5-a0f3b4f96fe6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6747549
+        "gn:id":6747549,
+        "ovtr:id":"99d1335a-654b-4839-b3d5-a0f3b4f96fe6"
     },
     "wof:country":"RU",
     "wof:geomhash":"ee19bfffbb9fd5121fe670d98a8e685c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310222215,
-    "wof:lastmodified":1566627777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mokren'kiy",
     "wof:parent_id":1108735985,
     "wof:placetype":"locality",

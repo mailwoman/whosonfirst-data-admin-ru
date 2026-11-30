@@ -26,6 +26,12 @@
     "lbl:bbox":"40.14944,57.38083,40.18944,57.42083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493486680734: \"b0bc35af-3e5a-4093-a4fd-aeb46f2907d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641538
+        "gn:id":6641538,
+        "ovtr:id":"b0bc35af-3e5a-4093-a4fd-aeb46f2907d1"
     },
     "wof:country":"RU",
     "wof:geomhash":"15b49cd534e5c9513c1d439e5220d958",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309937843,
-    "wof:lastmodified":1566630178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaksayevo",
     "wof:parent_id":1108735333,
     "wof:placetype":"locality",

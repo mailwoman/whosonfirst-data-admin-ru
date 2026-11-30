@@ -26,6 +26,12 @@
     "lbl:bbox":"37.4527,57.4675,37.4927,57.5075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729855880491: \"20f1a097-b477-4ec7-88d2-0f60ccca7a8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7586031
+        "gn:id":7586031,
+        "ovtr:id":"20f1a097-b477-4ec7-88d2-0f60ccca7a8b"
     },
     "wof:country":"RU",
     "wof:geomhash":"b636b21eeabd5ec38976a9f0a0823426",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243489533,
-    "wof:lastmodified":1566631942,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Stashchino",
     "wof:parent_id":890485689,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.94784,53.31822,37.98784,53.35822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006771338259: \"6265f996-9835-4e88-a992-1badcf9ead5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821506
+        "gn:id":821506,
+        "ovtr:id":"6265f996-9835-4e88-a992-1badcf9ead5a"
     },
     "wof:country":"RU",
     "wof:geomhash":"0155de8d53dc8be534e0e732259b317d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225971303,
-    "wof:lastmodified":1566635781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhidkoye",
     "wof:parent_id":1108737629,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.697,44.1776,41.737,44.2176",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534799368720: \"41dee3e6-60f4-4515-aaa5-706984245d74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":556272
+        "gn:id":556272,
+        "ovtr:id":"41dee3e6-60f4-4515-aaa5-706984245d74"
     },
     "wof:country":"RU",
     "wof:geomhash":"474066c68af8bdef9037c95a9a9d1634",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1193088165,
-    "wof:lastmodified":1566625445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Inzhi-Chishkho",
     "wof:parent_id":1108734339,
     "wof:placetype":"locality",

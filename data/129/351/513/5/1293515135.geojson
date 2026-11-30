@@ -26,6 +26,12 @@
     "lbl:bbox":"84.66824,56.75131,84.70824,56.79131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883452429962: \"adb24c48-cc5f-4841-a641-a74c8dd152fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6611521
+        "gn:id":6611521,
+        "ovtr:id":"adb24c48-cc5f-4841-a641-a74c8dd152fd"
     },
     "wof:country":"RU",
     "wof:geomhash":"9c5b3497d211e33595b4aa8a5309fadc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293515135,
-    "wof:lastmodified":1566620253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kizhirova",
     "wof:parent_id":1108736481,
     "wof:placetype":"locality",

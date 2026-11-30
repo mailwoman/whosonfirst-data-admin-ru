@@ -26,6 +26,12 @@
     "lbl:bbox":"34.47085,55.0713,34.51085,55.1113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307634492319: \"108f48c5-8569-4320-8507-7d24c0ed3a0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":466859
+        "gn:id":466859,
+        "ovtr:id":"108f48c5-8569-4320-8507-7d24c0ed3a0a"
     },
     "wof:country":"RU",
     "wof:geomhash":"daa95a7615bc6b291312235ac2171f09",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243579201,
-    "wof:lastmodified":1566632239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yezhevitsy",
     "wof:parent_id":1108737499,
     "wof:placetype":"locality",

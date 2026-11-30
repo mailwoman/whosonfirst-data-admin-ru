@@ -26,6 +26,12 @@
     "lbl:bbox":"33.75639,58.73528,33.79639,58.77528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494263419400: \"a951264b-e655-4272-bf0d-f1b368e8fbb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464206
+        "gn:id":464206,
+        "ovtr:id":"a951264b-e655-4272-bf0d-f1b368e8fbb1"
     },
     "wof:country":"RU",
     "wof:geomhash":"ac7184b8db9709bcd85b7d27c4e285d8",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209232157,
-    "wof:lastmodified":1566623916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zavechen'ye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"53.08668,56.96312,53.12668,57.00312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965065388505: \"e969e331-56cb-44aa-b887-2c6057347967\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6683490
+        "gn:id":6683490,
+        "ovtr:id":"e969e331-56cb-44aa-b887-2c6057347967"
     },
     "wof:country":"RU",
     "wof:geomhash":"c88d879c92e6070950374f252f8f472a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344074077,
-    "wof:lastmodified":1566616680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novaya Vozhoyka",
     "wof:parent_id":1108737961,
     "wof:placetype":"locality",

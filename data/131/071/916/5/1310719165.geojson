@@ -26,6 +26,12 @@
     "lbl:bbox":"37.47178,53.84288,37.51178,53.88288",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577853559175: \"cfd87744-a12a-4d5f-80d5-0619faf140be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475605
+        "gn:id":475605,
+        "ovtr:id":"cfd87744-a12a-4d5f-80d5-0619faf140be"
     },
     "wof:country":"RU",
     "wof:geomhash":"ebe9cb9eebab70d15700da2e89c33355",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310719165,
-    "wof:lastmodified":1566627833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhne-Gaykovo",
     "wof:parent_id":1108736569,
     "wof:placetype":"locality",

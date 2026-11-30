@@ -26,6 +26,12 @@
     "lbl:bbox":"36.0266,57.4689,36.0666,57.5089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757739049664: \"b3e79119-3552-4cc1-8c5b-2520639beee7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7606226
+        "gn:id":7606226,
+        "ovtr:id":"b3e79119-3552-4cc1-8c5b-2520639beee7"
     },
     "wof:country":"RU",
     "wof:geomhash":"539fdad9fe34d718ef495971f05c8df1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277106835,
-    "wof:lastmodified":1566623046,
+    "wof:lastmodified":1796066469,
     "wof:name":"Storozhilka",
     "wof:parent_id":1108736273,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.32146,60.09348,32.36146,60.13348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244596232348: \"324f47b9-8b0e-4b2d-9b1e-7485c86f4fbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":522671
+        "gn:id":522671,
+        "ovtr:id":"324f47b9-8b0e-4b2d-9b1e-7485c86f4fbf"
     },
     "wof:country":"RU",
     "wof:geomhash":"8f5199fbfd804cb26117a39a6e0e5ac4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327257285,
-    "wof:lastmodified":1566613703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nemyatovo Pervoye",
     "wof:parent_id":1108735431,
     "wof:placetype":"locality",

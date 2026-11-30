@@ -26,6 +26,12 @@
     "lbl:bbox":"35.68078,56.06084,35.72078,56.10084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8561456100350: \"8e7da79b-c258-489f-9d70-9ba5474d61ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6650874
+        "gn:id":6650874,
+        "ovtr:id":"8e7da79b-c258-489f-9d70-9ba5474d61ca"
     },
     "wof:country":"RU",
     "wof:geomhash":"bc13fa9ce272d2e140516ea56e17c5ad",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276475057,
-    "wof:lastmodified":1566622185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aleksandrovskoye",
     "wof:parent_id":890486787,
     "wof:placetype":"locality",

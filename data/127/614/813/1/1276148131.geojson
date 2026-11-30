@@ -26,6 +26,12 @@
     "lbl:bbox":"36.16662,52.31262,36.20662,52.35262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051085930043: \"2b0f293a-9700-481d-a2ea-acab98212697\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":564849
+        "gn:id":564849,
+        "ovtr:id":"2b0f293a-9700-481d-a2ea-acab98212697"
     },
     "wof:country":"RU",
     "wof:geomhash":"5404b99a83b12ed4b04ce40c51b1f32e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276148131,
-    "wof:lastmodified":1566622012,
+    "wof:lastmodified":1796066469,
     "wof:name":"Druzhovets",
     "wof:parent_id":1108733591,
     "wof:placetype":"locality",

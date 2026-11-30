@@ -26,6 +26,12 @@
     "lbl:bbox":"59.58306,52.24417,59.62306,52.28417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632977757374: \"81a3a921-ab03-4035-8d52-ffe0d0293bae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":577904
+        "gn:id":577904,
+        "ovtr:id":"81a3a921-ab03-4035-8d52-ffe0d0293bae"
     },
     "wof:country":"RU",
     "wof:geomhash":"c8ff5d3f8f1239351d434094b600820f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226082341,
-    "wof:lastmodified":1566636445,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beloozernyy",
     "wof:parent_id":1108734861,
     "wof:placetype":"locality",

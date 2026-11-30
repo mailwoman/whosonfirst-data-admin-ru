@@ -26,6 +26,12 @@
     "lbl:bbox":"35.86685,55.68906,35.90685,55.72906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8636829403413: \"26c7a9cf-d2de-4b0c-8872-10bffc88011d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":813200
+        "gn:id":813200,
+        "ovtr:id":"26c7a9cf-d2de-4b0c-8872-10bffc88011d"
     },
     "wof:country":"RU",
     "wof:geomhash":"547afeae70a1e24e257bd60c72521a9f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343288807,
-    "wof:lastmodified":1566618289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yerdenevo",
     "wof:parent_id":890484215,
     "wof:placetype":"locality",

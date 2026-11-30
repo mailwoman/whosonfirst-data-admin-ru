@@ -26,6 +26,12 @@
     "lbl:bbox":"44.44361,50.5362,44.48361,50.5762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470645274245: \"c1f75c12-faed-4335-9d2c-cca2c0d5efe4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":487978
+        "gn:id":487978,
+        "ovtr:id":"c1f75c12-faed-4335-9d2c-cca2c0d5efe4"
     },
     "wof:country":"RU",
     "wof:geomhash":"8f9ad3de7651c5cbbf62132c40965756",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259521565,
-    "wof:lastmodified":1566633537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryy Kandal'",
     "wof:parent_id":1108733343,
     "wof:placetype":"locality",

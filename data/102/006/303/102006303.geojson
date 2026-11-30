@@ -16,6 +16,12 @@
     "lbl:longitude":41.188156,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259634447439: \"1b3b8ddf-c383-41f0-9561-ec8f4296e204\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":50.460277,
     "mps:longitude":41.188156,
     "mz:hierarchy_label":1,
@@ -60,7 +66,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":508388,
-        "gp:id":2067463
+        "gp:id":2067463,
+        "ovtr:id":"1b3b8ddf-c383-41f0-9561-ec8f4296e204"
     },
     "wof:country":"RU",
     "wof:geomhash":"e0d2d5553c2a1007e34e2f5ab50aaca5",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":102006303,
-    "wof:lastmodified":1566615356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podgornaya",
     "wof:parent_id":1108734193,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.2475,55.51222,35.2875,55.55222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887680785970: \"7892199c-72fb-4d01-a58c-0f393507952a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812858
+        "gn:id":812858,
+        "ovtr:id":"7892199c-72fb-4d01-a58c-0f393507952a"
     },
     "wof:country":"RU",
     "wof:geomhash":"d419cbdbaff63029156836273fa9c0ed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259808829,
-    "wof:lastmodified":1566634379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dityarino",
     "wof:parent_id":890483073,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.60864,56.42254,42.64864,56.46254",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700134740316: \"ad9e1f61-b808-4903-aace-6b4b918e49c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610180
+        "gn:id":6610180,
+        "ovtr:id":"ad9e1f61-b808-4903-aace-6b4b918e49c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"313f3ca8321e5e0b5fc23553da58bcb3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293847937,
-    "wof:lastmodified":1566619387,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mugrevskiy Bor",
     "wof:parent_id":1108735827,
     "wof:placetype":"locality",

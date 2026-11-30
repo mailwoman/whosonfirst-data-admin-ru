@@ -26,6 +26,12 @@
     "lbl:bbox":"36.6651,57.7465,36.7051,57.7865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8298409548055: \"38650b81-dc98-4988-994f-48b9d0fce41b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7606402
+        "gn:id":7606402,
+        "ovtr:id":"38650b81-dc98-4988-994f-48b9d0fce41b"
     },
     "wof:country":"RU",
     "wof:geomhash":"e6ca10f551cafc1aa011abc2583f59d9",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209850719,
-    "wof:lastmodified":1566623973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Podgorodneye",
     "wof:parent_id":1108732989,
     "wof:placetype":"locality",

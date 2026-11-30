@@ -26,6 +26,12 @@
     "lbl:bbox":"33.74139,58.205,33.78139,58.245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660503601313: \"e4a2ecfb-6e88-4349-953a-6d663dd02bd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610140
+        "gn:id":6610140,
+        "ovtr:id":"e4a2ecfb-6e88-4349-953a-6d663dd02bd5"
     },
     "wof:country":"RU",
     "wof:geomhash":"3b55e98f3d55f362fe046458bd2342a7",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209036679,
-    "wof:lastmodified":1566624298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Znamenki",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

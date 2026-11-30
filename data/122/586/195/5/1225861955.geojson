@@ -26,6 +26,12 @@
     "lbl:bbox":"36.2747,52.4925,36.3147,52.5325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450271257450: \"b5e04b0f-0176-4c51-a7c8-1247230904c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7451636
+        "gn:id":7451636,
+        "ovtr:id":"b5e04b0f-0176-4c51-a7c8-1247230904c3"
     },
     "wof:country":"RU",
     "wof:geomhash":"1f028895ea999a7183bbd51d57ac5020",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225861955,
-    "wof:lastmodified":1566635516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Komarovka",
     "wof:parent_id":1108733591,
     "wof:placetype":"locality",

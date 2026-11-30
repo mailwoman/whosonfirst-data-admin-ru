@@ -26,6 +26,12 @@
     "lbl:bbox":"31.81747,58.59448,31.85747,58.63448",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061725143907: \"9d7f303b-72e8-421d-90ed-21bdaa9d6f84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463592
+        "gn:id":463592,
+        "ovtr:id":"9d7f303b-72e8-421d-90ed-21bdaa9d6f84"
     },
     "wof:country":"RU",
     "wof:geomhash":"aeebda8ba3538daa257e12fc43e78bf3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209941657,
-    "wof:lastmodified":1566624500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhabnitsy",
     "wof:parent_id":1108735475,
     "wof:placetype":"locality",

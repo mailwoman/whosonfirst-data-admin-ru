@@ -26,6 +26,12 @@
     "lbl:bbox":"35.52056,53.12608,35.56056,53.16608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383302040207: \"754737e5-f691-4488-9a73-6207422a353b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":815310
+        "gn:id":815310,
+        "ovtr:id":"754737e5-f691-4488-9a73-6207422a353b"
     },
     "wof:country":"RU",
     "wof:geomhash":"ef8afd3976bbea73937e67b980071eab",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242997997,
-    "wof:lastmodified":1566632829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorokino",
     "wof:parent_id":1108734391,
     "wof:placetype":"locality",

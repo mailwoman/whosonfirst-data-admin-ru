@@ -26,6 +26,12 @@
     "lbl:bbox":"30.45711,58.54159,30.49711,58.58159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396417252922: \"b9f45894-ea3f-42fd-bdd8-26d73be222fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":514113
+        "gn:id":514113,
+        "ovtr:id":"b9f45894-ea3f-42fd-bdd8-26d73be222fa"
     },
     "wof:country":"RU",
     "wof:geomhash":"c7e53616860ac6ba061252b8735f9816",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277091469,
-    "wof:lastmodified":1566621011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostrovishche",
     "wof:parent_id":1108732907,
     "wof:placetype":"locality",

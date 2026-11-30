@@ -17,6 +17,12 @@
     "lbl:bbox":"30.10623,60.78726,30.14623,60.82726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047970788138: \"26c71505-a775-48bb-bb8a-606368d6da4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,6 +54,7 @@
     "wof:concordances":{
         "gn:id":527667,
         "gp:id":2044724,
+        "ovtr:id":"26c71505-a775-48bb-bb8a-606368d6da4a",
         "qs_pg:id":886392
     },
     "wof:country":"RU",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":890483167,
-    "wof:lastmodified":1566630626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mel'nichnyy Ruchej",
     "wof:parent_id":890486233,
     "wof:placetype":"locality",

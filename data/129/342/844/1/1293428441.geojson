@@ -26,6 +26,12 @@
     "lbl:bbox":"42.10734,57.84387,42.14734,57.88387",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363849568129: \"d06c4c84-73f9-4059-96db-78e8e65976f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6423209
+        "gn:id":6423209,
+        "ovtr:id":"d06c4c84-73f9-4059-96db-78e8e65976f2"
     },
     "wof:country":"RU",
     "wof:geomhash":"6eadae1434b2ab769043250e349879cd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293428441,
-    "wof:lastmodified":1566620553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalent'yevo",
     "wof:parent_id":890480553,
     "wof:placetype":"locality",

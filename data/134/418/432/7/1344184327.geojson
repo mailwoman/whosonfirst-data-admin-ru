@@ -26,6 +26,12 @@
     "lbl:bbox":"30.68366,55.71687,30.72366,55.75687",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551847640105: \"8e784679-153c-42ab-8df1-b424a7a44fa4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":477777
+        "gn:id":477777,
+        "ovtr:id":"8e784679-153c-42ab-8df1-b424a7a44fa4"
     },
     "wof:country":"RU",
     "wof:geomhash":"e317329b7ce2fe3fadfe528feb564b14",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344184327,
-    "wof:lastmodified":1566618016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Usvyatskiye Nivy",
     "wof:parent_id":1108737269,
     "wof:placetype":"locality",

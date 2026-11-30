@@ -26,6 +26,12 @@
     "lbl:bbox":"34.53,61.01333,34.57,61.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089722767840: \"58cca8cd-2875-4a98-b897-3f7e283663ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":495852
+        "gn:id":495852,
+        "ovtr:id":"58cca8cd-2875-4a98-b897-3f7e283663ad"
     },
     "wof:country":"RU",
     "wof:geomhash":"828fe9a5fcf1057dc4b184d31102b709",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225870145,
-    "wof:lastmodified":1566635628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shang-Ostrov",
     "wof:parent_id":890483453,
     "wof:placetype":"locality",

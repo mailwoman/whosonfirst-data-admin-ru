@@ -16,6 +16,12 @@
     "lbl:bbox":"46.08229,43.2591,46.12229,43.2991",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699984607974: \"75ea448a-e33b-4417-9349-17c1b4453aac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":577883,
         "gp:id":1987868,
+        "ovtr:id":"75ea448a-e33b-4417-9349-17c1b4453aac",
         "qs_pg:id":550028
     },
     "wof:country":"RU",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":890487959,
-    "wof:lastmodified":1566630919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilaskhan-Yurt",
     "wof:parent_id":890480749,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.22475,57.27197,54.26475,57.31197",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8226072213759: \"cfca06a1-8ef2-481a-ab1d-1260b05a2ca3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6844575
+        "gn:id":6844575,
+        "ovtr:id":"cfca06a1-8ef2-481a-ab1d-1260b05a2ca3"
     },
     "wof:country":"RU",
     "wof:geomhash":"6f309236b2c3f0bca4425be9b266a74f",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209137619,
-    "wof:lastmodified":1566624100,
+    "wof:lastmodified":1796066469,
     "wof:name":"Durovino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

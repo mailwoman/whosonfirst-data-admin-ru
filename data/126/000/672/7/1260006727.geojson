@@ -26,6 +26,12 @@
     "lbl:bbox":"43.35711,56.97845,43.39711,57.01845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058368779265: \"0ab149da-8e8d-4819-a195-0fb02009a208\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609097
+        "gn:id":6609097,
+        "ovtr:id":"0ab149da-8e8d-4819-a195-0fb02009a208"
     },
     "wof:country":"RU",
     "wof:geomhash":"69f930c7033fa62311d76e73ecfb0bd2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260006727,
-    "wof:lastmodified":1566626112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khoylovo",
     "wof:parent_id":1108736679,
     "wof:placetype":"locality",

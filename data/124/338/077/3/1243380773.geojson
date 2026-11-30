@@ -26,6 +26,12 @@
     "lbl:bbox":"32.38701,54.88181,32.42701,54.92181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8214333961501: \"982daee6-0672-4d99-9e23-91d0dc92bf9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":490598
+        "gn:id":490598,
+        "ovtr:id":"982daee6-0672-4d99-9e23-91d0dc92bf9d"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b80ec3a22b1f7e99378b5145dfd6d7b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243380773,
-    "wof:lastmodified":1566631057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sopochevo",
     "wof:parent_id":890483075,
     "wof:placetype":"locality",

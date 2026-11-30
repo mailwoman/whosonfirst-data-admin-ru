@@ -26,6 +26,12 @@
     "lbl:bbox":"54.57056,55.27083,54.61056,55.31083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487025597599: \"79288a4e-f9f6-469a-ad91-b890e1f846f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":556939
+        "gn:id":556939,
+        "ovtr:id":"79288a4e-f9f6-469a-ad91-b890e1f846f0"
     },
     "wof:country":"RU",
     "wof:geomhash":"97c80b9fa6933e6ecf3581185419a657",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276969303,
-    "wof:lastmodified":1566622805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilyakshidy",
     "wof:parent_id":1108733989,
     "wof:placetype":"locality",

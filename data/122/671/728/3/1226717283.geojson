@@ -26,6 +26,12 @@
     "lbl:bbox":"36.66527,54.96003,36.70527,55.00003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927576796651: \"ec48e852-63d4-4f33-8105-9ed5a932cbd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6644132
+        "gn:id":6644132,
+        "ovtr:id":"ec48e852-63d4-4f33-8105-9ed5a932cbd2"
     },
     "wof:country":"RU",
     "wof:geomhash":"b81cc28c531aa04f23641d05aefbd242",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226717283,
-    "wof:lastmodified":1566635982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fateyevo",
     "wof:parent_id":1108738169,
     "wof:placetype":"locality",

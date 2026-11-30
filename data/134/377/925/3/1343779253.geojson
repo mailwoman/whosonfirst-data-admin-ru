@@ -26,6 +26,12 @@
     "lbl:bbox":"44.06487,55.72521,44.10487,55.76521",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949156891258: \"9e7a3201-f110-4d98-a0f8-bd39ba8ad45d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":531379
+        "gn:id":531379,
+        "ovtr:id":"9e7a3201-f110-4d98-a0f8-bd39ba8ad45d"
     },
     "wof:country":"RU",
     "wof:geomhash":"02a189327c912131699b7824f0d5aaf8",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343779253,
-    "wof:lastmodified":1566616866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malaya Seskina",
     "wof:parent_id":1108733329,
     "wof:placetype":"locality",

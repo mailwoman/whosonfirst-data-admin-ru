@@ -26,6 +26,12 @@
     "lbl:bbox":"35.99639,51.29516,36.03639,51.33516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8141377925673: \"04c704b5-ccf6-4d25-a97f-b4a5e3a2432b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":806553
+        "gn:id":806553,
+        "ovtr:id":"04c704b5-ccf6-4d25-a97f-b4a5e3a2432b"
     },
     "wof:country":"RU",
     "wof:geomhash":"c9efc9d4596b67547472bba5c96062b1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327469093,
-    "wof:lastmodified":1566613826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Reutchanskiy",
     "wof:parent_id":1108735091,
     "wof:placetype":"locality",

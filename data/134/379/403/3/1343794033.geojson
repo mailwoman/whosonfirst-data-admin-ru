@@ -26,6 +26,12 @@
     "lbl:bbox":"43.76575,54.59363,43.80575,54.63363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8320604210307: \"92e644a1-3ee8-4d50-b55c-94f462021ee1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6658691
+        "gn:id":6658691,
+        "ovtr:id":"92e644a1-3ee8-4d50-b55c-94f462021ee1"
     },
     "wof:country":"RU",
     "wof:geomhash":"d2da7f5ac97d640a675c323c59a2b704",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343794033,
-    "wof:lastmodified":1566616802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamennyy Brod",
     "wof:parent_id":1108733475,
     "wof:placetype":"locality",

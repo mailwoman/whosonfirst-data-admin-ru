@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4564,56.2046,46.4964,56.2446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145843025360: \"72fdaff5-ab12-4baa-ad39-f932d76fbb6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7604578
+        "gn:id":7604578,
+        "ovtr:id":"72fdaff5-ab12-4baa-ad39-f932d76fbb6d"
     },
     "wof:country":"RU",
     "wof:geomhash":"02f3d9611ce9781fd5c9aed1e1d13d2d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310037877,
-    "wof:lastmodified":1566628597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lyavrananger",
     "wof:parent_id":1108733613,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.7608,59.1957,39.8008,59.2357",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084906470642: \"52d03986-4bfc-475c-8acc-13c46a04afbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495180
+        "gn:id":7495180,
+        "ovtr:id":"52d03986-4bfc-475c-8acc-13c46a04afbd"
     },
     "wof:country":"RU",
     "wof:geomhash":"5f7663c39775dce11a5adf2ad88f65bb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209842525,
-    "wof:lastmodified":1566623709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vatalanovo",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

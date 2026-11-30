@@ -26,6 +26,12 @@
     "lbl:bbox":"33.77177,53.20963,33.81177,53.24963",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861075990950: \"fce940e7-2a60-450b-b957-178ef3b03372\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":546010
+        "gn:id":546010,
+        "ovtr:id":"fce940e7-2a60-450b-b957-178ef3b03372"
     },
     "wof:country":"RU",
     "wof:geomhash":"79c35178081b03575d8561a0ffd11a07",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209302977,
-    "wof:lastmodified":1566623368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolychevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

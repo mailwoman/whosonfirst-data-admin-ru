@@ -26,6 +26,12 @@
     "lbl:bbox":"33.45427,56.35209,33.49427,56.39209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8667376375541: \"c5479bfc-2447-4ddd-9ae9-74cebe95f47c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":574633
+        "gn:id":574633,
+        "ovtr:id":"c5479bfc-2447-4ddd-9ae9-74cebe95f47c"
     },
     "wof:country":"RU",
     "wof:geomhash":"f0bd487f245980e59c8920b4a6066ccd",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343289077,
-    "wof:lastmodified":1566618277,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shaya Slatnya",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

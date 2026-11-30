@@ -26,6 +26,12 @@
     "lbl:bbox":"43.95836,56.44586,43.99836,56.48586",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804664674713: \"3efa24c9-2885-45b2-9f20-ba4f9b04b01d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6607814
+        "gn:id":6607814,
+        "ovtr:id":"3efa24c9-2885-45b2-9f20-ba4f9b04b01d"
     },
     "wof:country":"RU",
     "wof:geomhash":"850297ea70d7944471ddf43fe91ff7d0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309933029,
-    "wof:lastmodified":1566630197,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yablonnoye",
     "wof:parent_id":1108733627,
     "wof:placetype":"locality",

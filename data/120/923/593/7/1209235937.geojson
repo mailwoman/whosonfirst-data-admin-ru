@@ -26,6 +26,12 @@
     "lbl:bbox":"40.96113,61.67118,41.00113,61.71118",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273185430237: \"b4598af4-0273-4535-8312-48f69f2c62c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471368
+        "gn:id":471368,
+        "ovtr:id":"b4598af4-0273-4535-8312-48f69f2c62c3"
     },
     "wof:country":"RU",
     "wof:geomhash":"65ba8fa214f73b16a951eddcf4ac1c62",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209235937,
-    "wof:lastmodified":1566623873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voyezero-Volkovskaya",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

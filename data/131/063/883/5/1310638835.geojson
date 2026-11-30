@@ -26,6 +26,12 @@
     "lbl:bbox":"45.32269,49.00549,45.36269,49.04549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283303831102: \"4f6a2918-46c1-4c47-92cb-18ba216622db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471562
+        "gn:id":471562,
+        "ovtr:id":"4f6a2918-46c1-4c47-92cb-18ba216622db"
     },
     "wof:country":"RU",
     "wof:geomhash":"59960f876b3e3a1d353ae2d2c8dc08b9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310638835,
-    "wof:lastmodified":1566628162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vos'moye Marta",
     "wof:parent_id":890480129,
     "wof:placetype":"locality",

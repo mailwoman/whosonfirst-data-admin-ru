@@ -26,6 +26,12 @@
     "lbl:bbox":"128.21434,50.86111,128.25434,50.90111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525136834020: \"6072162f-0730-432b-8e14-dae6bde8d01d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2023202
+        "gn:id":2023202,
+        "ovtr:id":"6072162f-0730-432b-8e14-dae6bde8d01d"
     },
     "wof:country":"RU",
     "wof:geomhash":"cfa82c8598c43563eec19a30b78659ca",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243072555,
-    "wof:lastmodified":1566631052,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamyshevka",
     "wof:parent_id":890480843,
     "wof:placetype":"locality",

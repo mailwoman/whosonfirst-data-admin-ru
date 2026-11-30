@@ -26,6 +26,12 @@
     "lbl:bbox":"36.04051,51.68379,36.08051,51.72379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865428086011: \"de04b8f7-8de7-4f18-ac67-14bb3e298b70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":807660
+        "gn:id":807660,
+        "ovtr:id":"de04b8f7-8de7-4f18-ac67-14bb3e298b70"
     },
     "wof:country":"RU",
     "wof:geomhash":"3e97ccb2003f2da3fb09c320b7a9b1ed",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243390889,
-    "wof:lastmodified":1566631410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayskaya Zarya",
     "wof:parent_id":890483701,
     "wof:placetype":"locality",

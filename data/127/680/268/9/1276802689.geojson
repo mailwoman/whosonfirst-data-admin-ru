@@ -26,6 +26,12 @@
     "lbl:bbox":"42.99436,55.29749,43.03436,55.33749",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288156022371: \"63ffd552-b87d-4216-b7d6-17cf1ac3b508\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419845
+        "gn:id":6419845,
+        "ovtr:id":"63ffd552-b87d-4216-b7d6-17cf1ac3b508"
     },
     "wof:country":"RU",
     "wof:geomhash":"c44496332b5918a7cbfbef03cda00c31",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276802689,
-    "wof:lastmodified":1566621311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chuvarleyka",
     "wof:parent_id":1108732759,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"22.2175,54.51861,22.2575,54.55861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581619791901: \"d3a821af-fa9c-49ab-8afc-52714573c51d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":826157
+        "gn:id":826157,
+        "ovtr:id":"d3a821af-fa9c-49ab-8afc-52714573c51d"
     },
     "wof:country":"RU",
     "wof:geomhash":"30279468254322d2789aca4254e068e1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243422883,
-    "wof:lastmodified":1566633045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yarovoye",
     "wof:parent_id":890480049,
     "wof:placetype":"locality",

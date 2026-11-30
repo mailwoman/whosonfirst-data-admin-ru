@@ -26,6 +26,12 @@
     "lbl:bbox":"40.62813,58.83876,40.66813,58.87876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833131686398: \"e03b0848-ffdf-48f8-97ed-f9a04c7fd709\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6313540
+        "gn:id":6313540,
+        "ovtr:id":"e03b0848-ffdf-48f8-97ed-f9a04c7fd709"
     },
     "wof:country":"RU",
     "wof:geomhash":"329043ef9e4f37f35131625f5907ae68",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226557457,
-    "wof:lastmodified":1566636335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volynyevo",
     "wof:parent_id":1108733937,
     "wof:placetype":"locality",

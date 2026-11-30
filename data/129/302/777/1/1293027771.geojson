@@ -26,6 +26,12 @@
     "lbl:bbox":"39.6464,55.91964,39.6864,55.95964",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294307413806: \"c47a6277-a82b-4b2e-99bf-7c6dd77837b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":546573
+        "gn:id":546573,
+        "ovtr:id":"c47a6277-a82b-4b2e-99bf-7c6dd77837b2"
     },
     "wof:country":"RU",
     "wof:geomhash":"9558b07df6e5833a2778baa6a422bd7f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293027771,
-    "wof:lastmodified":1566620393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kokushkino",
     "wof:parent_id":890480499,
     "wof:placetype":"locality",

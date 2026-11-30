@@ -26,6 +26,12 @@
     "lbl:bbox":"36.36902,51.95811,36.40902,51.99811",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8324642262502: \"9b9e4f2a-f543-42de-b6a0-88cc9cbe6eda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":810002
+        "gn:id":810002,
+        "ovtr:id":"9b9e4f2a-f543-42de-b6a0-88cc9cbe6eda"
     },
     "wof:country":"RU",
     "wof:geomhash":"b78048c1d9c2f843e1448193ef5bf948",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242794831,
-    "wof:lastmodified":1566632551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koz'minka",
     "wof:parent_id":1108738325,
     "wof:placetype":"locality",

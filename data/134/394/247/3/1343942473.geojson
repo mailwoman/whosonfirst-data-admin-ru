@@ -26,6 +26,12 @@
     "lbl:bbox":"55.32518,55.43487,55.36518,55.47487",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833575476945: \"7a32c5fb-39ad-4381-bf82-3c90ed72a1b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":520925
+        "gn:id":520925,
+        "ovtr:id":"7a32c5fb-39ad-4381-bf82-3c90ed72a1b3"
     },
     "wof:country":"RU",
     "wof:geomhash":"42c1d5cb4bc4b4f6e3312f9918dc7f65",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343942473,
-    "wof:lastmodified":1566617765,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhnelechentau",
     "wof:parent_id":1108733005,
     "wof:placetype":"locality",

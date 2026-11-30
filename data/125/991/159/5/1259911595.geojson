@@ -26,6 +26,12 @@
     "lbl:bbox":"33.18356,57.40216,33.22356,57.44216",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492261156953: \"45fc9bd3-0e5f-4134-8dff-d18ca749ed4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468118
+        "gn:id":468118,
+        "ovtr:id":"45fc9bd3-0e5f-4134-8dff-d18ca749ed4c"
     },
     "wof:country":"RU",
     "wof:geomhash":"99f9026d471cd0bf6febc31f32717b82",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259911595,
-    "wof:lastmodified":1566633323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yekimkovo",
     "wof:parent_id":1108733359,
     "wof:placetype":"locality",

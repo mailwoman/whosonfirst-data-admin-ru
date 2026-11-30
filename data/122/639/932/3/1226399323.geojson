@@ -26,6 +26,12 @@
     "lbl:bbox":"34.98624,54.05024,35.02624,54.09024",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532664733027: \"6f410673-2d38-4882-8e91-de7c5942d698\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814765
+        "gn:id":814765,
+        "ovtr:id":"6f410673-2d38-4882-8e91-de7c5942d698"
     },
     "wof:country":"RU",
     "wof:geomhash":"51ec1000d121f53d8a295149283886f5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226399323,
-    "wof:lastmodified":1566636518,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nezvadovo",
     "wof:parent_id":1108733431,
     "wof:placetype":"locality",

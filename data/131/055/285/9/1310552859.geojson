@@ -26,6 +26,12 @@
     "lbl:bbox":"41.53615,58.01425,41.57615,58.05425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807668535933: \"b90e77c3-726c-45f5-8e96-b5c61eda2d73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481480
+        "gn:id":481480,
+        "ovtr:id":"b90e77c3-726c-45f5-8e96-b5c61eda2d73"
     },
     "wof:country":"RU",
     "wof:geomhash":"77eef09105611cd50c74e28fa09f345c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310552859,
-    "wof:lastmodified":1566628122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troitskoye",
     "wof:parent_id":1108736853,
     "wof:placetype":"locality",

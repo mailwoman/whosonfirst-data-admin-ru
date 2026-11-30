@@ -26,6 +26,12 @@
     "lbl:bbox":"32.84222,53.59694,32.88222,53.63694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142895432027: \"f9195f2a-6333-48a3-b7c1-f3054bc64937\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":492319
+        "gn:id":492319,
+        "ovtr:id":"f9195f2a-6333-48a3-b7c1-f3054bc64937"
     },
     "wof:country":"RU",
     "wof:geomhash":"35bc0699a443e5a6ab76ca4ed9620f01",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276577485,
-    "wof:lastmodified":1566621832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skotarzh",
     "wof:parent_id":1108733513,
     "wof:placetype":"locality",

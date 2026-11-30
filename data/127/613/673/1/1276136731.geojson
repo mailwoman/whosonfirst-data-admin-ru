@@ -26,6 +26,12 @@
     "lbl:bbox":"56.2624,59.882,56.3024,59.922",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371237958389: \"f82f4c28-9dbe-4851-93a3-cf53ecb28d35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8246311
+        "gn:id":8246311,
+        "ovtr:id":"f82f4c28-9dbe-4851-93a3-cf53ecb28d35"
     },
     "wof:country":"RU",
     "wof:geomhash":"aa97180a455b3265fa1b130529101bb6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276136731,
-    "wof:lastmodified":1566622037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilevnik",
     "wof:parent_id":1108733225,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"29.9524,56.8735,29.9924,56.9135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8310159439738: \"8d7fc5f2-0ebd-426f-87e2-b31234fbb784\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7597483
+        "gn:id":7597483,
+        "ovtr:id":"8d7fc5f2-0ebd-426f-87e2-b31234fbb784"
     },
     "wof:country":"RU",
     "wof:geomhash":"1b3c0931a468684e6d6c3b20596270dc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327263823,
-    "wof:lastmodified":1566614639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verisimovo",
     "wof:parent_id":1108732987,
     "wof:placetype":"locality",

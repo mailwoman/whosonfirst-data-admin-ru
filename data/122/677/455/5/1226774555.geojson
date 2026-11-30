@@ -26,6 +26,12 @@
     "lbl:bbox":"32.18312,59.68157,32.22312,59.72157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252720708491: \"19720716-b33f-4db4-8340-39a7685c0d45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":569250
+        "gn:id":569250,
+        "ovtr:id":"19720716-b33f-4db4-8340-39a7685c0d45"
     },
     "wof:country":"RU",
     "wof:geomhash":"4f6546be398cfaa1b91e4957c0d06ad1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1226774555,
-    "wof:lastmodified":1566636229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cherentsovo",
     "wof:parent_id":1108734437,
     "wof:placetype":"locality",

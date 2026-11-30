@@ -26,6 +26,12 @@
     "lbl:bbox":"49.17194,56.165,49.21194,56.205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509197152354: \"2fabe93d-02d1-413c-8903-744b17d0b666\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6314699
+        "gn:id":6314699,
+        "ovtr:id":"2fabe93d-02d1-413c-8903-744b17d0b666"
     },
     "wof:country":"RU",
     "wof:geomhash":"cace9678cd83bccfdf38fb87f30f518d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259407803,
-    "wof:lastmodified":1566633811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyy Alat",
     "wof:parent_id":1108737779,
     "wof:placetype":"locality",

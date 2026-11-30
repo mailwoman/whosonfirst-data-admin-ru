@@ -26,6 +26,12 @@
     "lbl:bbox":"53.3771,54.58025,53.4171,54.62025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170463521280: \"224cec88-17c1-4e1c-9854-aef01a53f7df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488010
+        "gn:id":488010,
+        "ovtr:id":"224cec88-17c1-4e1c-9854-aef01a53f7df"
     },
     "wof:country":"RU",
     "wof:geomhash":"c4e7f027998c07a46fb68653211aaddd",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1243390695,
-    "wof:lastmodified":1566631425,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryye Urussy",
     "wof:parent_id":1108734157,
     "wof:placetype":"locality",

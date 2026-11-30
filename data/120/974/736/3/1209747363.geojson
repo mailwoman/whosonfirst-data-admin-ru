@@ -26,6 +26,12 @@
     "lbl:bbox":"39.37677,55.93403,39.41677,55.97403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339328743410: \"cfd1bc97-cd05-4af6-873b-4dc208c75524\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":559345
+        "gn:id":559345,
+        "ovtr:id":"cfd1bc97-cd05-4af6-873b-4dc208c75524"
     },
     "wof:country":"RU",
     "wof:geomhash":"bee07cc1d04c0822578405fd0588c8d9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209747363,
-    "wof:lastmodified":1566624843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorushki",
     "wof:parent_id":890480499,
     "wof:placetype":"locality",

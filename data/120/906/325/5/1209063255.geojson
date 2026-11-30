@@ -26,6 +26,12 @@
     "lbl:bbox":"36.35629,54.55651,36.39629,54.59651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109882888674: \"c87d1fc3-073d-45aa-a4ce-51ca2f5660ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6649266
+        "gn:id":6649266,
+        "ovtr:id":"c87d1fc3-073d-45aa-a4ce-51ca2f5660ea"
     },
     "wof:country":"RU",
     "wof:geomhash":"23f6a3f91d08a621777df78883ce974a",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209063255,
-    "wof:lastmodified":1566623352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gornevskaya Slobodka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

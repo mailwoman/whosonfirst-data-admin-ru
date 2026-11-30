@@ -26,6 +26,12 @@
     "lbl:bbox":"40.461,51.3917,40.501,51.4317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832267989284: \"cdedce1c-4711-4bc9-aa36-e5467e418456\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7751634
+        "gn:id":7751634,
+        "ovtr:id":"cdedce1c-4711-4bc9-aa36-e5467e418456"
     },
     "wof:country":"RU",
     "wof:geomhash":"42e940bce3776863d60415da8fd9d5b1",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259897255,
-    "wof:lastmodified":1566634396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svetlyy Put'",
     "wof:parent_id":1108732737,
     "wof:placetype":"locality",

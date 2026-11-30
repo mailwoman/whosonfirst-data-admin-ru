@@ -26,6 +26,12 @@
     "lbl:bbox":"50.216,54.9026,50.256,54.9426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473362608083: \"59a95322-2e7f-4a8d-af51-525f60f60e47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7613306
+        "gn:id":7613306,
+        "ovtr:id":"59a95322-2e7f-4a8d-af51-525f60f60e47"
     },
     "wof:country":"RU",
     "wof:geomhash":"ebc329e435ccd548600c8e263fd0b252",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293519559,
-    "wof:lastmodified":1566620168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kzyl-Urakchy",
     "wof:parent_id":1108732701,
     "wof:placetype":"locality",

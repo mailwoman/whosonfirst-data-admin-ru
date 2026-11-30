@@ -26,6 +26,12 @@
     "lbl:bbox":"48.05975,54.19945,48.09975,54.23945",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321261474867: \"f6547f43-c2be-42ba-ba39-012b7b9a6323\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641108
+        "gn:id":6641108,
+        "ovtr:id":"f6547f43-c2be-42ba-ba39-012b7b9a6323"
     },
     "wof:country":"RU",
     "wof:geomhash":"7c2f7ba38eceb795077d66cebb377925",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276781027,
-    "wof:lastmodified":1566622242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mokryy Kust",
     "wof:parent_id":1108737165,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"63.63666,57.21379,63.67666,57.25379",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8771802812413: \"392b4a2c-63cf-4b6c-bd0a-6bc4d7fc140c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1508195
+        "gn:id":1508195,
+        "ovtr:id":"392b4a2c-63cf-4b6c-bd0a-6bc4d7fc140c"
     },
     "wof:country":"RU",
     "wof:geomhash":"a3f49a74cb7169b3a19d4912f61dff50",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1259709143,
-    "wof:lastmodified":1566633652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheremukhova",
     "wof:parent_id":1108736925,
     "wof:placetype":"locality",

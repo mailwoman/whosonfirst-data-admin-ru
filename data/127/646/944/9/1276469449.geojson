@@ -26,6 +26,12 @@
     "lbl:bbox":"35.18672,52.74234,35.22672,52.78234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230706937309: \"c8170a09-a3bd-4947-8888-d2279bb2ee6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":579833
+        "gn:id":579833,
+        "ovtr:id":"c8170a09-a3bd-4947-8888-d2279bb2ee6b"
     },
     "wof:country":"RU",
     "wof:geomhash":"07ee50ab766b6f33b3543b018cdf1dc8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276469449,
-    "wof:lastmodified":1566622441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bachanets",
     "wof:parent_id":1108736489,
     "wof:placetype":"locality",

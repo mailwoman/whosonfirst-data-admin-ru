@@ -26,6 +26,12 @@
     "lbl:bbox":"39.97324,56.08885,40.01324,56.12885",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579310836555: \"a017a2f1-ef7d-483a-9fff-447fc34825f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7077426
+        "gn:id":7077426,
+        "ovtr:id":"a017a2f1-ef7d-483a-9fff-447fc34825f5"
     },
     "wof:country":"RU",
     "wof:geomhash":"7e714fd401dda590feb2f7081078ff23",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243395299,
-    "wof:lastmodified":1566631385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pesteryugin",
     "wof:parent_id":890480109,
     "wof:placetype":"locality",

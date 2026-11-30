@@ -26,6 +26,12 @@
     "lbl:bbox":"47.84986,55.8587,47.88986,55.8987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321898738243: \"734668e8-4f15-467f-b5c5-c0f68edf21c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":470936
+        "gn:id":470936,
+        "ovtr:id":"734668e8-4f15-467f-b5c5-c0f68edf21c2"
     },
     "wof:country":"RU",
     "wof:geomhash":"d79f04beb482c5c9d06d4d5b14a20d6d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243344841,
-    "wof:lastmodified":1566632401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chekury Vtoryye",
     "wof:parent_id":1108735063,
     "wof:placetype":"locality",

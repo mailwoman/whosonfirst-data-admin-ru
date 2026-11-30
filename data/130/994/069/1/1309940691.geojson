@@ -26,6 +26,12 @@
     "lbl:bbox":"54.2583,57.9562,54.2983,57.9962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376635838001: \"3d25654d-5418-4391-9ffc-91afad53a16f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6844365
+        "gn:id":6844365,
+        "ovtr:id":"3d25654d-5418-4391-9ffc-91afad53a16f"
     },
     "wof:country":"RU",
     "wof:geomhash":"bbe9f179ccc81d06d9876a723f8d491c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309940691,
-    "wof:lastmodified":1566630264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniye Gorevskiye",
     "wof:parent_id":1108737329,
     "wof:placetype":"locality",

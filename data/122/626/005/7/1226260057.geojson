@@ -26,6 +26,12 @@
     "lbl:bbox":"43.87016,55.73083,43.91016,55.77083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624926890530: \"56dee9d0-83e3-41b6-9462-a7b41709bcd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419987
+        "gn:id":6419987,
+        "ovtr:id":"56dee9d0-83e3-41b6-9462-a7b41709bcd5"
     },
     "wof:country":"RU",
     "wof:geomhash":"ac57f0555f70061dd6243f4ca84c9854",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226260057,
-    "wof:lastmodified":1566634802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zastennyy",
     "wof:parent_id":1108733329,
     "wof:placetype":"locality",

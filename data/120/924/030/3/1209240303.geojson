@@ -26,6 +26,12 @@
     "lbl:bbox":"32.10318,57.59034,32.14318,57.63034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818044451599: \"9a5fddd0-64fd-4b16-accd-f2eef97a4d73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476058
+        "gn:id":476058,
+        "ovtr:id":"9a5fddd0-64fd-4b16-accd-f2eef97a4d73"
     },
     "wof:country":"RU",
     "wof:geomhash":"8debbe025e2ed19a0380310bf2884fd4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209240303,
-    "wof:lastmodified":1566623830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Velikiy Zavod",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

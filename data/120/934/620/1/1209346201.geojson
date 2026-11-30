@@ -26,6 +26,12 @@
     "lbl:bbox":"36.76333,57.11333,36.80333,57.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8430529531674: \"29f1d189-511e-403f-8691-3975c59ac394\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":518527
+        "gn:id":518527,
+        "ovtr:id":"29f1d189-511e-403f-8691-3975c59ac394"
     },
     "wof:country":"RU",
     "wof:geomhash":"8a90db8c310523dfe6a6e8664f8df497",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209346201,
-    "wof:lastmodified":1566624639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Nikitskoye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

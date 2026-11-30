@@ -26,6 +26,12 @@
     "lbl:bbox":"31.83833,54.07423,31.87833,54.11423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565096084671: \"4a6c11d0-2f29-4c8e-bb98-90c7d5a23c81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812111
+        "gn:id":812111,
+        "ovtr:id":"4a6c11d0-2f29-4c8e-bb98-90c7d5a23c81"
     },
     "wof:country":"RU",
     "wof:geomhash":"b20caff2b2f21a75fcbc3d034a452aba",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259810679,
-    "wof:lastmodified":1566634537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pereseden'ye",
     "wof:parent_id":1108734365,
     "wof:placetype":"locality",

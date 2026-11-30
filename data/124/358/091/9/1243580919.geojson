@@ -26,6 +26,12 @@
     "lbl:bbox":"29.49628,59.6925,29.53628,59.7325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8187429915924: \"61b6feb2-45ce-4dd8-92ac-8f6769f0a145\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464973
+        "gn:id":464973,
+        "ovtr:id":"61b6feb2-45ce-4dd8-92ac-8f6769f0a145"
     },
     "wof:country":"RU",
     "wof:geomhash":"ca649f5f5c1d18cd134669c1e26dd33e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243580919,
-    "wof:lastmodified":1566632320,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaostrov'ye",
     "wof:parent_id":890481533,
     "wof:placetype":"locality",

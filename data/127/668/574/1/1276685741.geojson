@@ -26,6 +26,12 @@
     "lbl:bbox":"29.87924,58.5193,29.91924,58.5593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725474339759: \"020a9193-08b1-4fb3-9327-319e036fadaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464983
+        "gn:id":464983,
+        "ovtr:id":"020a9193-08b1-4fb3-9327-319e036fadaa"
     },
     "wof:country":"RU",
     "wof:geomhash":"bc7efa8eef4b0647ac93f58b8ba79045",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276685741,
-    "wof:lastmodified":1566621759,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaoresh'ye",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.0584,52.2009,39.0984,52.2409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8105705158129: \"3867f967-59be-4319-bb7e-fc03f1b6b216\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7452250
+        "gn:id":7452250,
+        "ovtr:id":"3867f967-59be-4319-bb7e-fc03f1b6b216"
     },
     "wof:country":"RU",
     "wof:geomhash":"a7af9ce740c696efc3a0e7b163c1c486",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259510413,
-    "wof:lastmodified":1566634230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeletsko-Malaninskiy",
     "wof:parent_id":1108734369,
     "wof:placetype":"locality",

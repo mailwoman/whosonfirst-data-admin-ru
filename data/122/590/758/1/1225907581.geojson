@@ -27,6 +27,12 @@
     "lbl:bbox":"46.93309,42.82907,46.97309,42.86907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757923734281: \"ab9a7207-eeaf-4576-8e1a-ed2934a6d471\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475120
+        "gn:id":475120,
+        "ovtr:id":"ab9a7207-eeaf-4576-8e1a-ed2934a6d471"
     },
     "wof:country":"RU",
     "wof:geomhash":"ca78beba9eb08e085d38cea66d3e68ff",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225907581,
-    "wof:lastmodified":1566635723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Ishkarty",
     "wof:parent_id":1108733125,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.94972,55.55889,35.98972,55.59889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905900410448: \"699325ce-8458-4ab2-b85f-4a072e0c7eed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":470708
+        "gn:id":470708,
+        "ovtr:id":"699325ce-8458-4ab2-b85f-4a072e0c7eed"
     },
     "wof:country":"RU",
     "wof:geomhash":"c6f9f9aa88f8bfe7b2db929d4a77e8cb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360012647,
-    "wof:lastmodified":1566629373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyazemskoye",
     "wof:parent_id":1108735221,
     "wof:placetype":"locality",

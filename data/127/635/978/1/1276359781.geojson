@@ -26,6 +26,12 @@
     "lbl:bbox":"39.2724,60.3425,39.3124,60.3825",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210811844638: \"61409d2c-c460-4273-8b55-84a92fad31f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":856664
+        "gn:id":856664,
+        "ovtr:id":"61409d2c-c460-4273-8b55-84a92fad31f6"
     },
     "wof:country":"RU",
     "wof:geomhash":"375d141e6cd5bee631ab7165dfdbcf4f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276359781,
-    "wof:lastmodified":1566621643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chicherino",
     "wof:parent_id":1108737719,
     "wof:placetype":"locality",

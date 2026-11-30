@@ -26,6 +26,12 @@
     "lbl:bbox":"29.89801,58.71378,29.93801,58.75378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339114998526: \"f9f512b6-b4bb-4471-a316-5419a58933d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":491751
+        "gn:id":491751,
+        "ovtr:id":"f9f512b6-b4bb-4471-a316-5419a58933d3"
     },
     "wof:country":"RU",
     "wof:geomhash":"e20b12814c08db01cfd2b2eade26de8a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293417105,
-    "wof:lastmodified":1566619317,
+    "wof:lastmodified":1796066469,
     "wof:name":"Smesheno",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

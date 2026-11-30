@@ -26,6 +26,12 @@
     "lbl:bbox":"39.5788,56.1986,39.6188,56.2386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076176860224: \"740249c6-66b3-46a7-a778-601a170081f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7077944
+        "gn:id":7077944,
+        "ovtr:id":"740249c6-66b3-46a7-a778-601a170081f5"
     },
     "wof:country":"RU",
     "wof:geomhash":"37c302d0fa056909141989e2202009e3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260112339,
-    "wof:lastmodified":1566626505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gridinka",
     "wof:parent_id":1108734527,
     "wof:placetype":"locality",

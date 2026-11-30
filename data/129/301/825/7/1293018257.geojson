@@ -26,6 +26,12 @@
     "lbl:bbox":"36.5276,56.5381,36.5676,56.5781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132771258775: \"9a6649f5-e360-4315-ad3f-7eed2d6e0c55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7601165
+        "gn:id":7601165,
+        "ovtr:id":"9a6649f5-e360-4315-ad3f-7eed2d6e0c55"
     },
     "wof:country":"RU",
     "wof:geomhash":"2f8dd5121dfeeb396c263ce065c2fd90",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1293018257,
-    "wof:lastmodified":1566618956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shestakovo",
     "wof:parent_id":890480051,
     "wof:placetype":"locality",

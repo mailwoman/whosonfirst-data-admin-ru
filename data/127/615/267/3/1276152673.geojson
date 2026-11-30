@@ -26,6 +26,12 @@
     "lbl:bbox":"39.69191,50.22991,39.73191,50.26991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380600131792: \"66a627fa-6e24-4136-a585-df8637912449\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":798127
+        "gn:id":798127,
+        "ovtr:id":"66a627fa-6e24-4136-a585-df8637912449"
     },
     "wof:country":"RU",
     "wof:geomhash":"2d04dbc9994a3d81875b6a83ad8d6ebe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276152673,
-    "wof:lastmodified":1566622327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivanchenkov",
     "wof:parent_id":1108736309,
     "wof:placetype":"locality",

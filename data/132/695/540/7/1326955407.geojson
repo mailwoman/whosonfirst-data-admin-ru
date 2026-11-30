@@ -26,6 +26,12 @@
     "lbl:bbox":"32.77571,54.45676,32.81571,54.49676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8003636018075: \"e8932a8c-fb24-443e-a56b-dae2d2a1eb93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488422
+        "gn:id":488422,
+        "ovtr:id":"e8932a8c-fb24-443e-a56b-dae2d2a1eb93"
     },
     "wof:country":"RU",
     "wof:geomhash":"f13f1cb46faf0524622e985745b4b5f6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326955407,
-    "wof:lastmodified":1566613592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khanino",
     "wof:parent_id":1108733593,
     "wof:placetype":"locality",

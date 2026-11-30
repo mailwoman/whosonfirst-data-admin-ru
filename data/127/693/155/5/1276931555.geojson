@@ -26,6 +26,12 @@
     "lbl:bbox":"36.53195,55.13304,36.57195,55.17304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809523879051: \"dcc4438f-7118-410c-899a-ac63b71b842c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816449
+        "gn:id":816449,
+        "ovtr:id":"dcc4438f-7118-410c-899a-ac63b71b842c"
     },
     "wof:country":"RU",
     "wof:geomhash":"7e2d41a1fcc4f7ab86bf07a72e36836b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276931555,
-    "wof:lastmodified":1566621625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vashutina",
     "wof:parent_id":890484205,
     "wof:placetype":"locality",

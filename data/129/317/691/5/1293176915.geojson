@@ -27,6 +27,12 @@
     "lbl:bbox":"46.01908,42.5257,46.05908,42.5657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814752785700: \"df456115-bbb5-4366-bc63-e3d8ea1e3343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475135
+        "gn:id":475135,
+        "ovtr:id":"df456115-bbb5-4366-bc63-e3d8ea1e3343"
     },
     "wof:country":"RU",
     "wof:geomhash":"99ab15b046b1bd6413257778164b122f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293176915,
-    "wof:lastmodified":1566620697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Gakvari",
     "wof:parent_id":1108733317,
     "wof:placetype":"locality",

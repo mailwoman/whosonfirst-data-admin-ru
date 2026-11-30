@@ -26,6 +26,12 @@
     "lbl:bbox":"43.14738,54.63136,43.18738,54.67136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876509111393: \"7b3b9700-707c-4300-8147-8233cad67676\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6658836
+        "gn:id":6658836,
+        "ovtr:id":"7b3b9700-707c-4300-8147-8233cad67676"
     },
     "wof:country":"RU",
     "wof:geomhash":"d3177cc737fff56fb585c98651f2252c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360312615,
-    "wof:lastmodified":1566629181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanaksyr'",
     "wof:parent_id":1108736975,
     "wof:placetype":"locality",

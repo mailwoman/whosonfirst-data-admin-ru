@@ -26,6 +26,12 @@
     "lbl:bbox":"43.2811,54.57472,43.3211,54.61472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203993607016: \"a150e00e-7dd0-4d20-9cad-00952d6cab21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6658535
+        "gn:id":6658535,
+        "ovtr:id":"a150e00e-7dd0-4d20-9cad-00952d6cab21"
     },
     "wof:country":"RU",
     "wof:geomhash":"81fde99f453028ce683451a7770e94ce",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343386815,
-    "wof:lastmodified":1566615721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyy Shukstelim",
     "wof:parent_id":1108736975,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.52225,45.64475,38.56225,45.68475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895548510904: \"bd5b41b8-bdb3-44d5-b7b4-bfdb6adc7361\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":525026
+        "gn:id":525026,
+        "ovtr:id":"bd5b41b8-bdb3-44d5-b7b4-bfdb6adc7361"
     },
     "wof:country":"RU",
     "wof:geomhash":"c48cf91baf49b42c2b97c5bc4208be97",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193075269,
-    "wof:lastmodified":1566625408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mashenskiy",
     "wof:parent_id":1108734203,
     "wof:placetype":"locality",

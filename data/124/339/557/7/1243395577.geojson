@@ -26,6 +26,12 @@
     "lbl:bbox":"33.51736,56.94956,33.55736,56.98956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210520489541: \"d8acf5ad-af8a-4118-92ea-13fda88df804\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":823377
+        "gn:id":823377,
+        "ovtr:id":"d8acf5ad-af8a-4118-92ea-13fda88df804"
     },
     "wof:country":"RU",
     "wof:geomhash":"8b6ac946a99c666b3c1c81c67142982e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243395577,
-    "wof:lastmodified":1566631346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podmosh'ye",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

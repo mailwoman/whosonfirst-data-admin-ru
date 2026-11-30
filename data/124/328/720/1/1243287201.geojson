@@ -26,6 +26,12 @@
     "lbl:bbox":"48.19845,54.05556,48.23845,54.09556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8098928483361: \"835f9c60-104b-429b-8526-0044e46f7906\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":506668
+        "gn:id":506668,
+        "ovtr:id":"835f9c60-104b-429b-8526-0044e46f7906"
     },
     "wof:country":"RU",
     "wof:geomhash":"9274eb6c4f11e16bb975c1c0f9690552",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243287201,
-    "wof:lastmodified":1566633141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponikiy Klyuch",
     "wof:parent_id":1108737165,
     "wof:placetype":"locality",

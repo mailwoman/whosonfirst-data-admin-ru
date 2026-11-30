@@ -26,6 +26,12 @@
     "lbl:bbox":"37.32567,54.16093,37.36567,54.20093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8871531200728: \"41136380-c118-4fba-b730-d83b5bb2cebd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502311
+        "gn:id":7502311,
+        "ovtr:id":"41136380-c118-4fba-b730-d83b5bb2cebd"
     },
     "wof:country":"RU",
     "wof:geomhash":"9955e60d409c05abe602743ed7c69a9a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344083495,
-    "wof:lastmodified":1566616550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Georgiyevo",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

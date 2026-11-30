@@ -26,6 +26,12 @@
     "lbl:bbox":"67.66021,55.48818,67.70021,55.52818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592591526727: \"2ee6910b-dfb0-4825-9038-7863c54b55c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1543603
+        "gn:id":1543603,
+        "ovtr:id":"2ee6910b-dfb0-4825-9038-7863c54b55c6"
     },
     "wof:country":"RU",
     "wof:geomhash":"c0b9163931dadec548381a6596a76bf8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243306169,
-    "wof:lastmodified":1566631273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhuralevka",
     "wof:parent_id":1108733195,
     "wof:placetype":"locality",

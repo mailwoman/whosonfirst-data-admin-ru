@@ -26,6 +26,12 @@
     "lbl:bbox":"43.36972,55.03152,43.40972,55.07152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701283442028: \"4404dfab-efc2-4c16-beec-afc2d54889da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481245
+        "gn:id":481245,
+        "ovtr:id":"4404dfab-efc2-4c16-beec-afc2d54889da"
     },
     "wof:country":"RU",
     "wof:geomhash":"a359155ae44ca5888308c0dd8a285123",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260107197,
-    "wof:lastmodified":1566626621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trudovoye",
     "wof:parent_id":890485359,
     "wof:placetype":"locality",

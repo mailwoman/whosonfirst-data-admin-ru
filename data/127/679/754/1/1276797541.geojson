@@ -26,6 +26,12 @@
     "lbl:bbox":"38.48815,57.90195,38.52815,57.94195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565717501936: \"0f31be15-6262-4d3a-b0cb-1666bf22bada\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573201
+        "gn:id":573201,
+        "ovtr:id":"0f31be15-6262-4d3a-b0cb-1666bf22bada"
     },
     "wof:country":"RU",
     "wof:geomhash":"b0e71b67d0e7a2a171b97ee211342431",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276797541,
-    "wof:lastmodified":1566622451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Vysokovo",
     "wof:parent_id":890480337,
     "wof:placetype":"locality",

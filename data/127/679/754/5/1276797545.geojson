@@ -26,6 +26,12 @@
     "lbl:bbox":"38.0481,53.7027,38.0881,53.7427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580524456948: \"698d90fd-2f50-4217-aa4a-6e02ed250c31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7457458
+        "gn:id":7457458,
+        "ovtr:id":"698d90fd-2f50-4217-aa4a-6e02ed250c31"
     },
     "wof:country":"RU",
     "wof:geomhash":"11c6545f85aa4e64aa2f8025c8c9a920",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276797545,
-    "wof:lastmodified":1566622451,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyy Pasad",
     "wof:parent_id":1108733029,
     "wof:placetype":"locality",

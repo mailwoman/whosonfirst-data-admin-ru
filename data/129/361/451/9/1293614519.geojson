@@ -27,6 +27,12 @@
     "lbl:bbox":"28.91363,59.60388,28.95363,59.64388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8168961063767: \"f6a37747-dbed-40ad-8e67-193f47ab493a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":523393
+        "gn:id":523393,
+        "ovtr:id":"f6a37747-dbed-40ad-8e67-193f47ab493a"
     },
     "wof:country":"RU",
     "wof:geomhash":"6061d3f307efc15a259d9c77e2983050",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293614519,
-    "wof:lastmodified":1566619910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naryadova",
     "wof:parent_id":890481557,
     "wof:placetype":"locality",

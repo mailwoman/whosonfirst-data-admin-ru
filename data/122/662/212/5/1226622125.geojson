@@ -27,6 +27,12 @@
     "lbl:bbox":"46.95147,42.82698,46.99147,42.86698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756482723994: \"fefb5075-3824-4c4b-a37a-828004acee0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":520739
+        "gn:id":520739,
+        "ovtr:id":"fefb5075-3824-4c4b-a37a-828004acee0d"
     },
     "wof:country":"RU",
     "wof:geomhash":"f8d88c9c60356b0c81683eb9ba475ba1",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1226622125,
-    "wof:lastmodified":1566636540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniye Ishkarty",
     "wof:parent_id":1108733125,
     "wof:placetype":"locality",

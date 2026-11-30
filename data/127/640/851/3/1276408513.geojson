@@ -26,6 +26,12 @@
     "lbl:bbox":"20.46045,54.63552,20.50045,54.67552",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319221090967: \"e332d064-20ab-4d6a-9292-9b687e9ec861\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825705
+        "gn:id":825705,
+        "ovtr:id":"e332d064-20ab-4d6a-9292-9b687e9ec861"
     },
     "wof:country":"RU",
     "wof:geomhash":"0868487c78993ae19eac8baf8c759ec5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276408513,
-    "wof:lastmodified":1566622276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novodorozhnyy",
     "wof:parent_id":1108733955,
     "wof:placetype":"locality",

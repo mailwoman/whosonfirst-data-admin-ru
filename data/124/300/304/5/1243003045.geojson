@@ -26,6 +26,12 @@
     "lbl:bbox":"34.54617,56.77566,34.58617,56.81566",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403365248457: \"e29b7b7c-6796-4cad-980f-06d777cfff94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":451923
+        "gn:id":451923,
+        "ovtr:id":"e29b7b7c-6796-4cad-980f-06d777cfff94"
     },
     "wof:country":"RU",
     "wof:geomhash":"ca26c03ed66166f2459895e2cf042ed5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243003045,
-    "wof:lastmodified":1566631124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novopetrovskoye",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

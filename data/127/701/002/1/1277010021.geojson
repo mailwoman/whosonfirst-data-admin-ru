@@ -26,6 +26,12 @@
     "lbl:bbox":"37.6023,55.24835,37.6423,55.28835",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599258788495: \"d7d78f02-fd77-4321-a8c8-77947423672d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6416076
+        "gn:id":6416076,
+        "ovtr:id":"d7d78f02-fd77-4321-a8c8-77947423672d"
     },
     "wof:country":"RU",
     "wof:geomhash":"e5b8218cab2dce87c500a7d5985d10d9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277010021,
-    "wof:lastmodified":1566620959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamarovo",
     "wof:parent_id":1108733213,
     "wof:placetype":"locality",

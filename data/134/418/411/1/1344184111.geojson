@@ -26,6 +26,12 @@
     "lbl:bbox":"35.1914,52.1419,35.2314,52.1819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202462819811: \"0d0f1641-e649-4b7f-93f0-7595815fcf7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":525130
+        "gn:id":525130,
+        "ovtr:id":"0d0f1641-e649-4b7f-93f0-7595815fcf7d"
     },
     "wof:country":"RU",
     "wof:geomhash":"b4a88473053139229140d85a2c51dc8a",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344184111,
-    "wof:lastmodified":1566617991,
+    "wof:lastmodified":1796066469,
     "wof:name":"Morshneva",
     "wof:parent_id":1108733379,
     "wof:placetype":"locality",

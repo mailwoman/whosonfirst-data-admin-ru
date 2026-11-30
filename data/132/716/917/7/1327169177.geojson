@@ -26,6 +26,12 @@
     "lbl:bbox":"54.31796,58.11252,54.35796,58.15252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357254651004: \"ba123036-5dde-4a00-9d5c-c4223dc48ae2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475040
+        "gn:id":475040,
+        "ovtr:id":"ba123036-5dde-4a00-9d5c-c4223dc48ae2"
     },
     "wof:country":"RU",
     "wof:geomhash":"11b26e08603063ecc7f08975d26c68f3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327169177,
-    "wof:lastmodified":1566614869,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Shabury",
     "wof:parent_id":1108737329,
     "wof:placetype":"locality",

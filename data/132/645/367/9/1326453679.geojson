@@ -26,6 +26,12 @@
     "lbl:bbox":"48.21707,53.98099,48.25707,54.02099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716875852838: \"bec28f91-eb99-4760-a4e7-f71e55343bdd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641131
+        "gn:id":6641131,
+        "ovtr:id":"bec28f91-eb99-4760-a4e7-f71e55343bdd"
     },
     "wof:country":"RU",
     "wof:geomhash":"14ca618b4b8f5ad804cf549a6a4e3a54",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326453679,
-    "wof:lastmodified":1566613264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lysogorskiy",
     "wof:parent_id":1108736989,
     "wof:placetype":"locality",

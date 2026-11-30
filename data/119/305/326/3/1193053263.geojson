@@ -26,6 +26,12 @@
     "lbl:bbox":"48.21967,55.40888,48.25967,55.44888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8149638974420: \"1bd7c2ef-b560-4868-9286-ce3906905d14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":497215
+        "gn:id":497215,
+        "ovtr:id":"1bd7c2ef-b560-4868-9286-ce3906905d14"
     },
     "wof:country":"RU",
     "wof:geomhash":"43b356fad4c40d1c6f34085440e1e37a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193053263,
-    "wof:lastmodified":1566625726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semikeyevo",
     "wof:parent_id":1108734189,
     "wof:placetype":"locality",

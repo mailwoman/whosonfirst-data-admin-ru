@@ -26,6 +26,12 @@
     "lbl:bbox":"41.45505,59.38052,41.49505,59.42052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080062101013: \"94b90b35-3921-484f-8e42-a2f12504c07f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474879
+        "gn:id":474879,
+        "ovtr:id":"94b90b35-3921-484f-8e42-a2f12504c07f"
     },
     "wof:country":"RU",
     "wof:geomhash":"c89c626a7f4376a819876260ead0f398",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259407929,
-    "wof:lastmodified":1566633775,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Pochinok",
     "wof:parent_id":1108735115,
     "wof:placetype":"locality",

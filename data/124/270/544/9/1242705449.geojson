@@ -26,6 +26,12 @@
     "lbl:bbox":"63.09865,57.43879,63.13865,57.47879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974298309009: \"218f7388-c206-40f6-997d-691d5b37bd30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6853097
+        "gn:id":6853097,
+        "ovtr:id":"218f7388-c206-40f6-997d-691d5b37bd30"
     },
     "wof:country":"RU",
     "wof:geomhash":"a791353028b8bed7f0ad572f576e2790",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242705449,
-    "wof:lastmodified":1566632470,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baganova",
     "wof:parent_id":1108734011,
     "wof:placetype":"locality",

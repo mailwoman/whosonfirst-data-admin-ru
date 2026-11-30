@@ -26,6 +26,12 @@
     "lbl:bbox":"37.18,57.31333,37.22,57.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796575373751: \"4dd53cc0-9923-401d-aa99-ccf8efabf8de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":499427
+        "gn:id":499427,
+        "ovtr:id":"4dd53cc0-9923-401d-aa99-ccf8efabf8de"
     },
     "wof:country":"RU",
     "wof:geomhash":"2c99b72d1e0f944d902a01dc2b22a4c6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209939925,
-    "wof:lastmodified":1566624401,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Safronovo",
     "wof:parent_id":890485689,
     "wof:placetype":"locality",

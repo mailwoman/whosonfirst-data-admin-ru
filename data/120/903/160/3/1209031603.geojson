@@ -26,6 +26,12 @@
     "lbl:bbox":"35.83915,55.878,35.87915,55.918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428364746469: \"ba668a56-ea04-4507-b07b-bd280d03099c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":814053
+        "gn:id":814053,
+        "ovtr:id":"ba668a56-ea04-4507-b07b-bd280d03099c"
     },
     "wof:country":"RU",
     "wof:geomhash":"99ec53ac380a748b130bb411f18842f7",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209031603,
-    "wof:lastmodified":1566624272,
+    "wof:lastmodified":1796066469,
     "wof:name":"Milovanye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

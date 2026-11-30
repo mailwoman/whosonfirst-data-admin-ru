@@ -26,6 +26,12 @@
     "lbl:bbox":"40.4144,54.5963,40.4544,54.6363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418668532709: \"c269cda8-c73e-4903-9a38-876ff1f94ed8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7688026
+        "gn:id":7688026,
+        "ovtr:id":"c269cda8-c73e-4903-9a38-876ff1f94ed8"
     },
     "wof:country":"RU",
     "wof:geomhash":"dfea7dbb75b353c81f24a5932acdab62",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226779491,
-    "wof:lastmodified":1566636246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leskhoz",
     "wof:parent_id":1108736777,
     "wof:placetype":"locality",

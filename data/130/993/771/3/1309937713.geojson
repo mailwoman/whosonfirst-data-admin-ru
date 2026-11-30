@@ -27,6 +27,12 @@
     "lbl:bbox":"68.56333,58.29667,68.60333,58.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387547907347: \"1a16ee3f-5584-43b2-8f8d-1ec71ff87d36\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487475
+        "gn:id":1487475,
+        "ovtr:id":"1a16ee3f-5584-43b2-8f8d-1ec71ff87d36"
     },
     "wof:country":"RU",
     "wof:geomhash":"b71323036877710560b56052b8d559dd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309937713,
-    "wof:lastmodified":1566630170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Aremzyany",
     "wof:parent_id":890485663,
     "wof:placetype":"locality",

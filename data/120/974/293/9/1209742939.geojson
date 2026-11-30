@@ -26,6 +26,12 @@
     "lbl:bbox":"42.90265,56.7643,42.94265,56.8043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8060556193797: \"9a9b3685-712f-4889-a9af-db115a8b5c60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609624
+        "gn:id":6609624,
+        "ovtr:id":"9a9b3685-712f-4889-a9af-db115a8b5c60"
     },
     "wof:country":"RU",
     "wof:geomhash":"0ac8f2896220e5b92e9d4761d82f0178",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209742939,
-    "wof:lastmodified":1566624871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Yakunino",
     "wof:parent_id":1108733287,
     "wof:placetype":"locality",

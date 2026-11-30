@@ -26,6 +26,12 @@
     "lbl:bbox":"37.09667,59.39667,37.13667,59.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001229963558: \"24249e18-ebeb-4918-b638-d711b4917532\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":480866
+        "gn:id":480866,
+        "ovtr:id":"24249e18-ebeb-4918-b638-d711b4917532"
     },
     "wof:country":"RU",
     "wof:geomhash":"8cf87b342d311969ffa8a3cd77474458",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327047247,
-    "wof:lastmodified":1566614006,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsipilevo",
     "wof:parent_id":1108734179,
     "wof:placetype":"locality",

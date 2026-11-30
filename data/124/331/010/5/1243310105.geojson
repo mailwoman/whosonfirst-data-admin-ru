@@ -26,6 +26,12 @@
     "lbl:bbox":"86.161,54.4263,86.201,54.4663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8676466808848: \"f0c32e28-4e9c-4394-9ad6-1b118f7cf971\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1496804
+        "gn:id":1496804,
+        "ovtr:id":"f0c32e28-4e9c-4394-9ad6-1b118f7cf971"
     },
     "wof:country":"RU",
     "wof:geomhash":"96de454e7655102d8fcdba3844d4e960",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1243310105,
-    "wof:lastmodified":1566631250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novorossiyska",
     "wof:parent_id":890485439,
     "wof:placetype":"locality",

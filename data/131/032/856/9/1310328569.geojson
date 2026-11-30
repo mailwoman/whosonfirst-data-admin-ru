@@ -26,6 +26,12 @@
     "lbl:bbox":"30.1643,57.7798,30.2043,57.8198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134972275620: \"c439a645-88cc-40e2-b5bb-bf4042bf713f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468319
+        "gn:id":468319,
+        "ovtr:id":"c439a645-88cc-40e2-b5bb-bf4042bf713f"
     },
     "wof:country":"RU",
     "wof:geomhash":"9d22114d640bf8fef7d965cb6d70e0c8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310328569,
-    "wof:lastmodified":1566628649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yegol'skoye",
     "wof:parent_id":1108733385,
     "wof:placetype":"locality",

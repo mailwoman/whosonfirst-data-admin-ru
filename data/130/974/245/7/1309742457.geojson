@@ -26,6 +26,12 @@
     "lbl:bbox":"36.37556,53.4055,36.41556,53.4455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261526047017: \"e8ee08eb-fe0f-4f1d-8fa5-35736285a92e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820920
+        "gn:id":820920,
+        "ovtr:id":"e8ee08eb-fe0f-4f1d-8fa5-35736285a92e"
     },
     "wof:country":"RU",
     "wof:geomhash":"00560749c6bba384df5fe9c8edf85f8b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309742457,
-    "wof:lastmodified":1566630360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Ushcherevo",
     "wof:parent_id":1108735081,
     "wof:placetype":"locality",

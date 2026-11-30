@@ -26,6 +26,12 @@
     "lbl:bbox":"39.77606,50.20168,39.81606,50.24168",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565573389640: \"eff8c22f-ad7f-4c95-a68b-3882cda29f5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":798137
+        "gn:id":798137,
+        "ovtr:id":"eff8c22f-ad7f-4c95-a68b-3882cda29f5f"
     },
     "wof:country":"RU",
     "wof:geomhash":"c2bc807f000484b3d4b983a531ca7467",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327061893,
-    "wof:lastmodified":1566612883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikanorovka",
     "wof:parent_id":1108736309,
     "wof:placetype":"locality",

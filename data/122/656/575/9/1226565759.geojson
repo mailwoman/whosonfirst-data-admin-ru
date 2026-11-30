@@ -26,6 +26,12 @@
     "lbl:bbox":"42.94555,56.7903,42.98555,56.8303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900287344614: \"32baa551-b938-495a-b2ea-6f69ea43e522\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609666
+        "gn:id":6609666,
+        "ovtr:id":"32baa551-b938-495a-b2ea-6f69ea43e522"
     },
     "wof:country":"RU",
     "wof:geomhash":"bd9a5f1e924f2a56ded8511b9354b217",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226565759,
-    "wof:lastmodified":1566635150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Varakino",
     "wof:parent_id":1108733287,
     "wof:placetype":"locality",

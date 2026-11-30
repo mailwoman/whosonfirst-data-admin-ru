@@ -26,6 +26,12 @@
     "lbl:bbox":"36.42851,54.5156,36.46851,54.5556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675614501616: \"0c48132a-68b2-42d3-ada8-6ee494689774\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6651623
+        "gn:id":6651623,
+        "ovtr:id":"0c48132a-68b2-42d3-ada8-6ee494689774"
     },
     "wof:country":"RU",
     "wof:geomhash":"e3a0e36eaffecfb8f6c74149553a5376",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293646219,
-    "wof:lastmodified":1566619023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nezymayevo",
     "wof:parent_id":890483063,
     "wof:placetype":"locality",

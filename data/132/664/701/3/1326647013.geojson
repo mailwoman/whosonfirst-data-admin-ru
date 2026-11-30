@@ -26,6 +26,12 @@
     "lbl:bbox":"86.1796,56.87035,86.2196,56.91035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742101589979: \"5bccd722-4ea9-4bd6-9933-9e053b2cfac6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1509330
+        "gn:id":1509330,
+        "ovtr:id":"5bccd722-4ea9-4bd6-9933-9e053b2cfac6"
     },
     "wof:country":"RU",
     "wof:geomhash":"7edf27b65e0bc1c5e5af29c3df602b78",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326647013,
-    "wof:lastmodified":1566614382,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shedorokhovo",
     "wof:parent_id":1108732801,
     "wof:placetype":"locality",

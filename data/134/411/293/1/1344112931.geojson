@@ -26,6 +26,12 @@
     "lbl:bbox":"21.86861,54.62547,21.90861,54.66547",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783416693126: \"59da5c88-b66b-448f-93da-413a21147c64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825978
+        "gn:id":825978,
+        "ovtr:id":"59da5c88-b66b-448f-93da-413a21147c64"
     },
     "wof:country":"RU",
     "wof:geomhash":"a872b420258a617594aaf59eafddb6d5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344112931,
-    "wof:lastmodified":1566617894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timofeyevka",
     "wof:parent_id":1108733251,
     "wof:placetype":"locality",

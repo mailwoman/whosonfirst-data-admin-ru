@@ -26,6 +26,12 @@
     "lbl:bbox":"41.43573,57.49821,41.47573,57.53821",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416733442586: \"23eae154-7d18-485b-8163-452d768b0901\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6283216
+        "gn:id":6283216,
+        "ovtr:id":"23eae154-7d18-485b-8163-452d768b0901"
     },
     "wof:country":"RU",
     "wof:geomhash":"d7401ee01e20dafcc9f1116e32685f98",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277115269,
-    "wof:lastmodified":1566623085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novopanovo",
     "wof:parent_id":890485451,
     "wof:placetype":"locality",

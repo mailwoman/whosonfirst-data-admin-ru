@@ -26,6 +26,12 @@
     "lbl:bbox":"43.42246,56.16202,43.46246,56.20202",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804260390085: \"95ae3974-6678-4f8f-8ed9-23e630543199\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":550870
+        "gn:id":550870,
+        "ovtr:id":"95ae3974-6678-4f8f-8ed9-23e630543199"
     },
     "wof:country":"RU",
     "wof:geomhash":"2ab7a7f3e08cfcba0029c010af0b0d57",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343289057,
-    "wof:lastmodified":1566618319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khabarskoye",
     "wof:parent_id":1108733035,
     "wof:placetype":"locality",

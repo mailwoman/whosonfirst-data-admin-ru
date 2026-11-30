@@ -26,6 +26,12 @@
     "lbl:bbox":"107.20055,51.30639,107.24055,51.34639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033431292056: \"f71ea360-695a-480f-a775-59f9ab196ba2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2013545
+        "gn:id":2013545,
+        "ovtr:id":"f71ea360-695a-480f-a775-59f9ab196ba2"
     },
     "wof:country":"RU",
     "wof:geomhash":"e43dcf52821126b9521dc9ecb0f1d6e8",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326607383,
-    "wof:lastmodified":1566613433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Zhirim",
     "wof:parent_id":1108736935,
     "wof:placetype":"locality",

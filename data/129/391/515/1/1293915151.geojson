@@ -26,6 +26,12 @@
     "lbl:bbox":"32.39501,55.48789,32.43501,55.52789",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623588636570: \"bb5f093f-68ea-4966-8814-6acce1176111\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475765
+        "gn:id":475765,
+        "ovtr:id":"bb5f093f-68ea-4966-8814-6acce1176111"
     },
     "wof:country":"RU",
     "wof:geomhash":"f31a9a302cac13c62737b0b6992eda45",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293915151,
-    "wof:lastmodified":1566618814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Vereshkovichi",
     "wof:parent_id":1108733429,
     "wof:placetype":"locality",

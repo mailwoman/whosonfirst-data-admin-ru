@@ -26,6 +26,12 @@
     "lbl:bbox":"37.26337,53.17502,37.30337,53.21502",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691215167412: \"33057d55-25fb-46b3-a684-e872764163d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821471
+        "gn:id":821471,
+        "ovtr:id":"33057d55-25fb-46b3-a684-e872764163d4"
     },
     "wof:country":"RU",
     "wof:geomhash":"5fa0a11f42b6c32db69a075aa4b5b53b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243294091,
-    "wof:lastmodified":1566632997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lutavinovo",
     "wof:parent_id":1108734595,
     "wof:placetype":"locality",

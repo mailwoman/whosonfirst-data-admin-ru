@@ -26,6 +26,12 @@
     "lbl:bbox":"34.94201,56.61241,34.98201,56.65241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8153727453788: \"f6baa20b-e5eb-43db-927f-7884d03f1694\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":477144
+        "gn:id":477144,
+        "ovtr:id":"f6baa20b-e5eb-43db-927f-7884d03f1694"
     },
     "wof:country":"RU",
     "wof:geomhash":"45ec36a8670a8c8427e20d07c127cf3e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293900731,
-    "wof:lastmodified":1566619061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaneyevo",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

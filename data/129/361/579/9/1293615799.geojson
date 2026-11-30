@@ -26,6 +26,12 @@
     "lbl:bbox":"41.40893,53.57274,41.44893,53.61274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104589151531: \"09923d8c-dab8-4a90-a33d-89292280d4f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468156
+        "gn:id":468156,
+        "ovtr:id":"09923d8c-dab8-4a90-a33d-89292280d4f7"
     },
     "wof:country":"RU",
     "wof:geomhash":"9d8f82216d45121134922358a1710755",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293615799,
-    "wof:lastmodified":1566619924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yekaterinovka",
     "wof:parent_id":1108735203,
     "wof:placetype":"locality",

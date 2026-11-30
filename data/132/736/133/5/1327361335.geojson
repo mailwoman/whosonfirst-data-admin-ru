@@ -26,6 +26,12 @@
     "lbl:bbox":"48.37518,54.78184,48.41518,54.82184",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626372607065: \"b9eecb68-a5ef-4bff-8203-f9ba8ba82f3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488114
+        "gn:id":488114,
+        "ovtr:id":"b9eecb68-a5ef-4bff-8203-f9ba8ba82f3e"
     },
     "wof:country":"RU",
     "wof:geomhash":"8bbf265fbc344ea2a21853186844f20d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327361335,
-    "wof:lastmodified":1566612973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryye Burunduki",
     "wof:parent_id":890487943,
     "wof:placetype":"locality",

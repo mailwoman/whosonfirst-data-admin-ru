@@ -26,6 +26,12 @@
     "lbl:bbox":"39.64255,59.2365,39.68255,59.2765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904090736215: \"418732e5-8345-44df-bd34-7587aca57130\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495296
+        "gn:id":7495296,
+        "ovtr:id":"418732e5-8345-44df-bd34-7587aca57130"
     },
     "wof:country":"RU",
     "wof:geomhash":"60364c959e6cd1753f97d8106e221895",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242704803,
-    "wof:lastmodified":1566632498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vovykino",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

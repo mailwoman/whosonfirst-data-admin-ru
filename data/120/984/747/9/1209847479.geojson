@@ -26,6 +26,12 @@
     "lbl:bbox":"34.85965,55.81343,34.89965,55.85343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768768996250: \"efdd9f53-7770-4cb9-8f19-dde9fef97c6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7435841
+        "gn:id":7435841,
+        "ovtr:id":"efdd9f53-7770-4cb9-8f19-dde9fef97c6e"
     },
     "wof:country":"RU",
     "wof:geomhash":"84562dcca82797983814fba2c723cde0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209847479,
-    "wof:lastmodified":1566623664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rugotino",
     "wof:parent_id":890483073,
     "wof:placetype":"locality",

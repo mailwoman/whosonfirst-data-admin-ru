@@ -26,6 +26,12 @@
     "lbl:bbox":"40.7321,51.1243,40.7721,51.1643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888467970117: \"e9d6df38-1d7d-407d-a59d-f5547cdb6d39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7751676
+        "gn:id":7751676,
+        "ovtr:id":"e9d6df38-1d7d-407d-a59d-f5547cdb6d39"
     },
     "wof:country":"RU",
     "wof:geomhash":"546c7ddae0a59d3ec601c6662ac03440",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226474233,
-    "wof:lastmodified":1566635999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Noven'ki",
     "wof:parent_id":1108736927,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"36.7922,52.4315,36.8322,52.4715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503939651428: \"124f425e-92de-4c1d-a70e-27254122dc2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7451644
+        "gn:id":7451644,
+        "ovtr:id":"124f425e-92de-4c1d-a70e-27254122dc2b"
     },
     "wof:country":"RU",
     "wof:geomhash":"ddc34559f6835a4123eb9d76e38ac1f7",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209339727,
-    "wof:lastmodified":1566624746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhososen'ye Vtoraya Sredina",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

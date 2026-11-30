@@ -26,6 +26,12 @@
     "lbl:bbox":"53.19978,56.47643,53.23978,56.51643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682393580155: \"a071067d-8c76-448f-8a64-96ad24b61c08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475368
+        "gn:id":475368,
+        "ovtr:id":"a071067d-8c76-448f-8a64-96ad24b61c08"
     },
     "wof:country":"RU",
     "wof:geomhash":"2870a1691728dbc21708a51873895fa0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344193283,
-    "wof:lastmodified":1566617833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Kechevo",
     "wof:parent_id":890478285,
     "wof:placetype":"locality",

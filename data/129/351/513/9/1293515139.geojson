@@ -26,6 +26,12 @@
     "lbl:bbox":"37.34806,54.32152,37.38806,54.36152",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648154250283: \"8c33fd1f-d38f-4205-8955-85d4a0d7a5de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":477025
+        "gn:id":477025,
+        "ovtr:id":"8c33fd1f-d38f-4205-8955-85d4a0d7a5de"
     },
     "wof:country":"RU",
     "wof:geomhash":"5c6fe94f474356468a63a4a6eba990a0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293515139,
-    "wof:lastmodified":1566620252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varfolomeyevo",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.1282,61.78451,39.1682,61.82451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8647075365784: \"7f3fbff8-6c80-43de-848f-fc04d5e9c74b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":584176
+        "gn:id":584176,
+        "ovtr:id":"7f3fbff8-6c80-43de-848f-fc04d5e9c74b"
     },
     "wof:country":"RU",
     "wof:geomhash":"6b2d00367682f97aaf952a10c9e17669",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293022303,
-    "wof:lastmodified":1566620421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Afanasovskaya",
     "wof:parent_id":890482625,
     "wof:placetype":"locality",

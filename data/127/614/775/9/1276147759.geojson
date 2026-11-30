@@ -26,6 +26,12 @@
     "lbl:bbox":"35.6418,50.9795,35.6818,51.0195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035514058368: \"e869cefd-debd-4c2f-b984-b27718163b33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7687432
+        "gn:id":7687432,
+        "ovtr:id":"e869cefd-debd-4c2f-b984-b27718163b33"
     },
     "wof:country":"RU",
     "wof:geomhash":"72a2a6c5ca58e671df272aea1ef0e167",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276147759,
-    "wof:lastmodified":1566622023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Radutino",
     "wof:parent_id":1108732963,
     "wof:placetype":"locality",

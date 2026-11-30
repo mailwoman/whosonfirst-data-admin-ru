@@ -26,6 +26,12 @@
     "lbl:bbox":"34.87399,58.41231,34.91399,58.45231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022048975838: \"fdb09322-b69d-4eb1-b4de-a03f0097e6fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":518923
+        "gn:id":518923,
+        "ovtr:id":"fdb09322-b69d-4eb1-b4de-a03f0097e6fc"
     },
     "wof:country":"RU",
     "wof:geomhash":"6c3461da1b586240548f6241ddc1c128",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242998101,
-    "wof:lastmodified":1566632836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Dolgoye",
     "wof:parent_id":1108735211,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.2536,56.75656,42.2936,56.79656",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064068768679: \"dec3d7e8-ac0e-4972-820b-c9b1977fc365\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608973
+        "gn:id":6608973,
+        "ovtr:id":"dec3d7e8-ac0e-4972-820b-c9b1977fc365"
     },
     "wof:country":"RU",
     "wof:geomhash":"bc1b7726827bd9fb60aac7b97ee149d4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326593883,
-    "wof:lastmodified":1566613471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barskoye",
     "wof:parent_id":1108735751,
     "wof:placetype":"locality",

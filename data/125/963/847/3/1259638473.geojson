@@ -26,6 +26,12 @@
     "lbl:bbox":"35.67152,54.69766,35.71152,54.73766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921065752962: \"97288b58-a58c-4d5a-9d4f-1904ae813dc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816622
+        "gn:id":816622,
+        "ovtr:id":"97288b58-a58c-4d5a-9d4f-1904ae813dc1"
     },
     "wof:country":"RU",
     "wof:geomhash":"380f1558406b11a24c554c202c14a148",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259638473,
-    "wof:lastmodified":1566633444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kupiyanovo",
     "wof:parent_id":890484207,
     "wof:placetype":"locality",

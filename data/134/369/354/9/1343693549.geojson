@@ -26,6 +26,12 @@
     "lbl:bbox":"39.13846,54.87096,39.17846,54.91096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514631741298: \"1c6d325f-63bf-4571-9e84-8334d55c0cae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471131
+        "gn:id":471131,
+        "ovtr:id":"1c6d325f-63bf-4571-9e84-8334d55c0cae"
     },
     "wof:country":"RU",
     "wof:geomhash":"8d1b94c07b0b088f5c18357b14a8fb8e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343693549,
-    "wof:lastmodified":1566617581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vrachevo",
     "wof:parent_id":1108734991,
     "wof:placetype":"locality",

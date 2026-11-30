@@ -26,6 +26,12 @@
     "lbl:bbox":"39.0762,53.9499,39.1162,53.9899",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831774269070: \"e3a2561c-1ed0-4dab-938b-a2b996990a82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7450202
+        "gn:id":7450202,
+        "ovtr:id":"e3a2561c-1ed0-4dab-938b-a2b996990a82"
     },
     "wof:country":"RU",
     "wof:geomhash":"f681b6c4df864804f4852af76a814c64",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209442227,
-    "wof:lastmodified":1566625112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poselok Otdeleniya Imeni Kalinina Sel'skokhozyaystvennogo Predpriyatiya Vozrozhdeniye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

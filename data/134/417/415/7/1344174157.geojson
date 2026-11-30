@@ -26,6 +26,12 @@
     "lbl:bbox":"44.905,56.00056,44.945,56.04056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8079591595465: \"39ff0e12-5f05-4252-a95b-e6a761d6816d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6418518
+        "gn:id":6418518,
+        "ovtr:id":"39ff0e12-5f05-4252-a95b-e6a761d6816d"
     },
     "wof:country":"RU",
     "wof:geomhash":"0331a938c6a95521e46bfa423230caac",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344174157,
-    "wof:lastmodified":1566617855,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barannikova",
     "wof:parent_id":890485349,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"46.03171,42.51602,46.07171,42.55602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366301105300: \"19e57243-718d-4066-8ef8-828da3dfa389\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":520748
+        "gn:id":520748,
+        "ovtr:id":"19e57243-718d-4066-8ef8-828da3dfa389"
     },
     "wof:country":"RU",
     "wof:geomhash":"9b064021fb145be0c7ed6db5c9caf435",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293665173,
-    "wof:lastmodified":1566619950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniye Gakvari",
     "wof:parent_id":1108733317,
     "wof:placetype":"locality",

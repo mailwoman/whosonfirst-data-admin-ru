@@ -26,6 +26,12 @@
     "lbl:bbox":"37.9367,57.9742,37.9767,58.0142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514513274327: \"6d35ef98-8014-4076-955e-de1e4420e331\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":511267
+        "gn:id":511267,
+        "ovtr:id":"6d35ef98-8014-4076-955e-de1e4420e331"
     },
     "wof:country":"RU",
     "wof:geomhash":"1600bbb4553112f4a122d74330b12662",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276675455,
-    "wof:lastmodified":1566621604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perevovskaya",
     "wof:parent_id":890487131,
     "wof:placetype":"locality",

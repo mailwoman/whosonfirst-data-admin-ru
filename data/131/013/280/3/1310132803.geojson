@@ -26,6 +26,12 @@
     "lbl:bbox":"33.79173,56.60351,33.83173,56.64351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8989375815682: \"9d139e4d-4fce-4a4e-81e3-1fcd1e55090b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822855
+        "gn:id":822855,
+        "ovtr:id":"9d139e4d-4fce-4a4e-81e3-1fcd1e55090b"
     },
     "wof:country":"RU",
     "wof:geomhash":"91b04c1cc6f2d837283b0b06fa93b92e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310132803,
-    "wof:lastmodified":1566627662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuleshkha",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.19534,57.01936,41.23534,57.05936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518277737544: \"7053760a-92d7-4304-b410-aefc8bda5972\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":543590
+        "gn:id":543590,
+        "ovtr:id":"7053760a-92d7-4304-b410-aefc8bda5972"
     },
     "wof:country":"RU",
     "wof:geomhash":"c5a45a9a54a984fb1778f3d6030b7528",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242932005,
-    "wof:lastmodified":1566631889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kottsino",
     "wof:parent_id":890481975,
     "wof:placetype":"locality",

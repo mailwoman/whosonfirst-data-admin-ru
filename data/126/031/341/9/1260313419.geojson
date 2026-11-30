@@ -26,6 +26,12 @@
     "lbl:bbox":"34.72714,58.19341,34.76714,58.23341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787995619068: \"7e8334f7-8f27-4b51-91fc-11bacc811d8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":558961
+        "gn:id":558961,
+        "ovtr:id":"7e8334f7-8f27-4b51-91fc-11bacc811d8c"
     },
     "wof:country":"RU",
     "wof:geomhash":"77a4f81fdc2d33bf900f61ad7fc10595",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260313419,
-    "wof:lastmodified":1566626245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grechnevo",
     "wof:parent_id":1108737137,
     "wof:placetype":"locality",

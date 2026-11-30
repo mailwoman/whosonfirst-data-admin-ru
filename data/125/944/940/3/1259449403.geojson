@@ -26,6 +26,12 @@
     "lbl:bbox":"47.18758,42.37038,47.22758,42.41038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212772625559: \"2020547e-1e10-4d34-8aeb-221a1c2697b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":869220
+        "gn:id":869220,
+        "ovtr:id":"2020547e-1e10-4d34-8aeb-221a1c2697b4"
     },
     "wof:country":"RU",
     "wof:geomhash":"6fa7ed484818533bfa89bc725accf1f5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259449403,
-    "wof:lastmodified":1566634435,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniye Ubekimakhi",
     "wof:parent_id":1108734935,
     "wof:placetype":"locality",

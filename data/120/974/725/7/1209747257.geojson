@@ -26,6 +26,12 @@
     "lbl:bbox":"30.20879,60.36359,30.24879,60.40359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887713302552: \"e0aac0fa-9470-4582-b1bd-0afbf9169c85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":487792
+        "gn:id":487792,
+        "ovtr:id":"e0aac0fa-9470-4582-b1bd-0afbf9169c85"
     },
     "wof:country":"RU",
     "wof:geomhash":"b7d0d7a684deb6b8639e646f6806367f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209747257,
-    "wof:lastmodified":1566624877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Steklyannaya",
     "wof:parent_id":890480071,
     "wof:placetype":"locality",

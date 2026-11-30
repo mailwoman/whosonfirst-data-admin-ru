@@ -26,6 +26,12 @@
     "lbl:bbox":"35.34199,52.67006,35.38199,52.71006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655086373975: \"bf5c9bad-4848-4bdf-81e5-e6491e7728e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818623
+        "gn:id":818623,
+        "ovtr:id":"bf5c9bad-4848-4bdf-81e5-e6491e7728e5"
     },
     "wof:country":"RU",
     "wof:geomhash":"1986f1b62827328f0885d4c99df1774c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326661951,
-    "wof:lastmodified":1566613481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yen'shino",
     "wof:parent_id":1108736727,
     "wof:placetype":"locality",

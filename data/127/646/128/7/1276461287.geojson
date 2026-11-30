@@ -26,6 +26,12 @@
     "lbl:bbox":"38.18846,55.0272,38.22846,55.0672",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714799026309: \"dde2a924-4542-422c-968b-4c0cd40541e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":546829
+        "gn:id":546829,
+        "ovtr:id":"dde2a924-4542-422c-968b-4c0cd40541e4"
     },
     "wof:country":"RU",
     "wof:geomhash":"0347dadd646d2c0fe462c70083fb41a5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276461287,
-    "wof:lastmodified":1566622406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kochkarevo",
     "wof:parent_id":890487149,
     "wof:placetype":"locality",

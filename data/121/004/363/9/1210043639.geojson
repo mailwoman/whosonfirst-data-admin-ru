@@ -26,6 +26,12 @@
     "lbl:bbox":"41.45215,56.36343,41.49215,56.40343",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8649700353771: \"21d4f0ad-ba07-49d9-aa3a-11eb553040c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6422464
+        "gn:id":6422464,
+        "ovtr:id":"21d4f0ad-ba07-49d9-aa3a-11eb553040c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"a793a5abc3cfea931584b72a06ff6bd2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1210043639,
-    "wof:lastmodified":1566625281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dostizheniye",
     "wof:parent_id":890479257,
     "wof:placetype":"locality",

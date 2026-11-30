@@ -26,6 +26,12 @@
     "lbl:bbox":"30.96928,55.6175,31.00928,55.6575",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520042869339: \"81c62319-3390-45c5-b202-44a4cbb80ee1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":811423
+        "gn:id":811423,
+        "ovtr:id":"81c62319-3390-45c5-b202-44a4cbb80ee1"
     },
     "wof:country":"RU",
     "wof:geomhash":"59938b5efa91599dbfb78dc9d48fdd7e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209747767,
-    "wof:lastmodified":1566624881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zamosh'ye",
     "wof:parent_id":1108737323,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.74722,53.9575,32.78722,53.9975",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292251310688: \"b534d57b-cdf5-4c35-afa0-05b0cdd20215\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817929
+        "gn:id":817929,
+        "ovtr:id":"b534d57b-cdf5-4c35-afa0-05b0cdd20215"
     },
     "wof:country":"RU",
     "wof:geomhash":"22b30618c6b20c68c9b43f2fae773785",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242805397,
-    "wof:lastmodified":1566631497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Snigirevo",
     "wof:parent_id":890485717,
     "wof:placetype":"locality",

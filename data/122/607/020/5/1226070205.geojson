@@ -26,6 +26,12 @@
     "lbl:bbox":"35.41306,56.76648,35.45306,56.80648",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662018935732: \"70be2416-19d6-4add-9dff-671fd600babc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465852
+        "gn:id":465852,
+        "ovtr:id":"70be2416-19d6-4add-9dff-671fd600babc"
     },
     "wof:country":"RU",
     "wof:geomhash":"d2fc72f72ff2b680f77aaf25cdd4e017",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226070205,
-    "wof:lastmodified":1566636630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaborov'ye",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

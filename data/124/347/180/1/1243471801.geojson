@@ -26,6 +26,12 @@
     "lbl:bbox":"37.01314,52.62499,37.05314,52.66499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177336941180: \"aaae8c2c-c461-472e-9fdb-88c4aa51a76a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":470657
+        "gn:id":470657,
+        "ovtr:id":"aaae8c2c-c461-472e-9fdb-88c4aa51a76a"
     },
     "wof:country":"RU",
     "wof:geomhash":"f78b92c41cd270ff1f08291410a2236d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243471801,
-    "wof:lastmodified":1566632109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyazovatoye",
     "wof:parent_id":1108735917,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.58982,55.55308,34.62982,55.59308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611865380858: \"d58d83c5-0bfe-4be2-842c-5ed4040e1ac5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7426687
+        "gn:id":7426687,
+        "ovtr:id":"d58d83c5-0bfe-4be2-842c-5ed4040e1ac5"
     },
     "wof:country":"RU",
     "wof:geomhash":"d33a38c330c3f40027e0e598307211c9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293514327,
-    "wof:lastmodified":1566620244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anufriyevskaya Sloboda",
     "wof:parent_id":1108735495,
     "wof:placetype":"locality",

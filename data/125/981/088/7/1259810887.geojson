@@ -26,6 +26,12 @@
     "lbl:bbox":"42.19341,51.70959,42.23341,51.74959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451434664877: \"a6b9f7c4-7c36-42f9-bc34-481f25528dc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":802661
+        "gn:id":802661,
+        "ovtr:id":"a6b9f7c4-7c36-42f9-bc34-481f25528dc1"
     },
     "wof:country":"RU",
     "wof:geomhash":"a399270ef3a850bf87a2d2d36199a79a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259810887,
-    "wof:lastmodified":1566634526,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pleshkino",
     "wof:parent_id":1108735231,
     "wof:placetype":"locality",

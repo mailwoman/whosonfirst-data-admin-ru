@@ -26,6 +26,12 @@
     "lbl:bbox":"31.18973,56.23647,31.22973,56.27647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627137836182: \"9978aed4-c9d0-4e65-8596-1e60a061c02f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465182
+        "gn:id":465182,
+        "ovtr:id":"9978aed4-c9d0-4e65-8596-1e60a061c02f"
     },
     "wof:country":"RU",
     "wof:geomhash":"a1b048e562f40d0089e600eb0c90f571",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310536509,
-    "wof:lastmodified":1566627963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaluch'ye",
     "wof:parent_id":1108734801,
     "wof:placetype":"locality",

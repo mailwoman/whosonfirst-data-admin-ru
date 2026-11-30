@@ -26,6 +26,12 @@
     "lbl:bbox":"35.26269,56.02209,35.30269,56.06209",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814295248593: \"ac7359b2-6735-43e6-a8d9-8c62d824bebc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6649480
+        "gn:id":6649480,
+        "ovtr:id":"ac7359b2-6735-43e6-a8d9-8c62d824bebc"
     },
     "wof:country":"RU",
     "wof:geomhash":"f5a92ad27c7c8cf609fbc96bac61d178",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360111683,
-    "wof:lastmodified":1566629465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyy Bereg",
     "wof:parent_id":1108736495,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"85.1808,54.8849,85.2208,54.9249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109547080953: \"a0565b19-de7e-4bd4-8b48-c779bd6e73eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -79,7 +85,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1492174
+        "gn:id":1492174,
+        "ovtr:id":"a0565b19-de7e-4bd4-8b48-c779bd6e73eb"
     },
     "wof:country":"RU",
     "wof:geomhash":"86c8e52ccf8c366e688f73b17eb0d141",
@@ -94,7 +101,7 @@
         }
     ],
     "wof:id":1226488853,
-    "wof:lastmodified":1566636309,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shipitsyno",
     "wof:parent_id":1108736015,
     "wof:placetype":"locality",

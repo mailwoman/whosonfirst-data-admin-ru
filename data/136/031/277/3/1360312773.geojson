@@ -26,6 +26,12 @@
     "lbl:bbox":"29.59665,59.66458,29.63665,59.70458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434794986831: \"6beffb38-968b-4dbc-9f68-2135d39ebe68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6647785
+        "gn:id":6647785,
+        "ovtr:id":"6beffb38-968b-4dbc-9f68-2135d39ebe68"
     },
     "wof:country":"RU",
     "wof:geomhash":"0d57c5ef26966806a2abe900dc1392bf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360312773,
-    "wof:lastmodified":1566629218,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyy Bor",
     "wof:parent_id":890481533,
     "wof:placetype":"locality",

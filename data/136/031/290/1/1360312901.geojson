@@ -26,6 +26,12 @@
     "lbl:bbox":"53.4873,54.6056,53.5273,54.6456",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408705993383: \"d5896638-c335-4be1-8817-299360d9c73e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7585218
+        "gn:id":7585218,
+        "ovtr:id":"d5896638-c335-4be1-8817-299360d9c73e"
     },
     "wof:country":"RU",
     "wof:geomhash":"766dbad0abc1ffb252279aebf127d495",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360312901,
-    "wof:lastmodified":1566629242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ismetovo",
     "wof:parent_id":1108734157,
     "wof:placetype":"locality",

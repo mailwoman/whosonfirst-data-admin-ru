@@ -26,6 +26,12 @@
     "lbl:bbox":"48.44283,54.87613,48.48283,54.91613",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051959164474: \"792efa92-fbac-427d-93ff-3e9600aa129c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6640948
+        "gn:id":6640948,
+        "ovtr:id":"792efa92-fbac-427d-93ff-3e9600aa129c"
     },
     "wof:country":"RU",
     "wof:geomhash":"24d2cdf8fb1ac84e9790a8220835d77b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310132623,
-    "wof:lastmodified":1566627724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnoye Pole",
     "wof:parent_id":890487943,
     "wof:placetype":"locality",

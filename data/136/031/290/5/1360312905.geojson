@@ -26,6 +26,12 @@
     "lbl:bbox":"43.82629,54.64392,43.86629,54.68392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8705149087955: \"26efb849-c596-46a7-b387-b5873c9b8fdd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6658882
+        "gn:id":6658882,
+        "ovtr:id":"26efb849-c596-46a7-b387-b5873c9b8fdd"
     },
     "wof:country":"RU",
     "wof:geomhash":"79cc5ccb2e694b97d00717fce813ebb1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360312905,
-    "wof:lastmodified":1566629242,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyy Urkat",
     "wof:parent_id":1108733475,
     "wof:placetype":"locality",

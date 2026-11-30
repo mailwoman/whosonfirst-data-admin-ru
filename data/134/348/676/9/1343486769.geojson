@@ -26,6 +26,12 @@
     "lbl:bbox":"40.53213,58.0,40.57213,58.04",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207522455123: \"de629edd-4b07-40c0-97dc-62d114339bfb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6312645
+        "gn:id":6312645,
+        "ovtr:id":"de629edd-4b07-40c0-97dc-62d114339bfb"
     },
     "wof:country":"RU",
     "wof:geomhash":"e34a2fd116933df141ef1b7f768502c9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343486769,
-    "wof:lastmodified":1566616939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teperskoye",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

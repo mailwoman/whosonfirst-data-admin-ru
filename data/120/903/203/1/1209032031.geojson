@@ -26,6 +26,12 @@
     "lbl:bbox":"36.06076,51.55851,36.10076,51.59851",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306490928302: \"23af5e0d-9f46-4eb3-b173-2f28528e38c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":499280
+        "gn:id":499280,
+        "ovtr:id":"23af5e0d-9f46-4eb3-b173-2f28528e38c4"
     },
     "wof:country":"RU",
     "wof:geomhash":"ab1cee32438afd332c9aa66dd73f4294",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209032031,
-    "wof:lastmodified":1566624297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salekhovy Dvory",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

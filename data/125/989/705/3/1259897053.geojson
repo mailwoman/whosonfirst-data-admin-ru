@@ -26,6 +26,12 @@
     "lbl:bbox":"37.2818,54.07769,37.3218,54.11769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8676957527170: \"7a0f7cd8-cd66-48e7-a75d-ba0bcb28f0e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7501656
+        "gn:id":7501656,
+        "ovtr:id":"7a0f7cd8-cd66-48e7-a75d-ba0bcb28f0e6"
     },
     "wof:country":"RU",
     "wof:geomhash":"159f7f46f119b4819b6352c27bc91d3a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259897053,
-    "wof:lastmodified":1566634399,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Kuz'menki",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

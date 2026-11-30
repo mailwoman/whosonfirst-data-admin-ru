@@ -26,6 +26,12 @@
     "lbl:bbox":"41.18591,59.37796,41.22591,59.41796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8134218058248: \"a552b95e-e153-45f6-b467-edf3084283e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":541308
+        "gn:id":541308,
+        "ovtr:id":"a552b95e-e153-45f6-b467-edf3084283e6"
     },
     "wof:country":"RU",
     "wof:geomhash":"73a62f37e2f5ebf5c7477254b471a890",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327457179,
-    "wof:lastmodified":1566614777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasotinko",
     "wof:parent_id":1108735115,
     "wof:placetype":"locality",

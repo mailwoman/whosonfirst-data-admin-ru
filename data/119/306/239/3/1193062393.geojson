@@ -26,6 +26,12 @@
     "lbl:bbox":"41.89222,58.453,41.93222,58.493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395386512559: \"d2e9d73a-c00f-4550-a3a5-caf3c090fecd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610301
+        "gn:id":6610301,
+        "ovtr:id":"d2e9d73a-c00f-4550-a3a5-caf3c090fecd"
     },
     "wof:country":"RU",
     "wof:geomhash":"0c0cb760ba62e6b7a41c2863b5515a54",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193062393,
-    "wof:lastmodified":1566625471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nederovo",
     "wof:parent_id":890481343,
     "wof:placetype":"locality",

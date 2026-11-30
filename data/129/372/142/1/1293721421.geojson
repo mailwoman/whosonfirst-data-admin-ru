@@ -26,6 +26,12 @@
     "lbl:bbox":"85.11281,52.71254,85.15281,52.75254",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851580949800: \"333ac8fa-6f15-472f-9da9-4c4d8a5199c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610718
+        "gn:id":6610718,
+        "ovtr:id":"333ac8fa-6f15-472f-9da9-4c4d8a5199c3"
     },
     "wof:country":"RU",
     "wof:geomhash":"055163330788765ca68a539215adf9a9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293721421,
-    "wof:lastmodified":1566620867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyy Byt",
     "wof:parent_id":1108738335,
     "wof:placetype":"locality",

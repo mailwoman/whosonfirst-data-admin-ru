@@ -26,6 +26,12 @@
     "lbl:bbox":"40.2277,55.94153,40.2677,55.98153",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8618183441958: \"b280d346-827a-43d7-b0cb-fc0f3850d651\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471728
+        "gn:id":471728,
+        "ovtr:id":"b280d346-827a-43d7-b0cb-fc0f3850d651"
     },
     "wof:country":"RU",
     "wof:geomhash":"e55f9d117de82897c98076f1b3a0f391",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276264775,
-    "wof:lastmodified":1566621205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voshelovo",
     "wof:parent_id":890480109,
     "wof:placetype":"locality",

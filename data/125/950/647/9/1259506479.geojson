@@ -26,6 +26,12 @@
     "lbl:bbox":"85.64608,52.47026,85.68608,52.51026",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361794532483: \"17919223-d9cb-4b03-a215-b4d562ea4ce9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610773
+        "gn:id":6610773,
+        "ovtr:id":"17919223-d9cb-4b03-a215-b4d562ea4ce9"
     },
     "wof:country":"RU",
     "wof:geomhash":"cadbdc14103e9436bddfa9072b39dd94",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259506479,
-    "wof:lastmodified":1566633976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Predgornyy",
     "wof:parent_id":1108732997,
     "wof:placetype":"locality",

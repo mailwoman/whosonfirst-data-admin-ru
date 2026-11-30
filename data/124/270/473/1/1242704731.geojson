@@ -26,6 +26,12 @@
     "lbl:bbox":"36.53439,51.09048,36.57439,51.13048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671211532896: \"5319a089-d0b8-4054-82b8-394d750f4ef2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":520293
+        "gn:id":520293,
+        "ovtr:id":"5319a089-d0b8-4054-82b8-394d750f4ef2"
     },
     "wof:country":"RU",
     "wof:geomhash":"fa3fadd9e18a0ec652164eb95ad8107e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242704731,
-    "wof:lastmodified":1566632497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhnyaya Ol'shanaka",
     "wof:parent_id":1108736005,
     "wof:placetype":"locality",

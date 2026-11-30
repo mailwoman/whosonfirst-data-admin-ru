@@ -26,6 +26,12 @@
     "lbl:bbox":"47.64111,60.70639,47.68111,60.74639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266570449552: \"63c31478-2148-4e91-ab0a-9cc33eb150be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483938
+        "gn:id":483938,
+        "ovtr:id":"63c31478-2148-4e91-ab0a-9cc33eb150be"
     },
     "wof:country":"RU",
     "wof:geomhash":"6cbf6111567c8a9b61acefc196192166",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293344445,
-    "wof:lastmodified":1566620330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tavricheskiy",
     "wof:parent_id":1108735001,
     "wof:placetype":"locality",

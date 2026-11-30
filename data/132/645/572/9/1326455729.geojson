@@ -26,6 +26,12 @@
     "lbl:bbox":"37.66139,57.17222,37.70139,57.21222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722845832559: \"234dda9c-15e1-4a39-a3dc-c7ff237f03b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":828954
+        "gn:id":828954,
+        "ovtr:id":"234dda9c-15e1-4a39-a3dc-c7ff237f03b0"
     },
     "wof:country":"RU",
     "wof:geomhash":"b4676839803b3fda5608eafad2b32588",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326455729,
-    "wof:lastmodified":1566613247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novookatovo",
     "wof:parent_id":1108734207,
     "wof:placetype":"locality",

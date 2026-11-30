@@ -26,6 +26,12 @@
     "lbl:bbox":"40.44576,57.60691,40.48576,57.64691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307194559706: \"b5449c1b-5434-492d-a483-844a215008c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":504604
+        "gn:id":504604,
+        "ovtr:id":"b5449c1b-5434-492d-a483-844a215008c4"
     },
     "wof:country":"RU",
     "wof:geomhash":"09057dca2bcef513379260a64cba9541",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242998263,
-    "wof:lastmodified":1566632839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Protas'yevo",
     "wof:parent_id":1108735333,
     "wof:placetype":"locality",

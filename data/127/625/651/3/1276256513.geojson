@@ -26,6 +26,12 @@
     "lbl:bbox":"36.09566,51.34102,36.13566,51.38102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042945563911: \"3a9504ed-d36a-4e0a-b69c-02c7f1f750ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":806546
+        "gn:id":806546,
+        "ovtr:id":"3a9504ed-d36a-4e0a-b69c-02c7f1f750ab"
     },
     "wof:country":"RU",
     "wof:geomhash":"0abb7584086f66f01272448178d88c0b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276256513,
-    "wof:lastmodified":1566622079,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taneyevka",
     "wof:parent_id":1108735091,
     "wof:placetype":"locality",

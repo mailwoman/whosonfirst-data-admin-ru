@@ -26,6 +26,12 @@
     "lbl:bbox":"34.7959,55.71567,34.8359,55.75567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255346108916: \"529c2647-9ee8-4607-a086-99319fc6a5e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7430402
+        "gn:id":7430402,
+        "ovtr:id":"529c2647-9ee8-4607-a086-99319fc6a5e5"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b2e77250ec8830b7a4897a0a197144d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293227377,
-    "wof:lastmodified":1566619781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podvyaz'ye",
     "wof:parent_id":890483073,
     "wof:placetype":"locality",

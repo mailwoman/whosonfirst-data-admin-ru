@@ -26,6 +26,12 @@
     "lbl:bbox":"33.70974,65.76603,33.74974,65.80603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889501080863: \"8d0623ca-7671-45d4-b76a-ff3a51b70ad9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467775
+        "gn:id":467775,
+        "ovtr:id":"8d0623ca-7671-45d4-b76a-ff3a51b70ad9"
     },
     "wof:country":"RU",
     "wof:geomhash":"17433c94a10ee30eccf69792ff212665",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226103357,
-    "wof:lastmodified":1566634649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelmanga",
     "wof:parent_id":890486183,
     "wof:placetype":"locality",

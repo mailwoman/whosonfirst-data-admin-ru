@@ -19,6 +19,12 @@
     "lbl:latitude":55.677713,
     "lbl:longitude":37.755857,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108736143 name=Ljublino: \"Yakimanka is a central Moscow district on the other side of the city; this neighbourhood lies in Lyublino District.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":55.678246,
     "mps:longitude":37.726674,
     "mz:hierarchy_label":1,
@@ -91,12 +97,11 @@
     "src:population":"geonames",
     "wd:wordcount":38,
     "wof:belongsto":[
-        102191581,
         85632685,
-        102003033,
+        85688085,
+        102191581,
         874393555,
-        1108736095,
-        85688085
+        1108736143
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -122,9 +127,8 @@
         {
             "continent_id":102191581,
             "country_id":85632685,
-            "county_id":1108736095,
+            "county_id":1108736143,
             "empire_id":874393555,
-            "locality_id":102003033,
             "neighbourhood_id":85903323,
             "region_id":85688085
         }
@@ -133,9 +137,9 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1706240631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lyublino",
-    "wof:parent_id":102003033,
+    "wof:parent_id":1108736143,
     "wof:placetype":"neighbourhood",
     "wof:population":0,
     "wof:repo":"whosonfirst-data-admin-ru",

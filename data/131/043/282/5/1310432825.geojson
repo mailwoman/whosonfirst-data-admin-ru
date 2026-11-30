@@ -26,6 +26,12 @@
     "lbl:bbox":"37.51507,54.12388,37.55507,54.16388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004101987092: \"b947900c-ae5b-494f-8927-1c4d5723e237\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467797
+        "gn:id":467797,
+        "ovtr:id":"b947900c-ae5b-494f-8927-1c4d5723e237"
     },
     "wof:country":"RU",
     "wof:geomhash":"073f7d4634cce20a935542793a0f8030",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310432825,
-    "wof:lastmodified":1566628420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Yel'kino",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

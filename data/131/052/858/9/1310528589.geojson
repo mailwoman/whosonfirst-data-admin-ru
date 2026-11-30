@@ -26,6 +26,12 @@
     "lbl:bbox":"42.72957,59.66623,42.76957,59.70623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064389968254: \"1a6935bd-5b24-4f47-9ec9-06be8b386bef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":508196
+        "gn:id":508196,
+        "ovtr:id":"1a6935bd-5b24-4f47-9ec9-06be8b386bef"
     },
     "wof:country":"RU",
     "wof:geomhash":"6dc1f530eb85d381b5f2b1bdb824fc0b",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310528589,
-    "wof:lastmodified":1566628073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podlipnaya",
     "wof:parent_id":1108737075,
     "wof:placetype":"locality",

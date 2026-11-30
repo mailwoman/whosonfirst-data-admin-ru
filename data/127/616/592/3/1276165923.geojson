@@ -26,6 +26,12 @@
     "lbl:bbox":"66.75562,55.38067,66.79562,55.42067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643212156422: \"72d428c0-c9fb-4a1d-967e-e9a699a5e3ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1490509
+        "gn:id":1490509,
+        "ovtr:id":"72d428c0-c9fb-4a1d-967e-e9a699a5e3ba"
     },
     "wof:country":"RU",
     "wof:geomhash":"a59c9da4557838ace4b55367dfaa07dc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276165923,
-    "wof:lastmodified":1566621388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svetloye",
     "wof:parent_id":1108734895,
     "wof:placetype":"locality",

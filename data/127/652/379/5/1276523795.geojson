@@ -26,6 +26,12 @@
     "lbl:bbox":"47.08889,42.59917,47.12889,42.63917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394751225793: \"d3c65f78-a168-4f38-8c23-f2b659e8d4dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":869296
+        "gn:id":869296,
+        "ovtr:id":"d3c65f78-a168-4f38-8c23-f2b659e8d4dc"
     },
     "wof:country":"RU",
     "wof:geomhash":"4863aaa75e64e835551e05d005bc712a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276523795,
-    "wof:lastmodified":1566622629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taratulmeer",
     "wof:parent_id":1108737175,
     "wof:placetype":"locality",

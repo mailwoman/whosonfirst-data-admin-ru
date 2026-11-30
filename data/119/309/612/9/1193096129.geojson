@@ -26,6 +26,12 @@
     "lbl:bbox":"106.04833,53.92111,106.08833,53.96111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441268695970: \"839aeede-22db-4e25-b850-5d23b3e8948b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2015965
+        "gn:id":2015965,
+        "ovtr:id":"839aeede-22db-4e25-b850-5d23b3e8948b"
     },
     "wof:country":"RU",
     "wof:geomhash":"bf695fea51f6fa9a9a2b9c7edffed6f8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193096129,
-    "wof:lastmodified":1566625443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sukhanay-Boybet",
     "wof:parent_id":1108734173,
     "wof:placetype":"locality",

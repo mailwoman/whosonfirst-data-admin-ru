@@ -26,6 +26,12 @@
     "lbl:bbox":"56.73757,57.30522,56.77757,57.34522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881842440343: \"9656cf85-ab23-4e61-8e0e-9b408030a925\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":875099
+        "gn:id":875099,
+        "ovtr:id":"9656cf85-ab23-4e61-8e0e-9b408030a925"
     },
     "wof:country":"RU",
     "wof:geomhash":"08ed7fb620803edbe45903533cc30833",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209142995,
-    "wof:lastmodified":1566624157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mushkhalovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

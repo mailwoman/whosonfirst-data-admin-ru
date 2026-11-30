@@ -26,6 +26,12 @@
     "lbl:bbox":"34.45756,60.47958,34.49756,60.51958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382383474807: \"edc31847-8c28-4f07-979f-c409f59bb63c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":462488
+        "gn:id":462488,
+        "ovtr:id":"edc31847-8c28-4f07-979f-c409f59bb63c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b46788d964aeed1942dc41e1c3f58c3f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259815417,
-    "wof:lastmodified":1566634547,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zinoviy Navolok",
     "wof:parent_id":890483453,
     "wof:placetype":"locality",

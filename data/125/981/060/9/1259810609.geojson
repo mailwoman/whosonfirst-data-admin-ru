@@ -26,6 +26,12 @@
     "lbl:bbox":"33.5464,56.16143,33.5864,56.20143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964436947291: \"28e0bd54-7a15-426a-a5e8-c2f7fab602f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":544924
+        "gn:id":544924,
+        "ovtr:id":"28e0bd54-7a15-426a-a5e8-c2f7fab602f0"
     },
     "wof:country":"RU",
     "wof:geomhash":"c1750703839315aa6b4910b77b8a202d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259810609,
-    "wof:lastmodified":1566634539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korelino",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

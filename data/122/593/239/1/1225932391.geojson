@@ -26,6 +26,12 @@
     "lbl:bbox":"32.414,52.7224,32.454,52.7624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951673025658: \"e597322d-8e53-4e7f-a070-1975b64f078b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7450144
+        "gn:id":7450144,
+        "ovtr:id":"e597322d-8e53-4e7f-a070-1975b64f078b"
     },
     "wof:country":"RU",
     "wof:geomhash":"476cc8c26a1687f120d6039091c9ecdd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225932391,
-    "wof:lastmodified":1566634605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muravey",
     "wof:parent_id":1108734493,
     "wof:placetype":"locality",

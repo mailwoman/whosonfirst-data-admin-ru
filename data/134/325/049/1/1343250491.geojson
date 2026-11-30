@@ -26,6 +26,12 @@
     "lbl:bbox":"32.69479,53.10756,32.73479,53.14756",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617489189011: \"402cfb1b-824c-49bb-b064-084fec5859cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":549440
+        "gn:id":549440,
+        "ovtr:id":"402cfb1b-824c-49bb-b064-084fec5859cf"
     },
     "wof:country":"RU",
     "wof:geomhash":"e9419d9a89289a0a9242601b84964f77",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343250491,
-    "wof:lastmodified":1566617313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khoruzhevka",
     "wof:parent_id":1108735123,
     "wof:placetype":"locality",

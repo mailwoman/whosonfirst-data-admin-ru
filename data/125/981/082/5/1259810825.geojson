@@ -26,6 +26,12 @@
     "lbl:bbox":"34.72787,57.04001,34.76787,57.08001",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431047529765: \"5f9fcff9-6b6c-43da-af1e-769ca8e57c00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":451768
+        "gn:id":451768,
+        "ovtr:id":"5f9fcff9-6b6c-43da-af1e-769ca8e57c00"
     },
     "wof:country":"RU",
     "wof:geomhash":"dd5cf1535cfea9244e876a942f821ab6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259810825,
-    "wof:lastmodified":1566634475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yefremovo",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.07346,59.27567,41.11346,59.31567",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996621533263: \"0da857d5-1ea6-4ee3-b82c-2441f213a513\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":495202
+        "gn:id":495202,
+        "ovtr:id":"0da857d5-1ea6-4ee3-b82c-2441f213a513"
     },
     "wof:country":"RU",
     "wof:geomhash":"f1f53e4e8968fad399b6767acd00c34b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293115993,
-    "wof:lastmodified":1566620510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shchikino",
     "wof:parent_id":1108735115,
     "wof:placetype":"locality",

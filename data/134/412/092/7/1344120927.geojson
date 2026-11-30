@@ -26,6 +26,12 @@
     "lbl:bbox":"42.0808,56.84735,42.1208,56.88735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111158561955: \"2c890469-e857-4f02-88f2-e5e0ac60ba2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608704
+        "gn:id":6608704,
+        "ovtr:id":"2c890469-e857-4f02-88f2-e5e0ac60ba2d"
     },
     "wof:country":"RU",
     "wof:geomhash":"c9c94a2064567652d471a5330ad9ca79",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344120927,
-    "wof:lastmodified":1566616421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zimnitsy Nagornyye",
     "wof:parent_id":1108735751,
     "wof:placetype":"locality",

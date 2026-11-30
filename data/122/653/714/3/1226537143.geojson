@@ -26,6 +26,12 @@
     "lbl:bbox":"45.56566,61.62524,45.60566,61.66524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120539987828: \"8cdcaf56-6273-4490-aec8-d55a0e3efce5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":495011
+        "gn:id":495011,
+        "ovtr:id":"8cdcaf56-6273-4490-aec8-d55a0e3efce5"
     },
     "wof:country":"RU",
     "wof:geomhash":"9b66e93a8b6bda7fce8ca948045ee016",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226537143,
-    "wof:lastmodified":1566636548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shelkanovskaya",
     "wof:parent_id":1108734677,
     "wof:placetype":"locality",

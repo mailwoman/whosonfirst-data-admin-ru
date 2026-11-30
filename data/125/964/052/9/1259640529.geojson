@@ -26,6 +26,12 @@
     "lbl:bbox":"36.96333,55.14667,37.00333,55.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485590935954: \"8a5348b0-e4b0-4202-9b12-7d49d4a7656f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":558900
+        "gn:id":558900,
+        "ovtr:id":"8a5348b0-e4b0-4202-9b12-7d49d4a7656f"
     },
     "wof:country":"RU",
     "wof:geomhash":"28bc5a25a890210894e5e7b6f823d122",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259640529,
-    "wof:lastmodified":1566633529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gremyachev",
     "wof:parent_id":1108738169,
     "wof:placetype":"locality",

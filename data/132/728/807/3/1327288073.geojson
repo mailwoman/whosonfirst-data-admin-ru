@@ -26,6 +26,12 @@
     "lbl:bbox":"48.29098,59.64551,48.33098,59.68551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801387942486: \"2d605d3d-4114-4661-9cd5-a17350a2e65a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6267208
+        "gn:id":6267208,
+        "ovtr:id":"2d605d3d-4114-4661-9cd5-a17350a2e65a"
     },
     "wof:country":"RU",
     "wof:geomhash":"971218ec660a27ed22cb8d78723a9a04",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327288073,
-    "wof:lastmodified":1566614708,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novokuzyugskaya",
     "wof:parent_id":1108735691,
     "wof:placetype":"locality",

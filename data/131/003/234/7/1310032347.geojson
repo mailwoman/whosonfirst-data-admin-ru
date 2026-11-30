@@ -26,6 +26,12 @@
     "lbl:bbox":"42.54034,52.29144,42.58034,52.33144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8301600881743: \"7895598f-d730-49b2-a89e-9aa07cde4280\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468819
+        "gn:id":468819,
+        "ovtr:id":"7895598f-d730-49b2-a89e-9aa07cde4280"
     },
     "wof:country":"RU",
     "wof:geomhash":"c533d6b42a7a9e31e26d0757244382bb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310032347,
-    "wof:lastmodified":1566628538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yasachnyy Balykley",
     "wof:parent_id":1108734001,
     "wof:placetype":"locality",

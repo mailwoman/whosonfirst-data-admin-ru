@@ -26,6 +26,12 @@
     "lbl:bbox":"39.13604,54.77098,39.17604,54.81098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250759340607: \"f9eec1b9-84e5-4dbf-a7d5-089d268d4339\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463019
+        "gn:id":463019,
+        "ovtr:id":"f9eec1b9-84e5-4dbf-a7d5-089d268d4339"
     },
     "wof:country":"RU",
     "wof:geomhash":"f13188f0842e777f0a865847ffa947d0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309736945,
-    "wof:lastmodified":1566630300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhilkintsy",
     "wof:parent_id":1108737883,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.77753,55.81809,40.81753,55.85809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492257663782: \"03d46ffd-b154-489f-897a-9341de230c41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":504857
+        "gn:id":504857,
+        "ovtr:id":"03d46ffd-b154-489f-897a-9341de230c41"
     },
     "wof:country":"RU",
     "wof:geomhash":"3847317f81e3eee79ff1d32de030af21",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327248431,
-    "wof:lastmodified":1566613795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prokunina",
     "wof:parent_id":890480539,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"28.7978,57.7819,28.8378,57.8219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261100054336: \"4c8ddf1b-4ea9-4680-8b8a-4b0b35ed140b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7093148
+        "gn:id":7093148,
+        "ovtr:id":"4c8ddf1b-4ea9-4680-8b8a-4b0b35ed140b"
     },
     "wof:country":"RU",
     "wof:geomhash":"5cfffd3e7e99fff68ef4ce1e054b8b10",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293815491,
-    "wof:lastmodified":1566620837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kornykhovo",
     "wof:parent_id":890485863,
     "wof:placetype":"locality",

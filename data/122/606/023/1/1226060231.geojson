@@ -26,6 +26,12 @@
     "lbl:bbox":"30.39798,58.70398,30.43798,58.74398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778276356074: \"fc3c5488-a1dd-455a-9040-563f6b33c84a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475918
+        "gn:id":475918,
+        "ovtr:id":"fc3c5488-a1dd-455a-9040-563f6b33c84a"
     },
     "wof:country":"RU",
     "wof:geomhash":"5c24fc05a6c0e2681ac4fd45349707fe",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226060231,
-    "wof:lastmodified":1566636476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vel'yasheva Gora",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

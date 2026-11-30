@@ -26,6 +26,12 @@
     "lbl:bbox":"30.58,58.88,30.62,58.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572899165603: \"de182d17-adce-4465-89a0-5090c6a6446e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464296
+        "gn:id":464296,
+        "ovtr:id":"de182d17-adce-4465-89a0-5090c6a6446e"
     },
     "wof:country":"RU",
     "wof:geomhash":"b68fde1ba2db5cdf7f45ea153fe6bbe9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327360775,
-    "wof:lastmodified":1566612977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaslukhov'ye",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"48.43772,54.8226,48.47772,54.8626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015591497402: \"de453fc2-bf4d-4448-ae6b-aa9056a59c12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":500414
+        "gn:id":500414,
+        "ovtr:id":"de453fc2-bf4d-4448-ae6b-aa9056a59c12"
     },
     "wof:country":"RU",
     "wof:geomhash":"3c3a6f00a925045b1875867baf22af9c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310335085,
-    "wof:lastmodified":1566628846,
+    "wof:lastmodified":1796066469,
     "wof:name":"Russkiye Kishchaki",
     "wof:parent_id":890487943,
     "wof:placetype":"locality",

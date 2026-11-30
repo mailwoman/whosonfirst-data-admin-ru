@@ -26,6 +26,12 @@
     "lbl:bbox":"38.89703,58.05265,38.93703,58.09265",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8676133655970: \"4d5db843-fac1-4a4c-8994-5df878446563\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7459829
+        "gn:id":7459829,
+        "ovtr:id":"4d5db843-fac1-4a4c-8994-5df878446563"
     },
     "wof:country":"RU",
     "wof:geomhash":"458569ce03477f00ea353a482f5419a5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293512919,
-    "wof:lastmodified":1566620239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selishko",
     "wof:parent_id":890480337,
     "wof:placetype":"locality",

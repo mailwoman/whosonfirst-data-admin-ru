@@ -26,6 +26,12 @@
     "lbl:bbox":"31.64141,58.48411,31.68141,58.52411",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119171605583: \"d2459c7a-638e-40b9-af2c-7823295a9e73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":571789
+        "gn:id":571789,
+        "ovtr:id":"d2459c7a-638e-40b9-af2c-7823295a9e73"
     },
     "wof:country":"RU",
     "wof:geomhash":"0c4bb616ea502a90f591ef9520660509",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259610521,
-    "wof:lastmodified":1566634041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bozhenka",
     "wof:parent_id":1108735475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.82439,59.45174,37.86439,59.49174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650293546034: \"17964c08-4626-4d5a-a41b-03e3026f2cac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517788
+        "gn:id":517788,
+        "ovtr:id":"17964c08-4626-4d5a-a41b-03e3026f2cac"
     },
     "wof:country":"RU",
     "wof:geomhash":"77cf00c40b92bba1f570482fe0e20a75",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209742261,
-    "wof:lastmodified":1566624854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Tryumovo",
     "wof:parent_id":1108733241,
     "wof:placetype":"locality",

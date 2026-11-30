@@ -26,6 +26,12 @@
     "lbl:bbox":"43.00131,55.72475,43.04131,55.76475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614111888520: \"5c7bbe8f-d39a-4ef5-ac17-de836cd6614a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419982
+        "gn:id":6419982,
+        "ovtr:id":"5c7bbe8f-d39a-4ef5-ac17-de836cd6614a"
     },
     "wof:country":"RU",
     "wof:geomhash":"304fcd50fc52ee1c5ac01a1213e77602",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343984817,
-    "wof:lastmodified":1566615926,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaydalovo",
     "wof:parent_id":1108736737,
     "wof:placetype":"locality",

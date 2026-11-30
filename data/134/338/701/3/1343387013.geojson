@@ -26,6 +26,12 @@
     "lbl:bbox":"42.76333,59.38,42.80333,59.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563414838589: \"0dd8e43a-bce1-4324-820c-76cf5fd4fbab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":562175
+        "gn:id":562175,
+        "ovtr:id":"0dd8e43a-bce1-4324-820c-76cf5fd4fbab"
     },
     "wof:country":"RU",
     "wof:geomhash":"99658e90d85fc0a4b310329a1e6b4312",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343387013,
-    "wof:lastmodified":1566615718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galebatovo",
     "wof:parent_id":1108737075,
     "wof:placetype":"locality",

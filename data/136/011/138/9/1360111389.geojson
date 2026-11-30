@@ -26,6 +26,12 @@
     "lbl:bbox":"31.91089,55.27438,31.95089,55.31438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600486202636: \"05102af9-59bf-436e-9d07-6737aa6df01a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476983
+        "gn:id":476983,
+        "ovtr:id":"05102af9-59bf-436e-9d07-6737aa6df01a"
     },
     "wof:country":"RU",
     "wof:geomhash":"d04bd90da20afaac98d117dd950ddda4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360111389,
-    "wof:lastmodified":1566629525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varnavina",
     "wof:parent_id":1108733357,
     "wof:placetype":"locality",

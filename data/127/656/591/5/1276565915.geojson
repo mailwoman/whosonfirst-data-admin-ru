@@ -26,6 +26,12 @@
     "lbl:bbox":"37.85142,52.1702,37.89142,52.2102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929848567790: \"b26e0cd4-2085-4bd6-849f-4f01135a2fd5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":466295
+        "gn:id":466295,
+        "ovtr:id":"b26e0cd4-2085-4bd6-849f-4f01135a2fd5"
     },
     "wof:country":"RU",
     "wof:geomhash":"d97001b5b4f04ce14adf8e2891a1b56d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276565915,
-    "wof:lastmodified":1566621506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yurskoye",
     "wof:parent_id":1108737619,
     "wof:placetype":"locality",

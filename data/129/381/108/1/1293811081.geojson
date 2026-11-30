@@ -26,6 +26,12 @@
     "lbl:bbox":"29.11654,59.42214,29.15654,59.46214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841748524557: \"edd2c820-aa00-4262-81bc-8a89ec6690bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6643975
+        "gn:id":6643975,
+        "ovtr:id":"edd2c820-aa00-4262-81bc-8a89ec6690bd"
     },
     "wof:country":"RU",
     "wof:geomhash":"4071191d7330e5b4d9bd079e4da68778",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293811081,
-    "wof:lastmodified":1566620822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyye Prologi",
     "wof:parent_id":890479689,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"113.05941,51.1112,113.09941,51.1512",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484006748415: \"905ea885-6a3a-4aaf-99e3-b28c7732f1da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502736
+        "gn:id":7502736,
+        "ovtr:id":"905ea885-6a3a-4aaf-99e3-b28c7732f1da"
     },
     "wof:country":"RU",
     "wof:geomhash":"0da0759e67c265a06d2070af6f792ba9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259810931,
-    "wof:lastmodified":1566634537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leninskiy",
     "wof:parent_id":1108733281,
     "wof:placetype":"locality",

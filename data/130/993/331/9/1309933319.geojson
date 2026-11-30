@@ -26,6 +26,12 @@
     "lbl:bbox":"39.9284,59.9525,39.9684,59.9925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598507003189: \"8c565012-410a-4e76-a989-60fc95275b39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495427
+        "gn:id":7495427,
+        "ovtr:id":"8c565012-410a-4e76-a989-60fc95275b39"
     },
     "wof:country":"RU",
     "wof:geomhash":"c4322897e50b3a3f162394e817f04298",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309933319,
-    "wof:lastmodified":1566630140,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhnekubenskiy",
     "wof:parent_id":1108734353,
     "wof:placetype":"locality",

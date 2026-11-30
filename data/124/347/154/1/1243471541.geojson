@@ -26,6 +26,12 @@
     "lbl:bbox":"41.53229,53.7968,41.57229,53.8368",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304763935213: \"5139c133-5b62-44a4-8ec7-5d3abc948e9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":527632
+        "gn:id":527632,
+        "ovtr:id":"5139c133-5b62-44a4-8ec7-5d3abc948e9c"
     },
     "wof:country":"RU",
     "wof:geomhash":"945d0c9c16830c63895f13bd66f1ea36",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243471541,
-    "wof:lastmodified":1566632122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mel'nitsy",
     "wof:parent_id":1108736491,
     "wof:placetype":"locality",

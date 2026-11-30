@@ -26,6 +26,12 @@
     "lbl:bbox":"52.44159,65.91817,52.48159,65.95817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909163688978: \"f48f92d5-bff1-4d86-a9c5-6d6d888a6cbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475404
+        "gn:id":475404,
+        "ovtr:id":"f48f92d5-bff1-4d86-a9c5-6d6d888a6cbc"
     },
     "wof:country":"RU",
     "wof:geomhash":"16256eaf63107379786192da967d927c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326874973,
-    "wof:lastmodified":1566613334,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Bugayevo",
     "wof:parent_id":1108737223,
     "wof:placetype":"locality",

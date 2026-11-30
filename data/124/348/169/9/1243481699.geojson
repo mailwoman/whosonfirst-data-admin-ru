@@ -26,6 +26,12 @@
     "lbl:bbox":"37.2407,52.04676,37.2807,52.08676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150153669780: \"9c7328f3-68f0-4065-8b62-36b517e023ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465142
+        "gn:id":465142,
+        "ovtr:id":"9c7328f3-68f0-4065-8b62-36b517e023ba"
     },
     "wof:country":"RU",
     "wof:geomhash":"122cda5f232869e92d174eb713526beb",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243481699,
-    "wof:lastmodified":1566631950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyshnyaya Zamarayka Vtoraya",
     "wof:parent_id":1108733399,
     "wof:placetype":"locality",

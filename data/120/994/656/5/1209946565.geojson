@@ -26,6 +26,12 @@
     "lbl:bbox":"30.58,58.91333,30.62,58.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092892002008: \"2820646e-53e2-4d0e-aebe-30f21815f766\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464838
+        "gn:id":464838,
+        "ovtr:id":"2820646e-53e2-4d0e-aebe-30f21815f766"
     },
     "wof:country":"RU",
     "wof:geomhash":"0527ec8336defb9b6a1c7f78114cb876",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209946565,
-    "wof:lastmodified":1566624481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaperedol'ye",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

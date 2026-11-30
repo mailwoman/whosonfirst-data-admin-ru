@@ -26,6 +26,12 @@
     "lbl:bbox":"55.69524,53.95723,55.73524,53.99723",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349751052884: \"b26ad833-c6ff-4429-80da-6ab9a366966e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488015
+        "gn:id":488015,
+        "ovtr:id":"b26ad833-c6ff-4429-80da-6ab9a366966e"
     },
     "wof:country":"RU",
     "wof:geomhash":"ec79d3534dba6fe9e891c7550797cee0",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293682493,
-    "wof:lastmodified":1566619990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tursagali",
     "wof:parent_id":1108732817,
     "wof:placetype":"locality",

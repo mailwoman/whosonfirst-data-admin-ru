@@ -26,6 +26,12 @@
     "lbl:bbox":"41.73635,47.28381,41.77635,47.32381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132155111933: \"9f5748ad-8cf4-4e13-9f8c-d04041ccba78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464346
+        "gn:id":464346,
+        "ovtr:id":"9f5748ad-8cf4-4e13-9f8c-d04041ccba78"
     },
     "wof:country":"RU",
     "wof:geomhash":"89cec4d16645fa6a172707301dfaf6c1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242809975,
-    "wof:lastmodified":1566631458,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zasal'skiy",
     "wof:parent_id":1108735071,
     "wof:placetype":"locality",

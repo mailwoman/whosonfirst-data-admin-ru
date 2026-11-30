@@ -26,6 +26,12 @@
     "lbl:bbox":"21.32992,54.41224,21.36992,54.45224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924785240555: \"e12f00bd-9437-4d25-b034-4a568b0510c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825915
+        "gn:id":825915,
+        "ovtr:id":"e12f00bd-9437-4d25-b034-4a568b0510c0"
     },
     "wof:country":"RU",
     "wof:geomhash":"35f801f469f71baa6bb4e4cb46ab67a7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226000731,
-    "wof:lastmodified":1566636566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novobiyskoye",
     "wof:parent_id":890483451,
     "wof:placetype":"locality",

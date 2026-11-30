@@ -26,6 +26,12 @@
     "lbl:bbox":"37.43275,52.39013,37.47275,52.43013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508731016010: \"fe691c23-6894-4d7c-a771-636e23425a41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483766
+        "gn:id":483766,
+        "ovtr:id":"fe691c23-6894-4d7c-a771-636e23425a41"
     },
     "wof:country":"RU",
     "wof:geomhash":"328eb6d9aa4967cfddf11017c71f76ae",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242899101,
-    "wof:lastmodified":1566631599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Telich'ye",
     "wof:parent_id":1108734959,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.79754,55.764,38.83754,55.804",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903276960987: \"1bbc4ea4-92a2-460e-a400-5178f49bd3c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":542798
+        "gn:id":542798,
+        "ovtr:id":"1bbc4ea4-92a2-460e-a400-5178f49bd3c6"
     },
     "wof:country":"RU",
     "wof:geomhash":"797a7c30085b6b97bf586deaa953d33c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293712523,
-    "wof:lastmodified":1566619624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnaya Dubrova",
     "wof:parent_id":890483457,
     "wof:placetype":"locality",

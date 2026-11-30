@@ -26,6 +26,12 @@
     "lbl:bbox":"37.10017,52.46123,37.14017,52.50123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8622370562599: \"ffeb1995-ae74-493e-a8f9-83983edc223e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":496472,
+        "ovtr:id":"ffeb1995-ae74-493e-a8f9-83983edc223e",
         "wk:page":"Seten%C3%ABva"
     },
     "wof:country":"RU",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1327263781,
-    "wof:lastmodified":1566614640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seteneva",
     "wof:parent_id":1108735917,
     "wof:placetype":"locality",

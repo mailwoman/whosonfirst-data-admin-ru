@@ -26,6 +26,12 @@
     "lbl:bbox":"43.64681,55.22794,43.68681,55.26794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706505449761: \"3152ec89-5414-4390-ab46-0e3e5499b667\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419821
+        "gn:id":6419821,
+        "ovtr:id":"3152ec89-5414-4390-ab46-0e3e5499b667"
     },
     "wof:country":"RU",
     "wof:geomhash":"5bf61fd660bd463ebba32fcac4efe487",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209341647,
-    "wof:lastmodified":1566624668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamayevka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

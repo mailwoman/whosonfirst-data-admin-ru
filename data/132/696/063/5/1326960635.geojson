@@ -26,6 +26,12 @@
     "lbl:bbox":"38.24667,56.33,38.28667,56.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849214030224: \"9d352308-cbb5-4e93-824d-a4a5a30d5f34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":543203
+        "gn:id":543203,
+        "ovtr:id":"9d352308-cbb5-4e93-824d-a4a5a30d5f34"
     },
     "wof:country":"RU",
     "wof:geomhash":"704255ad6879baa9b31bfdb28ca9bdad",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326960635,
-    "wof:lastmodified":1566614457,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozitsyno",
     "wof:parent_id":890480075,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"49.13806,56.8475,49.17806,56.8875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572249562998: \"b9d5ea68-a4c4-4419-93ea-79f186047128\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6314914
+        "gn:id":6314914,
+        "ovtr:id":"b9d5ea68-a4c4-4419-93ea-79f186047128"
     },
     "wof:country":"RU",
     "wof:geomhash":"bc87dd6ac597644cc29f0834d731f5da",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276791749,
-    "wof:lastmodified":1566622479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniy Rogezh",
     "wof:parent_id":1108734855,
     "wof:placetype":"locality",

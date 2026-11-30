@@ -26,6 +26,12 @@
     "lbl:bbox":"36.12084,52.57808,36.16084,52.61808",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278468837199: \"4c32deed-c941-4766-8942-95a4a2555dcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":562654
+        "gn:id":562654,
+        "ovtr:id":"4c32deed-c941-4766-8942-95a4a2555dcd"
     },
     "wof:country":"RU",
     "wof:geomhash":"aa574a65077cf5e14249b3b05cd731d4",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260318747,
-    "wof:lastmodified":1566626229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Filosofskiy Lazavets",
     "wof:parent_id":1108736869,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.76583,55.10833,55.80583,55.14833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099042282271: \"ee0fa082-338a-4340-b615-ad76a300525a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":469890
+        "gn:id":469890,
+        "ovtr:id":"ee0fa082-338a-4340-b615-ad76a300525a"
     },
     "wof:country":"RU",
     "wof:geomhash":"f7ae9a1a2ee412e4ad2892e40bf19cf5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344052543,
-    "wof:lastmodified":1566618039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yablochnyy",
     "wof:parent_id":1108733021,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.36036,55.2267,39.40036,55.2667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096149615134: \"05694984-255c-4ffe-b5b7-3697d6f7f753\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488234
+        "gn:id":488234,
+        "ovtr:id":"05694984-255c-4ffe-b5b7-3697d6f7f753"
     },
     "wof:country":"RU",
     "wof:geomhash":"d1fdee95d3659698a5dc12fd14c9e55c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293801117,
-    "wof:lastmodified":1566620636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Yerokhino",
     "wof:parent_id":890484099,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.47226,53.25981,42.51226,53.29981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227225240024: \"90f66eb2-17b4-4af8-a5d4-b79a467f0f1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822658
+        "gn:id":822658,
+        "ovtr:id":"90f66eb2-17b4-4af8-a5d4-b79a467f0f1a"
     },
     "wof:country":"RU",
     "wof:geomhash":"70b0a039faf295088e77f0f7aabed3a7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242996567,
-    "wof:lastmodified":1566632847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pominayevka",
     "wof:parent_id":1108732899,
     "wof:placetype":"locality",

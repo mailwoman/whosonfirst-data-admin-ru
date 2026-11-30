@@ -27,6 +27,12 @@
     "lbl:bbox":"40.43361,47.48778,40.47361,47.52778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258507020041: \"27eef3be-7b64-4216-b3c0-e9ea6d875fb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":527695
+        "gn:id":527695,
+        "ovtr:id":"27eef3be-7b64-4216-b3c0-e9ea6d875fb2"
     },
     "wof:country":"RU",
     "wof:geomhash":"e897b804f5c91c9a5c46b2a4a5ff85b7",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1292931721,
-    "wof:lastmodified":1566619204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kerchinskiy",
     "wof:parent_id":1108737227,
     "wof:placetype":"locality",

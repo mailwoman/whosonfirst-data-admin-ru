@@ -26,6 +26,12 @@
     "lbl:bbox":"36.53479,55.0433,36.57479,55.0833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643286924133: \"67c2c562-a181-4437-b913-2858758491d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816483
+        "gn:id":816483,
+        "ovtr:id":"67c2c562-a181-4437-b913-2858758491d3"
     },
     "wof:country":"RU",
     "wof:geomhash":"5a741fea6a341d66c6ccc2a4b77270bc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243023159,
-    "wof:lastmodified":1566632424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ratmanovo",
     "wof:parent_id":1108735035,
     "wof:placetype":"locality",

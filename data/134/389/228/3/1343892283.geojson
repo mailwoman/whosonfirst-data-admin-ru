@@ -26,6 +26,12 @@
     "lbl:bbox":"89.91333,52.96333,89.95333,53.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8029352853502: \"4acb378e-d1fb-41c5-a8f3-6352243dfa32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1505923
+        "gn:id":1505923,
+        "ovtr:id":"4acb378e-d1fb-41c5-a8f3-6352243dfa32"
     },
     "wof:country":"RU",
     "wof:geomhash":"901b1cceca7ba1eb7fa3e828eaf240b6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343892283,
-    "wof:lastmodified":1566618169,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ilemorov",
     "wof:parent_id":1108732805,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.72799,55.27069,37.76799,55.31069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666932759843: \"36ebcc60-835f-4668-ba35-d94cfb4d2d9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817691
+        "gn:id":817691,
+        "ovtr:id":"36ebcc60-835f-4668-ba35-d94cfb4d2d9e"
     },
     "wof:country":"RU",
     "wof:geomhash":"3101a51dc69e88520c0b8e833f430c59",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293310145,
-    "wof:lastmodified":1566618658,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurgany",
     "wof:parent_id":1108733735,
     "wof:placetype":"locality",

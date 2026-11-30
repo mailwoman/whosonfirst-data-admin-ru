@@ -26,6 +26,12 @@
     "lbl:bbox":"21.26561,54.77198,21.30561,54.81198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635066950810: \"f0b0860f-dd3e-4431-a650-39bce863c91e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825477
+        "gn:id":825477,
+        "ovtr:id":"f0b0860f-dd3e-4431-a650-39bce863c91e"
     },
     "wof:country":"RU",
     "wof:geomhash":"514a0112dc62d6030944bb92c518fdd4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260048531,
-    "wof:lastmodified":1566626753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yel'nikovo",
     "wof:parent_id":890478181,
     "wof:placetype":"locality",

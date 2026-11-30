@@ -26,6 +26,12 @@
     "lbl:bbox":"32.96904,54.45769,33.00904,54.49769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322755708391: \"eeeaa1f7-686c-486b-80a2-ea92a2f3dc26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":490836
+        "gn:id":490836,
+        "ovtr:id":"eeeaa1f7-686c-486b-80a2-ea92a2f3dc26"
     },
     "wof:country":"RU",
     "wof:geomhash":"204db6440914c8948a4b456fea162aee",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360302839,
-    "wof:lastmodified":1566629276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soloven'ki",
     "wof:parent_id":1108733593,
     "wof:placetype":"locality",

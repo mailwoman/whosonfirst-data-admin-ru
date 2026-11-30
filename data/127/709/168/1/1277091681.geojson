@@ -26,6 +26,12 @@
     "lbl:bbox":"39.76784,57.79971,39.80784,57.83971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038607586277: \"31a4baad-4215-45f9-baba-816e6ae81aad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7079459
+        "gn:id":7079459,
+        "ovtr:id":"31a4baad-4215-45f9-baba-816e6ae81aad"
     },
     "wof:country":"RU",
     "wof:geomhash":"eb7197a486f1e07ff6b3e8c2f058774f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277091681,
-    "wof:lastmodified":1566620979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasil'tsevo",
     "wof:parent_id":1108734101,
     "wof:placetype":"locality",

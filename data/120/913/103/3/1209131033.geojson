@@ -26,6 +26,12 @@
     "lbl:bbox":"36.11261,53.19642,36.15261,53.23642",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8505817321229: \"32a4ac14-7dde-4c33-9091-b96acc27af03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":462998
+        "gn:id":462998,
+        "ovtr:id":"32a4ac14-7dde-4c33-9091-b96acc27af03"
     },
     "wof:country":"RU",
     "wof:geomhash":"14d2a08b26490f92df10cfabed6e684c",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209131033,
-    "wof:lastmodified":1566624043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhilyayevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

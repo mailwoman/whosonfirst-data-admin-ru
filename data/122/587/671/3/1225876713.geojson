@@ -26,6 +26,12 @@
     "lbl:bbox":"43.00561,53.42663,43.04561,53.46663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506537806267: \"52fb6571-bc71-46f4-abfc-19a559478c0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484068
+        "gn:id":484068,
+        "ovtr:id":"52fb6571-bc71-46f4-abfc-19a559478c0c"
     },
     "wof:country":"RU",
     "wof:geomhash":"d7b43fe639ec351874529be829ba40aa",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1225876713,
-    "wof:lastmodified":1566635672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatarsko-Nikol'skoye",
     "wof:parent_id":1108735747,
     "wof:placetype":"locality",

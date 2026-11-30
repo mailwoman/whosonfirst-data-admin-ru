@@ -26,6 +26,12 @@
     "lbl:bbox":"33.13305,61.70221,33.17305,61.74221",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353815188703: \"103ff228-9eb4-4698-94c6-98deca220936\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":526251
+        "gn:id":526251,
+        "ovtr:id":"103ff228-9eb4-4698-94c6-98deca220936"
     },
     "wof:country":"RU",
     "wof:geomhash":"0d007e392ad9b4a5f83fa837f5de1f6c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309967277,
-    "wof:lastmodified":1566629847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mishin Sel'ga",
     "wof:parent_id":1108735995,
     "wof:placetype":"locality",

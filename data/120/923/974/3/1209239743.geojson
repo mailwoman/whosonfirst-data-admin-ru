@@ -26,6 +26,12 @@
     "lbl:bbox":"35.4998,53.04829,35.5398,53.08829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838718000791: \"3203cc49-162b-4542-b435-13930c4f3a0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468072
+        "gn:id":468072,
+        "ovtr:id":"3203cc49-162b-4542-b435-13930c4f3a0a"
     },
     "wof:country":"RU",
     "wof:geomhash":"77f940fc0264974b0df8fd6f3d1e6c9a",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209239743,
-    "wof:lastmodified":1566623929,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelagino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

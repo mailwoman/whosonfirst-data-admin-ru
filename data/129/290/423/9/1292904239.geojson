@@ -26,6 +26,12 @@
     "lbl:bbox":"86.31833,51.79667,86.35833,51.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974266912810: \"70c41312-5972-4953-9407-e8394f51ba35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1504448
+        "gn:id":1504448,
+        "ovtr:id":"70c41312-5972-4953-9407-e8394f51ba35"
     },
     "wof:country":"RU",
     "wof:geomhash":"461b364c81be1db3c896461097aaf024",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1292904239,
-    "wof:lastmodified":1566620452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karatorbok",
     "wof:parent_id":1108733289,
     "wof:placetype":"locality",

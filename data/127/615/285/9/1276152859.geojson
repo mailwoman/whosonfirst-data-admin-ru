@@ -26,6 +26,12 @@
     "lbl:bbox":"46.7046,51.06867,46.7446,51.10867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538505470737: \"96729dbb-f20f-4fc7-926c-151a8c3de0a8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":515799
+        "gn:id":515799,
+        "ovtr:id":"96729dbb-f20f-4fc7-926c-151a8c3de0a8"
     },
     "wof:country":"RU",
     "wof:geomhash":"e45e1fbcf6563ebbe8a566ba2c86dc22",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276152859,
-    "wof:lastmodified":1566622346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Internatsional'noye",
     "wof:parent_id":1108734721,
     "wof:placetype":"locality",

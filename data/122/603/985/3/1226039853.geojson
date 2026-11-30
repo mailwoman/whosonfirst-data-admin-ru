@@ -26,6 +26,12 @@
     "lbl:bbox":"38.15571,61.67295,38.19571,61.71295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898091375266: \"a55741c3-5f51-45cb-af8c-6ca3e8ba5921\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":555066
+        "gn:id":555066,
+        "ovtr:id":"a55741c3-5f51-45cb-af8c-6ca3e8ba5921"
     },
     "wof:country":"RU",
     "wof:geomhash":"a1249f9b939abac6abab3773756d2e7f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226039853,
-    "wof:lastmodified":1566635328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivashenskaya",
     "wof:parent_id":890482625,
     "wof:placetype":"locality",

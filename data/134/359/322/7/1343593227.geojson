@@ -26,6 +26,12 @@
     "lbl:bbox":"31.37375,55.34711,31.41375,55.38711",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013040387672: \"746d08ae-6316-4bf5-830b-6fdcfe422c85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465317
+        "gn:id":465317,
+        "ovtr:id":"746d08ae-6316-4bf5-830b-6fdcfe422c85"
     },
     "wof:country":"RU",
     "wof:geomhash":"515ee4d11b002c2214bb8527841a306f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343593227,
-    "wof:lastmodified":1566617393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakrut'ye",
     "wof:parent_id":1108733357,
     "wof:placetype":"locality",

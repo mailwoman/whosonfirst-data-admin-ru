@@ -26,6 +26,12 @@
     "lbl:bbox":"38.95647,55.43341,38.99647,55.47341",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863801628987: \"8fad8044-cf0c-499a-9082-9b9f9212bfe0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":571883
+        "gn:id":571883,
+        "ovtr:id":"8fad8044-cf0c-499a-9082-9b9f9212bfe0"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b47e15637e992cfe648a9c478ce7c15",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1210043491,
-    "wof:lastmodified":1566625321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Botogovo",
     "wof:parent_id":890483457,
     "wof:placetype":"locality",

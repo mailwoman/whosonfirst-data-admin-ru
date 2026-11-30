@@ -26,6 +26,12 @@
     "lbl:bbox":"36.27848,54.10492,36.31848,54.14492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8825336509048: \"fa4c7f30-aef9-4d63-b4db-b0871febd73b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464875
+        "gn:id":464875,
+        "ovtr:id":"fa4c7f30-aef9-4d63-b4db-b0871febd73b"
     },
     "wof:country":"RU",
     "wof:geomhash":"e225842f507750620ff26ba834c0cc63",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326453697,
-    "wof:lastmodified":1566613263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zapadnoye",
     "wof:parent_id":1108736859,
     "wof:placetype":"locality",

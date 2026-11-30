@@ -26,6 +26,12 @@
     "lbl:bbox":"31.78705,58.223,31.82705,58.263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464972129934: \"84787c67-8b54-491b-93ed-d9f08b86796e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475663
+        "gn:id":475663,
+        "ovtr:id":"84787c67-8b54-491b-93ed-d9f08b86796e"
     },
     "wof:country":"RU",
     "wof:geomhash":"76cf3bd5d84bb0ba47d28944ce2b6691",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276147435,
-    "wof:lastmodified":1566622022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkas'ye",
     "wof:parent_id":1108734751,
     "wof:placetype":"locality",

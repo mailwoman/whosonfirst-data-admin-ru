@@ -26,6 +26,12 @@
     "lbl:bbox":"30.9739,54.85904,31.0139,54.89904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892384613466: \"d1d1b64d-59b9-41bb-9284-869b6a49a31e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812289
+        "gn:id":812289,
+        "ovtr:id":"d1d1b64d-59b9-41bb-9284-869b6a49a31e"
     },
     "wof:country":"RU",
     "wof:geomhash":"8ba5a08decd43ed78a4180f77f5c854b",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209036901,
-    "wof:lastmodified":1566624340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nevzuch'ye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

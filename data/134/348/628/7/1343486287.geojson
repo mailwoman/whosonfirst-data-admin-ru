@@ -26,6 +26,12 @@
     "lbl:bbox":"40.28186,55.48252,40.32186,55.52252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240944183081: \"8cf2e94b-3cd7-49a3-8a68-c40dc7f808f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":557270
+        "gn:id":557270,
+        "ovtr:id":"8cf2e94b-3cd7-49a3-8a68-c40dc7f808f8"
     },
     "wof:country":"RU",
     "wof:geomhash":"6987a52e3205a63d40204d0b17554e43",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343486287,
-    "wof:lastmodified":1566616898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Il'ichovo",
     "wof:parent_id":1108733959,
     "wof:placetype":"locality",

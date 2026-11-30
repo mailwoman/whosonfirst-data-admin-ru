@@ -26,6 +26,12 @@
     "lbl:bbox":"43.4065,54.51465,43.4465,54.55465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349822583011: \"bbc88d6b-f540-48bc-bc72-a524c1c53336\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6657216
+        "gn:id":6657216,
+        "ovtr:id":"bbc88d6b-f540-48bc-bc72-a524c1c53336"
     },
     "wof:country":"RU",
     "wof:geomhash":"93b036c7c31f9c5d317e6d35a0051271",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343975123,
-    "wof:lastmodified":1566616292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenakovo",
     "wof:parent_id":1108736975,
     "wof:placetype":"locality",

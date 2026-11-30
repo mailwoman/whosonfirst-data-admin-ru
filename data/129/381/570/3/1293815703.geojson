@@ -26,6 +26,12 @@
     "lbl:bbox":"28.3048,57.7111,28.3448,57.7511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268400596206: \"199e980f-2177-43cf-b43c-30ec3d839825\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7093230
+        "gn:id":7093230,
+        "ovtr:id":"199e980f-2177-43cf-b43c-30ec3d839825"
     },
     "wof:country":"RU",
     "wof:geomhash":"26b8ab6bf8d886ace99124f0a5bc5b24",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293815703,
-    "wof:lastmodified":1566620847,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vysotskoye",
     "wof:parent_id":890485863,
     "wof:placetype":"locality",

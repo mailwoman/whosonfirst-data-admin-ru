@@ -26,6 +26,12 @@
     "lbl:bbox":"71.22779,54.23068,71.26779,54.27068",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454646365978: \"a6e03a6f-9618-47dd-af1c-3c9fc243f914\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1489700
+        "gn:id":1489700,
+        "ovtr:id":"a6e03a6f-9618-47dd-af1c-3c9fc243f914"
     },
     "wof:country":"RU",
     "wof:geomhash":"b551f294b624045327b53a494abd32a3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260097637,
-    "wof:lastmodified":1566626174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Terpen'ye",
     "wof:parent_id":1108735927,
     "wof:placetype":"locality",

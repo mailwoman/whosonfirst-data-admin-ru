@@ -26,6 +26,12 @@
     "lbl:bbox":"34.52528,57.50403,34.56528,57.54403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584166210220: \"2173cffb-c95c-49e6-a107-7abb6183b979\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":453161
+        "gn:id":453161,
+        "ovtr:id":"2173cffb-c95c-49e6-a107-7abb6183b979"
     },
     "wof:country":"RU",
     "wof:geomhash":"2200eeec124519d23bd68c8cbe313f05",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326947451,
-    "wof:lastmodified":1566613430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermakovo",
     "wof:parent_id":1108737769,
     "wof:placetype":"locality",

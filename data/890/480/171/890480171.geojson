@@ -17,6 +17,12 @@
     "lbl:bbox":"36.28,55.11333,36.32,55.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518617366883: \"400963ff-cf58-4588-a74a-04a042c26916\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:concordances":{
         "gn:id":531825,
         "gp:id":2040287,
+        "ovtr:id":"400963ff-cf58-4588-a74a-04a042c26916",
         "qs_pg:id":1242355
     },
     "wof:country":"RU",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":890480171,
-    "wof:lastmodified":1566631001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malakhova",
     "wof:parent_id":890484205,
     "wof:placetype":"locality",

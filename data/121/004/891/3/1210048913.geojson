@@ -26,6 +26,12 @@
     "lbl:bbox":"53.37158,56.48264,53.41158,56.52264",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111932412875: \"9740e492-4db2-4b3b-ad54-af256968fc3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":571175
+        "gn:id":571175,
+        "ovtr:id":"9740e492-4db2-4b3b-ad54-af256968fc3e"
     },
     "wof:country":"RU",
     "wof:geomhash":"59441d6405c9c384d1de0acaf9674abe",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1210048913,
-    "wof:lastmodified":1566625355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Bugrysh",
     "wof:parent_id":1108736391,
     "wof:placetype":"locality",

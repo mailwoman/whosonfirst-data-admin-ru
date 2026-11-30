@@ -26,6 +26,12 @@
     "lbl:bbox":"33.75278,55.66139,33.79278,55.70139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013197037755: \"55329c45-30d9-4d30-9247-93fcd49190ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":813870
+        "gn:id":813870,
+        "ovtr:id":"55329c45-30d9-4d30-9247-93fcd49190ba"
     },
     "wof:country":"RU",
     "wof:geomhash":"f495776e798dd1986c20e26a6ac7babd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276690915,
-    "wof:lastmodified":1566621439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slednevo",
     "wof:parent_id":1108735495,
     "wof:placetype":"locality",

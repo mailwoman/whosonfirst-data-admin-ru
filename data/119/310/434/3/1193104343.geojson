@@ -26,6 +26,12 @@
     "lbl:bbox":"35.72472,55.26389,35.76472,55.30389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917908993947: \"9a6a1e24-0aaf-4895-b7a5-4f83d4f37a60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812031
+        "gn:id":812031,
+        "ovtr:id":"9a6a1e24-0aaf-4895-b7a5-4f83d4f37a60"
     },
     "wof:country":"RU",
     "wof:geomhash":"3043f44d51972e1903271876aec2701d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193104343,
-    "wof:lastmodified":1566625951,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rakhmanina",
     "wof:parent_id":1108735093,
     "wof:placetype":"locality",

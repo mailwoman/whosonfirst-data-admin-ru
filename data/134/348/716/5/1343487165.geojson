@@ -26,6 +26,12 @@
     "lbl:bbox":"43.14294,56.67088,43.18294,56.71088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258785975903: \"0b9da7d7-8da4-4552-a52f-16231bb02afb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608350
+        "gn:id":6608350,
+        "ovtr:id":"0b9da7d7-8da4-4552-a52f-16231bb02afb"
     },
     "wof:country":"RU",
     "wof:geomhash":"2a369cbb441e67bc4c7117e2a39ba9a3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343487165,
-    "wof:lastmodified":1566616980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khmel'nichnoye",
     "wof:parent_id":1108733287,
     "wof:placetype":"locality",

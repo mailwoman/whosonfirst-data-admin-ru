@@ -26,6 +26,12 @@
     "lbl:bbox":"41.73825,48.60846,41.77825,48.64846",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381652602758: \"444ca63f-846f-40aa-a4ed-d8ff022c8b93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":583984
+        "gn:id":583984,
+        "ovtr:id":"444ca63f-846f-40aa-a4ed-d8ff022c8b93"
     },
     "wof:country":"RU",
     "wof:geomhash":"b93f69fd9ad440d08eac5517cb22f2a4",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276475123,
-    "wof:lastmodified":1566622239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agro-Proletarskaya",
     "wof:parent_id":1108735147,
     "wof:placetype":"locality",

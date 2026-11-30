@@ -16,6 +16,12 @@
     "lbl:longitude":80.157052,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373799504792: \"dfb72d74-06e5-4eb5-aae9-8a53ab4879f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":52.654945,
     "mps:longitude":80.157052,
     "mz:hierarchy_label":1,
@@ -55,6 +61,7 @@
     "wof:concordances":{
         "gn:id":1496669,
         "gp:id":2056988,
+        "ovtr:id":"dfb72d74-06e5-4eb5-aae9-8a53ab4879f3",
         "wd:id":"Q7065093"
     },
     "wof:country":"RU",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":102013529,
-    "wof:lastmodified":1566615056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novotroitskoye",
     "wof:parent_id":1108736295,
     "wof:placetype":"locality",

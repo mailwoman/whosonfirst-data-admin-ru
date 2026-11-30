@@ -26,6 +26,12 @@
     "lbl:bbox":"49.67571,56.48252,49.71571,56.52252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041847340787: \"f7b580c7-868a-4a03-8158-ce7e7972fb51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6314733
+        "gn:id":6314733,
+        "ovtr:id":"f7b580c7-868a-4a03-8158-ce7e7972fb51"
     },
     "wof:country":"RU",
     "wof:geomhash":"3ad83eb3a25ebf820096208b0840a7c9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293714327,
-    "wof:lastmodified":1566619620,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novaya Sarda",
     "wof:parent_id":1108732785,
     "wof:placetype":"locality",

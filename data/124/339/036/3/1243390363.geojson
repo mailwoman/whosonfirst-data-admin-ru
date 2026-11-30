@@ -26,6 +26,12 @@
     "lbl:bbox":"34.88056,58.45745,34.92056,58.49745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284962840716: \"a8fc9257-a8e4-4937-82a7-905e5d8f3ffd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":506884
+        "gn:id":506884,
+        "ovtr:id":"a8fc9257-a8e4-4937-82a7-905e5d8f3ffd"
     },
     "wof:country":"RU",
     "wof:geomhash":"6d8e14c0c4aee766017f5c636d6bc7b5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243390363,
-    "wof:lastmodified":1566631370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polutino",
     "wof:parent_id":1108735211,
     "wof:placetype":"locality",

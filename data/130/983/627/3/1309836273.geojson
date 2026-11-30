@@ -26,6 +26,12 @@
     "lbl:bbox":"35.99009,60.49912,36.03009,60.53912",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259701958148: \"349c1469-9059-4a3a-8885-6ca7f1f979b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8643547
+        "gn:id":8643547,
+        "ovtr:id":"349c1469-9059-4a3a-8885-6ca7f1f979b2"
     },
     "wof:country":"RU",
     "wof:geomhash":"9595a0209dfa258ed5730ecd9f982203",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309836273,
-    "wof:lastmodified":1566629903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sjargozero",
     "wof:parent_id":890483547,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.13496,54.07262,37.17496,54.11262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708325392844: \"8d808426-9045-4735-84be-7896b48cf176\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7501650
+        "gn:id":7501650,
+        "ovtr:id":"8d808426-9045-4735-84be-7896b48cf176"
     },
     "wof:country":"RU",
     "wof:geomhash":"75f428b0174797c38c5e17d1b62ee557",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242809601,
-    "wof:lastmodified":1566631504,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhigulevskiy",
     "wof:parent_id":1108733419,
     "wof:placetype":"locality",

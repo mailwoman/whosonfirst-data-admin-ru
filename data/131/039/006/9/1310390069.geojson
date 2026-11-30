@@ -26,6 +26,12 @@
     "lbl:bbox":"56.5347,52.84553,56.5747,52.88553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241984369190: \"681ce144-fbc6-4bfb-8424-44d433611837\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":578856
+        "gn:id":578856,
+        "ovtr:id":"681ce144-fbc6-4bfb-8424-44d433611837"
     },
     "wof:country":"RU",
     "wof:geomhash":"514c7934b24d43eda7478557ebad1870",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310390069,
-    "wof:lastmodified":1566628211,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tyulebayevo",
     "wof:parent_id":1108734773,
     "wof:placetype":"locality",

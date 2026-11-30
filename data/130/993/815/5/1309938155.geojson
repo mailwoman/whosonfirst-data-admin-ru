@@ -26,6 +26,12 @@
     "lbl:bbox":"35.97052,56.51492,36.01052,56.55492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230029747462: \"ed854b5e-6b56-441b-8303-be1157859965\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659317
+        "gn:id":6659317,
+        "ovtr:id":"ed854b5e-6b56-441b-8303-be1157859965"
     },
     "wof:country":"RU",
     "wof:geomhash":"86f75fe5b96e587e505de098de5d3c3f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309938155,
-    "wof:lastmodified":1566630203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zinov'yevo",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

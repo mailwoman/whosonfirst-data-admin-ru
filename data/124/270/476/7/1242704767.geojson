@@ -26,6 +26,12 @@
     "lbl:bbox":"44.18606,55.59841,44.22606,55.63841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224848010945: \"08869e1f-e6cf-485d-9be3-835defbac912\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463748
+        "gn:id":463748,
+        "ovtr:id":"08869e1f-e6cf-485d-9be3-835defbac912"
     },
     "wof:country":"RU",
     "wof:geomhash":"28c42d0755d6df25700c6cb1486e568e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242704767,
-    "wof:lastmodified":1566632449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelenyye Gory",
     "wof:parent_id":1108737287,
     "wof:placetype":"locality",

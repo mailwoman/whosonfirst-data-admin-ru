@@ -26,6 +26,12 @@
     "lbl:bbox":"36.16833,51.8775,36.20833,51.9175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8401982847281: \"c2f207d3-1b3b-4c1d-92cf-300baeb23eee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":810088
+        "gn:id":810088,
+        "ovtr:id":"c2f207d3-1b3b-4c1d-92cf-300baeb23eee"
     },
     "wof:country":"RU",
     "wof:geomhash":"74fa968e0125cc8c0fcfc9b96bb974f1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310432221,
-    "wof:lastmodified":1566628421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chaplygino",
     "wof:parent_id":890483701,
     "wof:placetype":"locality",

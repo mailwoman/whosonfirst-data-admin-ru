@@ -26,6 +26,12 @@
     "lbl:bbox":"37.4375,54.43185,37.4775,54.47185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909672811442: \"fb1cd09d-15b3-44f2-9985-de0cc36dd7b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502560
+        "gn:id":7502560,
+        "ovtr:id":"fb1cd09d-15b3-44f2-9985-de0cc36dd7b6"
     },
     "wof:country":"RU",
     "wof:geomhash":"99f6bfed31a8df2c1fd6d9f85a25ef5b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276474787,
-    "wof:lastmodified":1566622190,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Kleymenovo",
     "wof:parent_id":1108732705,
     "wof:placetype":"locality",

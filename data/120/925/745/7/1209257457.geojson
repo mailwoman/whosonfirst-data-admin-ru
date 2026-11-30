@@ -26,6 +26,12 @@
     "lbl:bbox":"40.91567,57.49432,40.95567,57.53432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189263905485: \"3f5d56ea-bcea-4bc5-9359-0f54f6093d9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6642258
+        "gn:id":6642258,
+        "ovtr:id":"3f5d56ea-bcea-4bc5-9359-0f54f6093d9c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b25d3aa0e15d4432c4203863acf0c865",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209257457,
-    "wof:lastmodified":1566624034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Andreykovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

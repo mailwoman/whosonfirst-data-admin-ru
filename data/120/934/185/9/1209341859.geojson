@@ -26,6 +26,12 @@
     "lbl:bbox":"30.0551,56.216,30.0951,56.256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935700535473: \"0758e00a-437f-41b9-aa19-6983e629a517\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7598112
+        "gn:id":7598112,
+        "ovtr:id":"0758e00a-437f-41b9-aa19-6983e629a517"
     },
     "wof:country":"RU",
     "wof:geomhash":"6d5d092f5862d6f84a008ab23a02a644",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209341859,
-    "wof:lastmodified":1566624707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Levoshovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

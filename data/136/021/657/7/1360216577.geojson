@@ -26,6 +26,12 @@
     "lbl:bbox":"39.4268,55.21688,39.4668,55.25688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033679270764: \"430e720e-3dd2-4254-8d08-605a2984ce26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":522267
+        "gn:id":522267,
+        "ovtr:id":"430e720e-3dd2-4254-8d08-605a2984ce26"
     },
     "wof:country":"RU",
     "wof:geomhash":"7f4cb501b9ce126934d8b38802649ed6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360216577,
-    "wof:lastmodified":1566629692,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikanovo",
     "wof:parent_id":890484099,
     "wof:placetype":"locality",

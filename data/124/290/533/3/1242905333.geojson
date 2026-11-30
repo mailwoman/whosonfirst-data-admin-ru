@@ -26,6 +26,12 @@
     "lbl:bbox":"31.89472,53.8023,31.93472,53.8423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8283740035581: \"b90b3615-25a3-4af3-93f4-ccee5b024a0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":565144
+        "gn:id":565144,
+        "ovtr:id":"b90b3615-25a3-4af3-93f4-ccee5b024a0e"
     },
     "wof:country":"RU",
     "wof:geomhash":"0928149f0a97544eb17fae54c848fd5c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242905333,
-    "wof:lastmodified":1566632731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doroshkovka",
     "wof:parent_id":1108736615,
     "wof:placetype":"locality",

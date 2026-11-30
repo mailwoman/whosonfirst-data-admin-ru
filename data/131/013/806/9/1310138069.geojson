@@ -26,6 +26,12 @@
     "lbl:bbox":"37.5368,57.2173,37.5768,57.2573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340990466370: \"08b9f2ee-9e61-4926-9ef0-48cfcce795cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7586550
+        "gn:id":7586550,
+        "ovtr:id":"08b9f2ee-9e61-4926-9ef0-48cfcce795cf"
     },
     "wof:country":"RU",
     "wof:geomhash":"602a7fe1d107d7a892143bb2196c898b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310138069,
-    "wof:lastmodified":1566627726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shishelevo",
     "wof:parent_id":890485689,
     "wof:placetype":"locality",

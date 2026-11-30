@@ -26,6 +26,12 @@
     "lbl:bbox":"38.40175,58.98636,38.44175,59.02636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232069240170: \"0f8a80af-9200-478f-b4ec-24ce5f8757d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7493977
+        "gn:id":7493977,
+        "ovtr:id":"0f8a80af-9200-478f-b4ec-24ce5f8757d3"
     },
     "wof:country":"RU",
     "wof:geomhash":"b165e4653dfd75be60086c22a1b2f94c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327459363,
-    "wof:lastmodified":1566614728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nagavitsino",
     "wof:parent_id":1108736539,
     "wof:placetype":"locality",

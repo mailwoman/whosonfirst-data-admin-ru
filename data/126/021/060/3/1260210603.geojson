@@ -26,6 +26,12 @@
     "lbl:bbox":"36.34782,55.92993,36.38782,55.96993",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387762024871: \"051f1a01-2ffb-498a-93b3-3572ba52e4c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517434
+        "gn:id":517434,
+        "ovtr:id":"051f1a01-2ffb-498a-93b3-3572ba52e4c6"
     },
     "wof:country":"RU",
     "wof:geomhash":"89786c1b903c6215a3166723bdc13979",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260210603,
-    "wof:lastmodified":1566626719,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Rozhdestveno",
     "wof:parent_id":890484215,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.80357,56.10262,42.84357,56.14262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938107902455: \"af5a3cb6-dd95-4141-82cc-421b4beda74c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610092
+        "gn:id":6610092,
+        "ovtr:id":"af5a3cb6-dd95-4141-82cc-421b4beda74c"
     },
     "wof:country":"RU",
     "wof:geomhash":"5e70705ee64fd33efd1780ae8b042b9a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209840801,
-    "wof:lastmodified":1566623692,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gruzdevskiy",
     "wof:parent_id":1108733915,
     "wof:placetype":"locality",

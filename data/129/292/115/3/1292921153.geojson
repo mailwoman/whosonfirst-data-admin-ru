@@ -26,6 +26,12 @@
     "lbl:bbox":"89.82514,52.85376,89.86514,52.89376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222581346879: \"c7d25a5f-e19b-48ca-8081-92e40b52ffd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487458
+        "gn:id":1487458,
+        "ovtr:id":"c7d25a5f-e19b-48ca-8081-92e40b52ffd3"
     },
     "wof:country":"RU",
     "wof:geomhash":"7e8d0bc028fe746e88d7e42f39fb90e6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1292921153,
-    "wof:lastmodified":1566619122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Imek",
     "wof:parent_id":890478179,
     "wof:placetype":"locality",

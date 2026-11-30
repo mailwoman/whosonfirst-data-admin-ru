@@ -26,6 +26,12 @@
     "lbl:bbox":"34.68848,53.05825,34.72848,53.09825",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978499988064: \"a35cbd68-3397-4a5d-87fe-c65e4d663600\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481068
+        "gn:id":481068,
+        "ovtr:id":"a35cbd68-3397-4a5d-87fe-c65e4d663600"
     },
     "wof:country":"RU",
     "wof:geomhash":"b80e50ea70fed6e34466289fc37fb932",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309794245,
-    "wof:lastmodified":1566630010,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsarevo Zaymishche",
     "wof:parent_id":1108734265,
     "wof:placetype":"locality",

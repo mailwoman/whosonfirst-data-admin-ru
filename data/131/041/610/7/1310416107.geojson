@@ -25,6 +25,12 @@
     "lbl:bbox":"43.63366,54.27589,43.67366,54.31589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8816691120714: \"794fc204-4e49-4ce4-9dff-a4292f0e3229\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6544965
+        "gn:id":6544965,
+        "ovtr:id":"794fc204-4e49-4ce4-9dff-a4292f0e3229"
     },
     "wof:country":"RU",
     "wof:geomhash":"9df472d5f3322727949697f2cc3032ad",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310416107,
-    "wof:lastmodified":1566627630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Lep'yevo",
     "wof:parent_id":1108734735,
     "wof:placetype":"locality",

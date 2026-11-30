@@ -26,6 +26,12 @@
     "lbl:bbox":"43.96882,56.60754,44.00882,56.64754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472502131568: \"3decd3c7-9773-4543-b32e-b1f3a301aee6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608284
+        "gn:id":6608284,
+        "ovtr:id":"3decd3c7-9773-4543-b32e-b1f3a301aee6"
     },
     "wof:country":"RU",
     "wof:geomhash":"75bac4e261d7877a22a6dc49c0279dc6",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326953669,
-    "wof:lastmodified":1566613571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Pokrovskoye",
     "wof:parent_id":1108733627,
     "wof:placetype":"locality",

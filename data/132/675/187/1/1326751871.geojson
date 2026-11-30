@@ -26,6 +26,12 @@
     "lbl:bbox":"45.38204,61.67621,45.42204,61.71621",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409657090099: \"385ca225-9121-4454-9d03-381dfc24a454\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467555
+        "gn:id":467555,
+        "ovtr:id":"385ca225-9121-4454-9d03-381dfc24a454"
     },
     "wof:country":"RU",
     "wof:geomhash":"e4074f8751e29bf5cab7bd81dd7cd760",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326751871,
-    "wof:lastmodified":1566613159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yemel'yanovskaya",
     "wof:parent_id":1108734677,
     "wof:placetype":"locality",

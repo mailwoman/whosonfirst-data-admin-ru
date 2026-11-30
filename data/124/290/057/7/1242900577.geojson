@@ -26,6 +26,12 @@
     "lbl:bbox":"31.21333,59.31333,31.25333,59.35333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8672878720488: \"5cb9e097-0230-408e-a482-4487da282030\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":530609
+        "gn:id":530609,
+        "ovtr:id":"5cb9e097-0230-408e-a482-4487da282030"
     },
     "wof:country":"RU",
     "wof:geomhash":"ff4222523662b59f14c4804799977409",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242900577,
-    "wof:lastmodified":1566632794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Perekhodno",
     "wof:parent_id":890480069,
     "wof:placetype":"locality",

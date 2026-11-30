@@ -26,6 +26,12 @@
     "lbl:bbox":"40.9127,64.4296,40.9527,64.4696",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639843507498: \"e184316e-f706-4f3c-9525-e8af49a39112\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -62,6 +68,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":530134,
+        "ovtr:id":"e184316e-f706-4f3c-9525-e8af49a39112",
         "wk:page":"Malye_Korely"
     },
     "wof:country":"RU",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1260204985,
-    "wof:lastmodified":1566626444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyye Korely",
     "wof:parent_id":890484197,
     "wof:placetype":"locality",

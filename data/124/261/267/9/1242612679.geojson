@@ -26,6 +26,12 @@
     "lbl:bbox":"34.21486,55.60112,34.25486,55.64112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548455552339: \"0860fad8-9b10-42c7-9baa-8ec59025fe74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812332
+        "gn:id":812332,
+        "ovtr:id":"0860fad8-9b10-42c7-9baa-8ec59025fe74"
     },
     "wof:country":"RU",
     "wof:geomhash":"b847802f5f6482620cc693a88d0b25b9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242612679,
-    "wof:lastmodified":1566631741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podovrazhnoye",
     "wof:parent_id":1108735495,
     "wof:placetype":"locality",

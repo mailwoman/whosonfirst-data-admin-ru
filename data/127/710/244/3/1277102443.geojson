@@ -26,6 +26,12 @@
     "lbl:bbox":"36.59556,51.94263,36.63556,51.98263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406128755056: \"e83cf471-045a-46e4-83b7-28ffa13895aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":521105
+        "gn:id":521105,
+        "ovtr:id":"e83cf471-045a-46e4-83b7-28ffa13895aa"
     },
     "wof:country":"RU",
     "wof:geomhash":"0738b38a291bb29c69152fe7ae87dcde",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1277102443,
-    "wof:lastmodified":1566622996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhne-Krasnoye",
     "wof:parent_id":1108736565,
     "wof:placetype":"locality",

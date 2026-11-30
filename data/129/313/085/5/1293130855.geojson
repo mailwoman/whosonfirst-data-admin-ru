@@ -26,6 +26,12 @@
     "lbl:bbox":"36.19786,53.19984,36.23786,53.23984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433344120263: \"d8128257-b40e-42ac-bf25-c659ccf41d32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":567587
+        "gn:id":567587,
+        "ovtr:id":"d8128257-b40e-42ac-bf25-c659ccf41d32"
     },
     "wof:country":"RU",
     "wof:geomhash":"6f96cb6ccca1cb23248814be8666fd4f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293130855,
-    "wof:lastmodified":1566619715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chupakhina",
     "wof:parent_id":1108735081,
     "wof:placetype":"locality",

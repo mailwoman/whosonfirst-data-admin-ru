@@ -26,6 +26,12 @@
     "lbl:bbox":"33.27221,56.62702,33.31221,56.66702",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504404175489: \"1c665dfe-0391-4d90-b039-6d854afa29a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":580055
+        "gn:id":580055,
+        "ovtr:id":"1c665dfe-0391-4d90-b039-6d854afa29a0"
     },
     "wof:country":"RU",
     "wof:geomhash":"f9a45111746198d760a80eaf9130eaf6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327161081,
-    "wof:lastmodified":1566614844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azorodnya",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

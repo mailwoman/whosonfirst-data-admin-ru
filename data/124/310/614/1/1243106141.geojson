@@ -26,6 +26,12 @@
     "lbl:bbox":"41.25126,57.70409,41.29126,57.74409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770282933539: \"45e282bc-1edb-481e-a2da-8a5054ff675c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6283117
+        "gn:id":6283117,
+        "ovtr:id":"45e282bc-1edb-481e-a2da-8a5054ff675c"
     },
     "wof:country":"RU",
     "wof:geomhash":"f30d47e138df84ab0340cdabff7e84c8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243106141,
-    "wof:lastmodified":1566633162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golovtsyno",
     "wof:parent_id":890485451,
     "wof:placetype":"locality",

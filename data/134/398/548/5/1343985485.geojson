@@ -26,6 +26,12 @@
     "lbl:bbox":"43.94857,55.5427,43.98857,55.5827",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313661002046: \"e3f91d35-9d77-4384-8390-180467755aa2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472833
+        "gn:id":472833,
+        "ovtr:id":"e3f91d35-9d77-4384-8390-180467755aa2"
     },
     "wof:country":"RU",
     "wof:geomhash":"10d9c24e424f0e402f397bce30911049",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343985485,
-    "wof:lastmodified":1566615956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volchikhinskiy Maydan",
     "wof:parent_id":890484307,
     "wof:placetype":"locality",

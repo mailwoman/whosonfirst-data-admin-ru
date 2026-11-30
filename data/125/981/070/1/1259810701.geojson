@@ -26,6 +26,12 @@
     "lbl:bbox":"34.60798,57.12853,34.64798,57.16853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067060796192: \"1d7aac7a-d637-4deb-8f6f-526e518a7b10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":503335
+        "gn:id":503335,
+        "ovtr:id":"1d7aac7a-d637-4deb-8f6f-526e518a7b10"
     },
     "wof:country":"RU",
     "wof:geomhash":"92b563366a03dc2ad115a095719c96b0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259810701,
-    "wof:lastmodified":1566634472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pyzhkovo",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

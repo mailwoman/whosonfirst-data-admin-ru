@@ -26,6 +26,12 @@
     "lbl:bbox":"35.60961,54.05649,35.64961,54.09649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001026516354: \"8cf8e748-6d50-4852-9acb-1c17b17c98bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6417885
+        "gn:id":6417885,
+        "ovtr:id":"8cf8e748-6d50-4852-9acb-1c17b17c98bd"
     },
     "wof:country":"RU",
     "wof:geomhash":"1ff63eb0b74690996723018ff2489d0c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293940353,
-    "wof:lastmodified":1566620294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dementeyevka",
     "wof:parent_id":1108734643,
     "wof:placetype":"locality",

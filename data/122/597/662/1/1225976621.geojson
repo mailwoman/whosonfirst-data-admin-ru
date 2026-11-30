@@ -26,6 +26,12 @@
     "lbl:bbox":"36.94952,54.01598,36.98952,54.05598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648197809713: \"a2377630-db3d-4b7b-ab9e-d93989afe704\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6667110
+        "gn:id":6667110,
+        "ovtr:id":"a2377630-db3d-4b7b-ab9e-d93989afe704"
     },
     "wof:country":"RU",
     "wof:geomhash":"da02402ad454fdad69cbf990a4863740",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225976621,
-    "wof:lastmodified":1566635798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pavlitskiy",
     "wof:parent_id":1108733419,
     "wof:placetype":"locality",

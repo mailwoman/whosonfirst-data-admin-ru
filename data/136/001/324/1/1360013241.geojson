@@ -26,6 +26,12 @@
     "lbl:bbox":"34.29451,55.36314,34.33451,55.40314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8920999265964: \"40157c18-2c72-438b-9ea5-73fa22bbb7fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7417118
+        "gn:id":7417118,
+        "ovtr:id":"40157c18-2c72-438b-9ea5-73fa22bbb7fe"
     },
     "wof:country":"RU",
     "wof:geomhash":"648b1003d818b4b7270ed3f50115e85e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360013241,
-    "wof:lastmodified":1566629329,
+    "wof:lastmodified":1796066469,
     "wof:name":"Starosel'ye",
     "wof:parent_id":1108737499,
     "wof:placetype":"locality",

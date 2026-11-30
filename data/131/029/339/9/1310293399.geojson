@@ -26,6 +26,12 @@
     "lbl:bbox":"33.3888,52.3552,33.4288,52.3952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869320573364: \"ac3b9d4f-0faa-439d-a16d-9fe280c48356\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464836
+        "gn:id":464836,
+        "ovtr:id":"ac3b9d4f-0faa-439d-a16d-9fe280c48356"
     },
     "wof:country":"RU",
     "wof:geomhash":"0690f22873314e076fc7d1aa61657d4b",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310293399,
-    "wof:lastmodified":1566628316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zapeson'ye",
     "wof:parent_id":1108735907,
     "wof:placetype":"locality",

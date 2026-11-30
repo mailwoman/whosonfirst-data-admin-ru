@@ -26,6 +26,12 @@
     "lbl:bbox":"40.08226,58.2539,40.12226,58.2939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330357269222: \"e0021827-efe9-4a72-96ab-79a81e9fb97a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6311916
+        "gn:id":6311916,
+        "ovtr:id":"e0021827-efe9-4a72-96ab-79a81e9fb97a"
     },
     "wof:country":"RU",
     "wof:geomhash":"da0a2daabb5a865f5bffc8df0f521165",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343588885,
-    "wof:lastmodified":1566617667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yevsyukovo",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

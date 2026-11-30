@@ -26,6 +26,12 @@
     "lbl:bbox":"58.43677,57.63541,58.47677,57.67541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496685842963: \"4c1a4ff8-c996-46c9-b0c1-51e8270c3096\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":519794
+        "gn:id":519794,
+        "ovtr:id":"4c1a4ff8-c996-46c9-b0c1-51e8270c3096"
     },
     "wof:country":"RU",
     "wof:geomhash":"21f49fa7986994fc4326785f29f774fe",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1326847605,
-    "wof:lastmodified":1566614261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novaya Biz'",
     "wof:parent_id":1108735003,
     "wof:placetype":"locality",

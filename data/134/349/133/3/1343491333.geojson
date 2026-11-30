@@ -26,6 +26,12 @@
     "lbl:bbox":"39.65559,51.9443,39.69559,51.9843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528804665827: \"12478a17-87e5-481e-a9ed-b176707eab67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6764550
+        "gn:id":6764550,
+        "ovtr:id":"12478a17-87e5-481e-a9ed-b176707eab67"
     },
     "wof:country":"RU",
     "wof:geomhash":"fee3d6053cb482f4311fe5f6a640ef0d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343491333,
-    "wof:lastmodified":1566617080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belyayevo",
     "wof:parent_id":1108737205,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"72.69643,54.7015,72.73643,54.7415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874228107087: \"eb251d95-3030-4c96-b176-cb4a75665218\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1504099
+        "gn:id":1504099,
+        "ovtr:id":"eb251d95-3030-4c96-b176-cb4a75665218"
     },
     "wof:country":"RU",
     "wof:geomhash":"cce7b18572b37e7454f6839d02ba61ed",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259520459,
-    "wof:lastmodified":1566633545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaychubay",
     "wof:parent_id":1108736561,
     "wof:placetype":"locality",

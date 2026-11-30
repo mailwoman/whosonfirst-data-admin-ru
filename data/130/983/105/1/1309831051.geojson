@@ -26,6 +26,12 @@
     "lbl:bbox":"41.40392,48.46646,41.44392,48.50646",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335611330348: \"21303aca-dac1-400d-9c02-7b5967ab91ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":542315
+        "gn:id":542315,
+        "ovtr:id":"21303aca-dac1-400d-9c02-7b5967ab91ee"
     },
     "wof:country":"RU",
     "wof:geomhash":"54e943a44e3ab0eb3d8ecf3eac9db0a2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309831051,
-    "wof:lastmodified":1566629893,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasno-Komissarovka",
     "wof:parent_id":1108736903,
     "wof:placetype":"locality",

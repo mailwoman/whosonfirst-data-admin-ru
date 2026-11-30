@@ -26,6 +26,12 @@
     "lbl:bbox":"36.67868,53.12198,36.71868,53.16198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124335181871: \"b81962a2-9d26-401a-9ba8-ac403ca298ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":498088
+        "gn:id":498088,
+        "ovtr:id":"b81962a2-9d26-401a-9ba8-ac403ca298ce"
     },
     "wof:country":"RU",
     "wof:geomhash":"65d0bf30df5d9a5cf494f19c1ad92a1c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343788795,
-    "wof:lastmodified":1566617271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saymonovo",
     "wof:parent_id":1108735081,
     "wof:placetype":"locality",

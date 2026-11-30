@@ -26,6 +26,12 @@
     "lbl:bbox":"37.28,59.56333,37.32,59.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8662785280425: \"5b403be9-9d96-4f53-8196-6cb1ab8ca645\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":509991
+        "gn:id":509991,
+        "ovtr:id":"5b403be9-9d96-4f53-8196-6cb1ab8ca645"
     },
     "wof:country":"RU",
     "wof:geomhash":"e7257a52718a615e3539af7c2ea3c24e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243092769,
-    "wof:lastmodified":1566631215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petrov Pochinok",
     "wof:parent_id":1108733241,
     "wof:placetype":"locality",

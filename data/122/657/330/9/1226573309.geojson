@@ -26,6 +26,12 @@
     "lbl:bbox":"31.01311,54.82593,31.05311,54.86593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684917766454: \"d23d85f5-ca5b-4fba-9fb2-2ac311034236\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":491923
+        "gn:id":491923,
+        "ovtr:id":"d23d85f5-ca5b-4fba-9fb2-2ac311034236"
     },
     "wof:country":"RU",
     "wof:geomhash":"9ae98efeda5cd3c824aef489d9a413c2",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226573309,
-    "wof:lastmodified":1566635453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Slobodka",
     "wof:parent_id":1108736327,
     "wof:placetype":"locality",

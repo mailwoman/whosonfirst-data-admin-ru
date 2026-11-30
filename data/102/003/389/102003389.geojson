@@ -16,6 +16,12 @@
     "lbl:longitude":37.285919,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306608337058: \"5fcd695e-9195-48bf-b049-d5819192aea5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":55.42402,
     "mps:longitude":37.285919,
     "mz:hierarchy_label":1,
@@ -50,7 +56,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":542080,
-        "gp:id":90670842
+        "gp:id":90670842,
+        "ovtr:id":"5fcd695e-9195-48bf-b049-d5819192aea5"
     },
     "wof:country":"RU",
     "wof:geomhash":"8ffc9c67ddf63e28d09955a39f8f332c",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":102003389,
-    "wof:lastmodified":1566615561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnoye",
     "wof:parent_id":1108735435,
     "wof:placetype":"locality",

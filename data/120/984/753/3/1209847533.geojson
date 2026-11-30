@@ -26,6 +26,12 @@
     "lbl:bbox":"32.56583,53.81056,32.60583,53.85056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279708476173: \"2d895e43-82b9-4b44-8867-81ca2cedf23d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817273
+        "gn:id":817273,
+        "ovtr:id":"2d895e43-82b9-4b44-8867-81ca2cedf23d"
     },
     "wof:country":"RU",
     "wof:geomhash":"7f7c5c66cef28b0ff4711cf465fc1276",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209847533,
-    "wof:lastmodified":1566623637,
+    "wof:lastmodified":1796066469,
     "wof:name":"Praskov'ino",
     "wof:parent_id":1108736615,
     "wof:placetype":"locality",

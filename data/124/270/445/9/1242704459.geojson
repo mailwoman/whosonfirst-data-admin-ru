@@ -26,6 +26,12 @@
     "lbl:bbox":"43.57154,56.13007,43.61154,56.17007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234581708281: \"8fec880c-f1f2-4ab1-a19b-f31499371cb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6607333
+        "gn:id":6607333,
+        "ovtr:id":"8fec880c-f1f2-4ab1-a19b-f31499371cb7"
     },
     "wof:country":"RU",
     "wof:geomhash":"2d9fe5745c3dd19c403aeac2cb40a9ad",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242704459,
-    "wof:lastmodified":1566632498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kozhevennoye",
     "wof:parent_id":1108733035,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.26705,56.63028,35.30705,56.67028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360616781744: \"eacd27dd-c851-43a2-9343-306c100bf0bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":538525
+        "gn:id":538525,
+        "ovtr:id":"eacd27dd-c851-43a2-9343-306c100bf0bc"
     },
     "wof:country":"RU",
     "wof:geomhash":"d53cfc04e4f3fc889e279c2500f39f87",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1360017845,
-    "wof:lastmodified":1566629338,
+    "wof:lastmodified":1796066469,
     "wof:name":"Starokurtsovo",
     "wof:parent_id":1108736787,
     "wof:placetype":"locality",

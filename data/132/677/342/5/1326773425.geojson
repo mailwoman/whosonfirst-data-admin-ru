@@ -26,6 +26,12 @@
     "lbl:bbox":"45.4654,58.6316,45.5054,58.6716",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533951346920: \"d8dc6d32-67c9-4327-a1f4-2420519d6443\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7493381
+        "gn:id":7493381,
+        "ovtr:id":"d8dc6d32-67c9-4327-a1f4-2420519d6443"
     },
     "wof:country":"RU",
     "wof:geomhash":"43d1eb4ce852060242dc9d1552050de3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326773425,
-    "wof:lastmodified":1566614285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroshangskoye",
     "wof:parent_id":1108736507,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.9764,52.3689,41.0164,52.4089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759723815896: \"20a5bd96-2106-4a26-b404-9fe999359da1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":496764
+        "gn:id":496764,
+        "ovtr:id":"20a5bd96-2106-4a26-b404-9fe999359da1"
     },
     "wof:country":"RU",
     "wof:geomhash":"f6abc2ac9421bad87f5c1b59aa41c589",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293624177,
-    "wof:lastmodified":1566618860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sergiyevka Pervaya",
     "wof:parent_id":890480665,
     "wof:placetype":"locality",

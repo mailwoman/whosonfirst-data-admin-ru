@@ -26,6 +26,12 @@
     "lbl:bbox":"40.395,57.79361,40.435,57.83361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620661408610: \"5693a60c-fa1e-46ad-b553-cb404b9012a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":487122
+        "gn:id":487122,
+        "ovtr:id":"5693a60c-fa1e-46ad-b553-cb404b9012a3"
     },
     "wof:country":"RU",
     "wof:geomhash":"a7e78b39892e934bf1c5547fedf29ea4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360112071,
-    "wof:lastmodified":1566629554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stroykovo",
     "wof:parent_id":1108735333,
     "wof:placetype":"locality",

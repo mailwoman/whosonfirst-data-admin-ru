@@ -26,6 +26,12 @@
     "lbl:bbox":"30.4486,56.2772,30.4886,56.3172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196738492740: \"309f2e6a-2436-4eb1-90a6-29a781182f61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7598060
+        "gn:id":7598060,
+        "ovtr:id":"309f2e6a-2436-4eb1-90a6-29a781182f61"
     },
     "wof:country":"RU",
     "wof:geomhash":"61643f3f61630c8e299ec9f7c399f3bb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259510457,
-    "wof:lastmodified":1566634280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kos'yanovo",
     "wof:parent_id":890484635,
     "wof:placetype":"locality",

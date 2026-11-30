@@ -26,6 +26,12 @@
     "lbl:bbox":"48.18116,54.79504,48.22116,54.83504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172340774382: \"5a25fe9f-e40a-4418-b940-d1dde6ca89c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6640940
+        "gn:id":6640940,
+        "ovtr:id":"5a25fe9f-e40a-4418-b940-d1dde6ca89c8"
     },
     "wof:country":"RU",
     "wof:geomhash":"d4df5a0dc1b67e0252a8927d9495c9bb",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209341379,
-    "wof:lastmodified":1566624672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyye Mertli",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

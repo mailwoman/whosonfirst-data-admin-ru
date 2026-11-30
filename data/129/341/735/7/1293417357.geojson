@@ -27,6 +27,12 @@
     "lbl:bbox":"85.97139,56.78,86.01139,56.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274747561810: \"b456f5f4-0ee9-42fb-beb2-18f41fad5edb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1499683
+        "gn:id":1499683,
+        "ovtr:id":"b456f5f4-0ee9-42fb-beb2-18f41fad5edb"
     },
     "wof:country":"RU",
     "wof:geomhash":"23f565c2f69f43c772465acd3118b0f4",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293417357,
-    "wof:lastmodified":1566619299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malozhirovo",
     "wof:parent_id":1108732801,
     "wof:placetype":"locality",

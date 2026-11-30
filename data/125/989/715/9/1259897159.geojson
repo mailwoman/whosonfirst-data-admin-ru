@@ -26,6 +26,12 @@
     "lbl:bbox":"44.06104,56.95751,44.10104,56.99751",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689063712055: \"fbb092d8-6b0e-4e9a-8b9b-a49fdbca6c6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419149
+        "gn:id":6419149,
+        "ovtr:id":"fbb092d8-6b0e-4e9a-8b9b-a49fdbca6c6d"
     },
     "wof:country":"RU",
     "wof:geomhash":"29bc905162d20d8cd942319ce378f217",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259897159,
-    "wof:lastmodified":1566634397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermilovskaya Stroyka",
     "wof:parent_id":1108734635,
     "wof:placetype":"locality",

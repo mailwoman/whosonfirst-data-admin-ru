@@ -26,6 +26,12 @@
     "lbl:bbox":"31.47246,55.42534,31.51246,55.46534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594760931775: \"18734725-4da8-463c-b9b6-d5cc306bd2ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475078
+        "gn:id":475078,
+        "ovtr:id":"18734725-4da8-463c-b9b6-d5cc306bd2ce"
     },
     "wof:country":"RU",
     "wof:geomhash":"7fe1dc80f2294bc2163032438e339cbc",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242899185,
-    "wof:lastmodified":1566631594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Lugi",
     "wof:parent_id":1108733357,
     "wof:placetype":"locality",

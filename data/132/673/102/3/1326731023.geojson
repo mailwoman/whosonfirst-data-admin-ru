@@ -26,6 +26,12 @@
     "lbl:bbox":"86.58333,51.76417,86.62333,51.80417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424527583855: \"04cdfd1e-7da7-4cfc-a017-7754127143e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1497631
+        "gn:id":1497631,
+        "ovtr:id":"04cdfd1e-7da7-4cfc-a017-7754127143e0"
     },
     "wof:country":"RU",
     "wof:geomhash":"afcb622de4508310c835780d62734193",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1326731023,
-    "wof:lastmodified":1566613328,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikol'sk",
     "wof:parent_id":1108733289,
     "wof:placetype":"locality",

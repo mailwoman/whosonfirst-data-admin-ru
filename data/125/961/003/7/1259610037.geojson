@@ -27,6 +27,12 @@
     "lbl:bbox":"43.01306,45.57833,43.05306,45.61833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8090767068471: \"78bfd162-4171-4c91-b3f3-ea4a800513d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573861
+        "gn:id":573861,
+        "ovtr:id":"78bfd162-4171-4c91-b3f3-ea4a800513d7"
     },
     "wof:country":"RU",
     "wof:geomhash":"962514f28db36be1ddfa526ca3aa63c8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259610037,
-    "wof:lastmodified":1566634081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Barkhanchak",
     "wof:parent_id":1108734005,
     "wof:placetype":"locality",

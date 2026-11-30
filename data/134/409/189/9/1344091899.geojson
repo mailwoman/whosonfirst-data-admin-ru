@@ -26,6 +26,12 @@
     "lbl:bbox":"43.50315,54.60886,43.54315,54.64886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534721561282: \"5250b74f-21b2-4fb9-9861-0d8e3bc2e791\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6658706
+        "gn:id":6658706,
+        "ovtr:id":"5250b74f-21b2-4fb9-9861-0d8e3bc2e791"
     },
     "wof:country":"RU",
     "wof:geomhash":"e88e8970d0b229790614a7c9765c0820",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344091899,
-    "wof:lastmodified":1566616639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Armeyevka",
     "wof:parent_id":1108736975,
     "wof:placetype":"locality",

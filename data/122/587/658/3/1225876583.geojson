@@ -26,6 +26,12 @@
     "lbl:bbox":"38.2021,58.8648,38.2421,58.9048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311665563420: \"32a4e8c6-16e1-43ab-9993-3e4cc8505148\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7459520
+        "gn:id":7459520,
+        "ovtr:id":"32a4e8c6-16e1-43ab-9993-3e4cc8505148"
     },
     "wof:country":"RU",
     "wof:geomhash":"d2f9d1eb1886833b8a993adec015fb6b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225876583,
-    "wof:lastmodified":1566635643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khlomovo",
     "wof:parent_id":1108733241,
     "wof:placetype":"locality",

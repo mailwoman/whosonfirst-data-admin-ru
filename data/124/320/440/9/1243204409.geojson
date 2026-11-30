@@ -26,6 +26,12 @@
     "lbl:bbox":"29.7908,56.098,29.8308,56.138",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360903608354: \"d2631c01-0783-4c97-a34a-56c4353b19f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7599146
+        "gn:id":7599146,
+        "ovtr:id":"d2631c01-0783-4c97-a34a-56c4353b19f4"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b32a024fc8b6bb2d9ec4219e8554d33",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243204409,
-    "wof:lastmodified":1566632897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talankino",
     "wof:parent_id":1108735357,
     "wof:placetype":"locality",

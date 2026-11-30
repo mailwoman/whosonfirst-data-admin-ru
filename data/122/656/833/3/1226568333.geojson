@@ -26,6 +26,12 @@
     "lbl:bbox":"34.67603,55.37572,34.71603,55.41572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823666855475: \"0a2cd31d-ccde-4585-a653-1a9b67769712\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7428550
+        "gn:id":7428550,
+        "ovtr:id":"0a2cd31d-ccde-4585-a653-1a9b67769712"
     },
     "wof:country":"RU",
     "wof:geomhash":"126f563265e0146eb61b81293776b3b3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226568333,
-    "wof:lastmodified":1566635146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korobeyniki",
     "wof:parent_id":1108737499,
     "wof:placetype":"locality",

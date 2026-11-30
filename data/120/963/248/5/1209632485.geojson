@@ -26,6 +26,12 @@
     "lbl:bbox":"35.8825,56.71565,35.9225,56.75565",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009315831623: \"7b423738-55ea-49ab-931a-7666420c676c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6663164
+        "gn:id":6663164,
+        "ovtr:id":"7b423738-55ea-49ab-931a-7666420c676c"
     },
     "wof:country":"RU",
     "wof:geomhash":"ba816fb03aabfb608f09d68d9166e1fd",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209632485,
-    "wof:lastmodified":1566623406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Grishkino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

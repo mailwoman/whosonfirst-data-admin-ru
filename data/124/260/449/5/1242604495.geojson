@@ -26,6 +26,12 @@
     "lbl:bbox":"35.81167,55.42,35.85167,55.46",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975579519575: \"91f23d12-36b1-4d9f-aff4-e434e63699ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":582971
+        "gn:id":582971,
+        "ovtr:id":"91f23d12-36b1-4d9f-aff4-e434e63699ed"
     },
     "wof:country":"RU",
     "wof:geomhash":"acd3c33dc2d59e3b886c16e5ae414faa",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242604495,
-    "wof:lastmodified":1566631786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aleksenki",
     "wof:parent_id":1108735221,
     "wof:placetype":"locality",

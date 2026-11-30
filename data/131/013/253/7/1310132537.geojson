@@ -26,6 +26,12 @@
     "lbl:bbox":"48.12383,55.08356,48.16383,55.12356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699345225329: \"cc78c06c-edee-4de8-b194-4c60ecdf0e1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":827941
+        "gn:id":827941,
+        "ovtr:id":"cc78c06c-edee-4de8-b194-4c60ecdf0e1a"
     },
     "wof:country":"RU",
     "wof:geomhash":"b38db12ac8bd838949a94aef5eab042a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310132537,
-    "wof:lastmodified":1566627722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyr-Tavgel'dino",
     "wof:parent_id":890487943,
     "wof:placetype":"locality",

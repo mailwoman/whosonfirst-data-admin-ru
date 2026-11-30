@@ -26,6 +26,12 @@
     "lbl:bbox":"50.3042,56.9219,50.3442,56.9619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145465775555: \"94be1079-f85d-421f-a608-6d69500e6a1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7869382
+        "gn:id":7869382,
+        "ovtr:id":"94be1079-f85d-421f-a608-6d69500e6a1a"
     },
     "wof:country":"RU",
     "wof:geomhash":"1fa4a5fd12a71171fe83087f60844831",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327188363,
-    "wof:lastmodified":1566614921,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akmazinki",
     "wof:parent_id":1108737201,
     "wof:placetype":"locality",

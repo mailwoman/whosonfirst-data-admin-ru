@@ -26,6 +26,12 @@
     "lbl:bbox":"40.04571,57.94671,40.08571,57.98671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246529674078: \"45c45933-86d9-4b17-ac3f-4fb10f3b09d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641137
+        "gn:id":6641137,
+        "ovtr:id":"45c45933-86d9-4b17-ac3f-4fb10f3b09d8"
     },
     "wof:country":"RU",
     "wof:geomhash":"165a82e1c9ab05ad4edcd477796634d7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327248509,
-    "wof:lastmodified":1566613798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agolinskoye",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

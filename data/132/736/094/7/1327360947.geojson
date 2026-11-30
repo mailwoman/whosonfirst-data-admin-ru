@@ -26,6 +26,12 @@
     "lbl:bbox":"37.54868,59.84069,37.58868,59.88069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203299381904: \"1b93370f-5f9b-480b-80d4-0178ea6f49fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":518624
+        "gn:id":518624,
+        "ovtr:id":"1b93370f-5f9b-480b-80d4-0178ea6f49fb"
     },
     "wof:country":"RU",
     "wof:geomhash":"4304dc60352c304d4585d7ef5ee2b8f5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327360947,
-    "wof:lastmodified":1566613036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Maksimovo",
     "wof:parent_id":890484519,
     "wof:placetype":"locality",

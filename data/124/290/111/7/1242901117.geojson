@@ -26,6 +26,12 @@
     "lbl:bbox":"38.0433,57.259,38.0833,57.299",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992664580718: \"e55a4e9d-081d-4d53-b587-32b1b08a7424\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588042
+        "gn:id":7588042,
+        "ovtr:id":"e55a4e9d-081d-4d53-b587-32b1b08a7424"
     },
     "wof:country":"RU",
     "wof:geomhash":"b1e6158333d757a320c78b4ccef87931",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242901117,
-    "wof:lastmodified":1566632759,
+    "wof:lastmodified":1796066469,
     "wof:name":"Benetovo",
     "wof:parent_id":1108734207,
     "wof:placetype":"locality",

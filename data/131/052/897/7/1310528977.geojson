@@ -27,6 +27,12 @@
     "lbl:bbox":"41.76333,53.51333,41.80333,53.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879913791059: \"a6f98bb9-0cf5-44ea-b1a0-2f7aba137351\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":530612
+        "gn:id":530612,
+        "ovtr:id":"a6f98bb9-0cf5-44ea-b1a0-2f7aba137351"
     },
     "wof:country":"RU",
     "wof:geomhash":"cd1576b87364ee81ec000613f51ee247",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310528977,
-    "wof:lastmodified":1566628109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Pechayevo",
     "wof:parent_id":1108735203,
     "wof:placetype":"locality",

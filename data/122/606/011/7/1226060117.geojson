@@ -26,6 +26,12 @@
     "lbl:bbox":"41.07613,60.44609,41.11613,60.48609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013551817114: \"71f9d66f-212e-4023-aec9-abaf95107fb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467363
+        "gn:id":467363,
+        "ovtr:id":"71f9d66f-212e-4023-aec9-abaf95107fb3"
     },
     "wof:country":"RU",
     "wof:geomhash":"ad62d42c8fdd0f84d2a49da329d16d8c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226060117,
-    "wof:lastmodified":1566636497,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yereminskaya",
     "wof:parent_id":1108737719,
     "wof:placetype":"locality",

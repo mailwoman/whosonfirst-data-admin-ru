@@ -26,6 +26,12 @@
     "lbl:bbox":"63.61944,57.51675,63.65944,57.55675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328673393689: \"9eebd162-7e4d-4fd3-8e71-c956ff7a95a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6853120
+        "gn:id":6853120,
+        "ovtr:id":"9eebd162-7e4d-4fd3-8e71-c956ff7a95a5"
     },
     "wof:country":"RU",
     "wof:geomhash":"1b569d07e5708e5657ee68089d248d88",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277107183,
-    "wof:lastmodified":1566623073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malaya Menshikova",
     "wof:parent_id":1108732849,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.38282,58.80451,41.42282,58.84451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602288401450: \"1eda5e1a-e4f7-4434-899b-467cdeac4927\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609655
+        "gn:id":6609655,
+        "ovtr:id":"1eda5e1a-e4f7-4434-899b-467cdeac4927"
     },
     "wof:country":"RU",
     "wof:geomhash":"2324907cb9206846979ee51a8973a8e2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193066621,
-    "wof:lastmodified":1566625472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grigor'yevo",
     "wof:parent_id":1108733127,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.9197,54.67991,33.9597,54.71991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541194811831: \"64b5dc85-eb9f-41b3-9989-eaa321a2b1d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":532519
+        "gn:id":532519,
+        "ovtr:id":"64b5dc85-eb9f-41b3-9989-eaa321a2b1d3"
     },
     "wof:country":"RU",
     "wof:geomhash":"fa9379b2befc889c75779f392f3f5cfa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276470197,
-    "wof:lastmodified":1566622226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lyubogoshcha",
     "wof:parent_id":1108737149,
     "wof:placetype":"locality",

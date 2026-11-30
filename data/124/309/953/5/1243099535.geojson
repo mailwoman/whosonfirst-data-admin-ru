@@ -26,6 +26,12 @@
     "lbl:bbox":"32.9024,58.76943,32.9424,58.80943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704462242938: \"9fd6f3bd-e298-4e9f-b444-165d37a65404\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465371
+        "gn:id":465371,
+        "ovtr:id":"9fd6f3bd-e298-4e9f-b444-165d37a65404"
     },
     "wof:country":"RU",
     "wof:geomhash":"c593bd5622f25006d93f62f9c7bf7249",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243099535,
-    "wof:lastmodified":1566631153,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakhozha",
     "wof:parent_id":1108735039,
     "wof:placetype":"locality",

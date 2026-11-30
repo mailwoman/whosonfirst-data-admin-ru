@@ -26,6 +26,12 @@
     "lbl:bbox":"48.11462,55.16189,48.15462,55.20189",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375508858277: \"5500281d-e0c3-451d-a4ad-74110ae4b8b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":480121
+        "gn:id":480121,
+        "ovtr:id":"5500281d-e0c3-451d-a4ad-74110ae4b8b6"
     },
     "wof:country":"RU",
     "wof:geomhash":"78b3fc102c6108bb9337b718fa11e744",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242809913,
-    "wof:lastmodified":1566631453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tutayevo",
     "wof:parent_id":1108732749,
     "wof:placetype":"locality",

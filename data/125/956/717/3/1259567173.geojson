@@ -26,6 +26,12 @@
     "lbl:bbox":"36.27599,50.42485,36.31599,50.46485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341533862281: \"62cb878b-6531-48b2-ac1a-5cb3eb26424a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":807255
+        "gn:id":807255,
+        "ovtr:id":"62cb878b-6531-48b2-ac1a-5cb3eb26424a"
     },
     "wof:country":"RU",
     "wof:geomhash":"05c027776e056a3a250fc32392d9fc13",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259567173,
-    "wof:lastmodified":1566634212,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tserkovnyy",
     "wof:parent_id":1108732931,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:latitude":55.703306,
     "lbl:longitude":37.76825,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108736135 name=Kuz'minki: \"Yakimanka is a central Moscow district on the other side of the city; this neighbourhood lies in Kuzminki District.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":55.696345,
     "mps:longitude":37.778385,
     "mz:hierarchy_label":1,
@@ -121,12 +127,11 @@
     "src:lbl_centroid":"mz",
     "src:population":"geonames",
     "wof:belongsto":[
-        102191581,
         85632685,
-        102003033,
+        85688085,
+        102191581,
         874393555,
-        1108736095,
-        85688085
+        1108736135
     ],
     "wof:breaches":[
         85903547
@@ -147,9 +152,8 @@
         {
             "continent_id":102191581,
             "country_id":85632685,
-            "county_id":1108736095,
+            "county_id":1108736135,
             "empire_id":874393555,
-            "locality_id":102003033,
             "neighbourhood_id":85903303,
             "region_id":85688085
         }
@@ -158,9 +162,9 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690859245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuzminki",
-    "wof:parent_id":102003033,
+    "wof:parent_id":1108736135,
     "wof:placetype":"neighbourhood",
     "wof:population":143000,
     "wof:population_rank":9,

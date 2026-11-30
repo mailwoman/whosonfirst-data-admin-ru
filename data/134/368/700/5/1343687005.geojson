@@ -26,6 +26,12 @@
     "lbl:bbox":"38.1102,51.6219,38.1502,51.6619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590697891173: \"b4fc5893-c09e-43ed-bce5-3139d53f8e10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":511027
+        "gn:id":511027,
+        "ovtr:id":"b4fc5893-c09e-43ed-bce5-3139d53f8e10"
     },
     "wof:country":"RU",
     "wof:geomhash":"5a8ad68127e4cc695dd556d75f6432fb",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343687005,
-    "wof:lastmodified":1566617475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasil'yevskiy",
     "wof:parent_id":1108734301,
     "wof:placetype":"locality",

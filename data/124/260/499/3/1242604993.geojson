@@ -26,6 +26,12 @@
     "lbl:bbox":"33.52294,56.14101,33.56294,56.18101",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630925765092: \"c15740f6-f724-4e74-8a4c-7aff1785a5a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820984
+        "gn:id":820984,
+        "ovtr:id":"c15740f6-f724-4e74-8a4c-7aff1785a5a6"
     },
     "wof:country":"RU",
     "wof:geomhash":"341acf80080efd53af55420562e7a03a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242604993,
-    "wof:lastmodified":1566631801,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kholmika",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

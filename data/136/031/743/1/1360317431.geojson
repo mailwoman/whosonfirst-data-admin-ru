@@ -26,6 +26,12 @@
     "lbl:bbox":"94.0939,55.8109,94.1339,55.8509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8110583533554: \"03fe29be-6647-401a-ab12-00727dc70923\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8356834
+        "gn:id":8356834,
+        "ovtr:id":"03fe29be-6647-401a-ab12-00727dc70923"
     },
     "wof:country":"RU",
     "wof:geomhash":"4b4b9dde27b460e2cd6d41f8bcfa97bb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360317431,
-    "wof:lastmodified":1566629248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balayskiy Kosovor",
     "wof:parent_id":1108737155,
     "wof:placetype":"locality",

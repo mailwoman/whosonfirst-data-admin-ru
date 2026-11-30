@@ -26,6 +26,12 @@
     "lbl:bbox":"41.92247,43.97171,41.96247,44.01171",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841788942912: \"84955d4a-51db-460b-a9a5-67f3bad9e5e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476293
+        "gn:id":476293,
+        "ovtr:id":"84955d4a-51db-460b-a9a5-67f3bad9e5e8"
     },
     "wof:country":"RU",
     "wof:geomhash":"ca9eb0663db7f140c936be775479e38c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209666379,
-    "wof:lastmodified":1566624233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vazhnoye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

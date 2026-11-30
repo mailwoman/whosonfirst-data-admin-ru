@@ -26,6 +26,12 @@
     "lbl:bbox":"32.46629,54.95156,32.50629,54.99156",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367711736823: \"c2c57953-b11a-4a4a-b17f-684d54f273fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":815088
+        "gn:id":815088,
+        "ovtr:id":"c2c57953-b11a-4a4a-b17f-684d54f273fb"
     },
     "wof:country":"RU",
     "wof:geomhash":"031e7af87917dfa6cb54294283acf3de",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309741845,
-    "wof:lastmodified":1566630400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molyavchino",
     "wof:parent_id":890483075,
     "wof:placetype":"locality",

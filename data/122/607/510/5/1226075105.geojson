@@ -26,6 +26,12 @@
     "lbl:bbox":"39.79119,57.11864,39.83119,57.15864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116034116766: \"851ada1b-75ad-473b-be16-500414359fff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7078488
+        "gn:id":7078488,
+        "ovtr:id":"851ada1b-75ad-473b-be16-500414359fff"
     },
     "wof:country":"RU",
     "wof:geomhash":"bf2bd8cd0c22102b930ce23ca5cd7efb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226075105,
-    "wof:lastmodified":1566636607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoivanovo",
     "wof:parent_id":1108736313,
     "wof:placetype":"locality",

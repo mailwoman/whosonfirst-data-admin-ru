@@ -26,6 +26,12 @@
     "lbl:bbox":"33.75139,55.32306,33.79139,55.36306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886949174253: \"25ca296a-3bf4-46cf-a2f6-5495c1338369\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":811533
+        "gn:id":811533,
+        "ovtr:id":"25ca296a-3bf4-46cf-a2f6-5495c1338369"
     },
     "wof:country":"RU",
     "wof:geomhash":"77b70c4c75c986de1939a0c6ad44440b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343297237,
-    "wof:lastmodified":1566618120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivanniki",
     "wof:parent_id":890483077,
     "wof:placetype":"locality",

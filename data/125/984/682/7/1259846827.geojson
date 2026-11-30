@@ -26,6 +26,12 @@
     "lbl:bbox":"35.81822,53.92763,35.85822,53.96763",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655079922922: \"fe51843c-8d7f-4065-985c-219c69589bd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":565914
+        "gn:id":565914,
+        "ovtr:id":"fe51843c-8d7f-4065-985c-219c69589bd7"
     },
     "wof:country":"RU",
     "wof:geomhash":"e6df8df4eddcb5fb5cade4781b6d5f04",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259846827,
-    "wof:lastmodified":1566633627,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dmitriyevskiy",
     "wof:parent_id":1108734643,
     "wof:placetype":"locality",

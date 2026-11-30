@@ -26,6 +26,12 @@
     "lbl:bbox":"39.51608,58.37778,39.55608,58.41778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342452141329: \"4f4a7eea-9084-43a6-9d27-93c987c297ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":522075
+        "gn:id":522075,
+        "ovtr:id":"4f4a7eea-9084-43a6-9d27-93c987c297ba"
     },
     "wof:country":"RU",
     "wof:geomhash":"291fb26a5b5468b89af84cff2a1decd1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293227787,
-    "wof:lastmodified":1566619800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikola-Ramen'ye",
     "wof:parent_id":890483297,
     "wof:placetype":"locality",

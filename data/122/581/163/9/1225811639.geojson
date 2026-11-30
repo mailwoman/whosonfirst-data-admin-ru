@@ -26,6 +26,12 @@
     "lbl:bbox":"48.40352,41.73869,48.44352,41.77869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720236015841: \"34a54c5e-42a4-437c-8a6f-b46656d6eb0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6823623
+        "gn:id":6823623,
+        "ovtr:id":"34a54c5e-42a4-437c-8a6f-b46656d6eb0e"
     },
     "wof:country":"RU",
     "wof:geomhash":"c4cc52e0e4a35f31cf43780deafd8880",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225811639,
-    "wof:lastmodified":1566635552,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilichkhan",
     "wof:parent_id":890487897,
     "wof:placetype":"locality",

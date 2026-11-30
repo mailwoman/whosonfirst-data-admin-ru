@@ -26,6 +26,12 @@
     "lbl:bbox":"40.12831,58.12589,40.16831,58.16589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190346043011: \"ef67247c-05f5-4cd2-8414-e5f3128a118f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6312007
+        "gn:id":6312007,
+        "ovtr:id":"ef67247c-05f5-4cd2-8414-e5f3128a118f"
     },
     "wof:country":"RU",
     "wof:geomhash":"0228ec507e3edefda87e57b44ef6dab8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193043347,
-    "wof:lastmodified":1566625670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rastilovo",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

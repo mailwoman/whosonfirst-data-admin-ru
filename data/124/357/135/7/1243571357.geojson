@@ -26,6 +26,12 @@
     "lbl:bbox":"37.927,57.1723,37.967,57.2123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594917131606: \"f29b5ef0-5a67-4844-9136-ef5e2acfa1c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7586608
+        "gn:id":7586608,
+        "ovtr:id":"f29b5ef0-5a67-4844-9136-ef5e2acfa1c4"
     },
     "wof:country":"RU",
     "wof:geomhash":"b1be23c26c55dbad16e08d016cbeecfe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243571357,
-    "wof:lastmodified":1566632210,
+    "wof:lastmodified":1796066469,
     "wof:name":"Serebryanikovo",
     "wof:parent_id":1108734207,
     "wof:placetype":"locality",

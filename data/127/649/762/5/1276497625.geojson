@@ -26,6 +26,12 @@
     "lbl:bbox":"44.65673,58.63928,44.69673,58.67928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8154052545392: \"a1728d08-2b34-4dcf-a458-d642cac04c38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":507049
+        "gn:id":507049,
+        "ovtr:id":"a1728d08-2b34-4dcf-a458-d642cac04c38"
     },
     "wof:country":"RU",
     "wof:geomhash":"720c41dbe858243a422f0fafe9a14961",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276497625,
-    "wof:lastmodified":1566622151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polovinkovo",
     "wof:parent_id":1108734531,
     "wof:placetype":"locality",

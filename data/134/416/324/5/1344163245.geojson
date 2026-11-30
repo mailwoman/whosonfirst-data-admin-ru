@@ -26,6 +26,12 @@
     "lbl:bbox":"85.00087,52.27359,85.04087,52.31359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966743517050: \"6be2abe1-882e-4914-9665-4762ba414674\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610815
+        "gn:id":6610815,
+        "ovtr:id":"6be2abe1-882e-4914-9665-4762ba414674"
     },
     "wof:country":"RU",
     "wof:geomhash":"f133280e335296406876765cb111f482",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344163245,
-    "wof:lastmodified":1566617904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirovskiy",
     "wof:parent_id":890482279,
     "wof:placetype":"locality",

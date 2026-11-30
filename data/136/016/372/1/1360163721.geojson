@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4615,55.9876,61.5015,56.0276",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648368346511: \"35f08e74-d77a-4c66-bffb-1ad1fa739d1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1504663
+        "gn:id":1504663,
+        "ovtr:id":"35f08e74-d77a-4c66-bffb-1ad1fa739d1b"
     },
     "wof:country":"RU",
     "wof:geomhash":"fe4761e111cae97365c6b1ed12657b68",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360163721,
-    "wof:lastmodified":1566629586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Kanzafarovo",
     "wof:parent_id":1108734299,
     "wof:placetype":"locality",

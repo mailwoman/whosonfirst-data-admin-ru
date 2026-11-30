@@ -26,6 +26,12 @@
     "lbl:bbox":"53.53828,56.94703,53.57828,56.98703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188914468075: \"313aa809-d19c-400b-a3cd-eb0f3bde1387\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6683484
+        "gn:id":6683484,
+        "ovtr:id":"313aa809-d19c-400b-a3cd-eb0f3bde1387"
     },
     "wof:country":"RU",
     "wof:geomhash":"8793bb9379f57f51a1ddf4daef6b556e",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209442277,
-    "wof:lastmodified":1566625050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novokvarsinskoye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

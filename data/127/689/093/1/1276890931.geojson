@@ -26,6 +26,12 @@
     "lbl:bbox":"28.65522,57.57515,28.69522,57.61515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126068602011: \"03398c18-bfec-46f6-97d9-4dc9e24f20db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7093497
+        "gn:id":7093497,
+        "ovtr:id":"03398c18-bfec-46f6-97d9-4dc9e24f20db"
     },
     "wof:country":"RU",
     "wof:geomhash":"5faad84abc25110945a572bee93ac264",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276890931,
-    "wof:lastmodified":1566621296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khracheva Gora",
     "wof:parent_id":890485863,
     "wof:placetype":"locality",

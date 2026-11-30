@@ -26,6 +26,12 @@
     "lbl:bbox":"35.39386,52.88417,35.43386,52.92417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232227764611: \"6555c125-2b8a-44c1-980d-1d2c297842fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":516009
+        "gn:id":516009,
+        "ovtr:id":"6555c125-2b8a-44c1-980d-1d2c297842fa"
     },
     "wof:country":"RU",
     "wof:geomhash":"575af5fbed93771005634d0373f1e843",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259510729,
-    "wof:lastmodified":1566634287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Okolenka",
     "wof:parent_id":1108736489,
     "wof:placetype":"locality",

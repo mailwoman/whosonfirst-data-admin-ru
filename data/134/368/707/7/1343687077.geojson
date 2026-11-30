@@ -26,6 +26,12 @@
     "lbl:bbox":"30.46384,57.99667,30.50384,58.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147531709240: \"92185a3c-c066-4e20-aa58-bfec3f02a98a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472565
+        "gn:id":472565,
+        "ovtr:id":"92185a3c-c066-4e20-aa58-bfec3f02a98a"
     },
     "wof:country":"RU",
     "wof:geomhash":"9c3bd8a678b853cb4b8dc3b7e48c447d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343687077,
-    "wof:lastmodified":1566617473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vol'noye Zagorodishche",
     "wof:parent_id":1108736687,
     "wof:placetype":"locality",

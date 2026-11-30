@@ -26,6 +26,12 @@
     "lbl:bbox":"39.68503,53.70633,39.72503,53.74633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832617099805: \"98c61d27-2e09-4e8a-8041-060cc254f347\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":519038
+        "gn:id":519038,
+        "ovtr:id":"98c61d27-2e09-4e8a-8041-060cc254f347"
     },
     "wof:country":"RU",
     "wof:geomhash":"8c8e7c21ab24a446891309c1e3aa8e7a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276367149,
-    "wof:lastmodified":1566622919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novo-Barakovo",
     "wof:parent_id":1108736637,
     "wof:placetype":"locality",

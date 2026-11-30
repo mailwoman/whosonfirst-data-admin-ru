@@ -26,6 +26,12 @@
     "lbl:bbox":"29.6275,56.604,29.6675,56.644",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101922594317: \"e4d3ccd2-fc09-4b90-af63-6eb165a4d43d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7598592
+        "gn:id":7598592,
+        "ovtr:id":"e4d3ccd2-fc09-4b90-af63-6eb165a4d43d"
     },
     "wof:country":"RU",
     "wof:geomhash":"87a4209ddac93859a33defd9968bf65d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326657253,
-    "wof:lastmodified":1566614512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kelkishi",
     "wof:parent_id":1108735545,
     "wof:placetype":"locality",

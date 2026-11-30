@@ -26,6 +26,12 @@
     "lbl:bbox":"36.42321,54.11564,36.46321,54.15564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614267723411: \"cf87422a-4912-4250-9b91-0ecc5ef0db68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":462298
+        "gn:id":462298,
+        "ovtr:id":"cf87422a-4912-4250-9b91-0ecc5ef0db68"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b7e0e219b1cc806902a3dd0adfc3d87",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276891405,
-    "wof:lastmodified":1566621306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Znamenskoye",
     "wof:parent_id":1108736859,
     "wof:placetype":"locality",

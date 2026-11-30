@@ -26,6 +26,12 @@
     "lbl:bbox":"34.32244,57.329,34.36244,57.369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302492793877: \"615b4972-81a6-4654-b329-935fcd995b4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463792
+        "gn:id":463792,
+        "ovtr:id":"615b4972-81a6-4654-b329-935fcd995b4a"
     },
     "wof:country":"RU",
     "wof:geomhash":"3b08831eecef6f9fc1a457d0bf4f5ddc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243199685,
-    "wof:lastmodified":1566633206,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelentsevo",
     "wof:parent_id":1108737769,
     "wof:placetype":"locality",

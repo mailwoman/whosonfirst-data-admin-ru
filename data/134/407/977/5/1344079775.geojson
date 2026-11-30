@@ -26,6 +26,12 @@
     "lbl:bbox":"85.28216,52.27096,85.32216,52.31096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484504712703: \"fddfd636-38fc-49e3-bfde-b5a89ed32699\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610813
+        "gn:id":6610813,
+        "ovtr:id":"fddfd636-38fc-49e3-bfde-b5a89ed32699"
     },
     "wof:country":"RU",
     "wof:geomhash":"8360932db5326655493b8c738061589f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344079775,
-    "wof:lastmodified":1566616683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Leninskoye",
     "wof:parent_id":890482279,
     "wof:placetype":"locality",

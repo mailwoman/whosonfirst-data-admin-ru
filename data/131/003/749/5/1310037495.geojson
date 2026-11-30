@@ -26,6 +26,12 @@
     "lbl:bbox":"40.10706,57.49966,40.14706,57.53966",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733576454238: \"5cc42efc-a61b-4f61-9779-8b01f0d0c162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641508
+        "gn:id":6641508,
+        "ovtr:id":"5cc42efc-a61b-4f61-9779-8b01f0d0c162"
     },
     "wof:country":"RU",
     "wof:geomhash":"c0bdb66a47a1481426e6879062fc410f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310037495,
-    "wof:lastmodified":1566628542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zabornoye",
     "wof:parent_id":1108734101,
     "wof:placetype":"locality",

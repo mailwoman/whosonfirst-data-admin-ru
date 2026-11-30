@@ -26,6 +26,12 @@
     "lbl:bbox":"41.47368,58.52412,41.51368,58.56412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909026419453: \"7dbf8ca3-265e-469c-ad8f-f898246f05c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610019
+        "gn:id":6610019,
+        "ovtr:id":"7dbf8ca3-265e-469c-ad8f-f898246f05c4"
     },
     "wof:country":"RU",
     "wof:geomhash":"2b213bf4523bf98d09db9d9a82644420",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293152345,
-    "wof:lastmodified":1566619460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pegalitsino",
     "wof:parent_id":1108733127,
     "wof:placetype":"locality",

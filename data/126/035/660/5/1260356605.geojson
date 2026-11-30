@@ -26,6 +26,12 @@
     "lbl:bbox":"35.96153,54.24265,36.00153,54.28265",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951663280342: \"3df62c53-6182-43b9-ba45-8dc4bdb441cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6417870
+        "gn:id":6417870,
+        "ovtr:id":"3df62c53-6182-43b9-ba45-8dc4bdb441cd"
     },
     "wof:country":"RU",
     "wof:geomhash":"e66bc239bfcce1848f69af1b7dfe16bd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260356605,
-    "wof:lastmodified":1566626782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Afanas'yevo",
     "wof:parent_id":1108735801,
     "wof:placetype":"locality",

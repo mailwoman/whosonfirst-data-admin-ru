@@ -26,6 +26,12 @@
     "lbl:bbox":"46.33854,52.7021,46.37854,52.7421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8809503893187: \"acef600f-89f9-46de-a764-9a39ec9839f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":553285
+        "gn:id":553285,
+        "ovtr:id":"acef600f-89f9-46de-a764-9a39ec9839f7"
     },
     "wof:country":"RU",
     "wof:geomhash":"55bf5caa22f8f24956f6b43197fb1f05",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276261567,
-    "wof:lastmodified":1566621202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamyshinka",
     "wof:parent_id":1108734233,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.99006,53.48516,46.03006,53.52516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011216740851: \"ff276214-5814-49e2-8f89-319123588f83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":473791
+        "gn:id":473791,
+        "ovtr:id":"ff276214-5814-49e2-8f89-319123588f83"
     },
     "wof:country":"RU",
     "wof:geomhash":"a651e44d37f84f18265677357ce94827",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326455453,
-    "wof:lastmodified":1566613253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vichkiley",
     "wof:parent_id":1108735369,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.26395,54.20382,37.30395,54.24382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370933152321: \"5b45e515-f092-4bd2-b8c7-27c2b6315628\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502350
+        "gn:id":7502350,
+        "ovtr:id":"5b45e515-f092-4bd2-b8c7-27c2b6315628"
     },
     "wof:country":"RU",
     "wof:geomhash":"4f42f4480774b6cab825d172b4882dba",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225961571,
-    "wof:lastmodified":1566635820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yefimovo",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

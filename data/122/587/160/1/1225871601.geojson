@@ -26,6 +26,12 @@
     "lbl:bbox":"39.0768,57.1559,39.1168,57.1959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354288178383: \"d4c371dc-f3dd-4e2f-86cb-70409dfb0c4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7078521
+        "gn:id":7078521,
+        "ovtr:id":"d4c371dc-f3dd-4e2f-86cb-70409dfb0c4a"
     },
     "wof:country":"RU",
     "wof:geomhash":"6c42ed2509c0ed239da271ac5acd5d66",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225871601,
-    "wof:lastmodified":1566635611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rozhdestvenno",
     "wof:parent_id":890483305,
     "wof:placetype":"locality",

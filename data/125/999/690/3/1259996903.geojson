@@ -26,6 +26,12 @@
     "lbl:bbox":"29.73315,59.71887,29.77315,59.75887",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8355515136661: \"1a2d75b4-6180-4f19-98ad-7508022da374\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6647793
+        "gn:id":6647793,
+        "ovtr:id":"1a2d75b4-6180-4f19-98ad-7508022da374"
     },
     "wof:country":"RU",
     "wof:geomhash":"5261cc5683e1d0044ee23b6e90e17cf5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259996903,
-    "wof:lastmodified":1566633579,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Zaborod'ye",
     "wof:parent_id":890481533,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.14886,56.08256,42.18886,56.12256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769320660900: \"ee9b19d5-411f-478d-b6b9-8d78f52f9ae7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":478200
+        "gn:id":478200,
+        "ovtr:id":"ee9b19d5-411f-478d-b6b9-8d78f52f9ae7"
     },
     "wof:country":"RU",
     "wof:geomhash":"a4b74088e8e40fcd4b7ef2791dd8001e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310719197,
-    "wof:lastmodified":1566627835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uspenskiy Pogost",
     "wof:parent_id":1108737505,
     "wof:placetype":"locality",

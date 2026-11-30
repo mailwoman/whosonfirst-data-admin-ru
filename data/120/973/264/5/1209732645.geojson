@@ -26,6 +26,12 @@
     "lbl:bbox":"43.46371,59.83314,43.50371,59.87314",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8643780198668: \"8b07c3fa-ac4b-487c-8675-af1e257503a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463861
+        "gn:id":463861,
+        "ovtr:id":"8b07c3fa-ac4b-487c-8675-af1e257503a2"
     },
     "wof:country":"RU",
     "wof:geomhash":"96e68444d3354692d320f4e289abf922",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209732645,
-    "wof:lastmodified":1566624833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zeleniki",
     "wof:parent_id":890483755,
     "wof:placetype":"locality",

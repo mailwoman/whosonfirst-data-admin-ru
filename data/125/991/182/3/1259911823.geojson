@@ -26,6 +26,12 @@
     "lbl:bbox":"43.74612,54.41949,43.78612,54.45949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551879641023: \"16d93b39-61fe-4e91-8738-52ee76d0ca75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6654446
+        "gn:id":6654446,
+        "ovtr:id":"16d93b39-61fe-4e91-8738-52ee76d0ca75"
     },
     "wof:country":"RU",
     "wof:geomhash":"ae7c04c450b94508e3fcf3ac029fa5d6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259911823,
-    "wof:lastmodified":1566633373,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bobylevskiye Vyselki",
     "wof:parent_id":1108734735,
     "wof:placetype":"locality",

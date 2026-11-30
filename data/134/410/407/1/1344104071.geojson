@@ -26,6 +26,12 @@
     "lbl:bbox":"29.9241,61.30028,29.9641,61.34028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147938196847: \"ee356d77-ec9d-4d25-8b49-23f2dc358b6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8435919
+        "gn:id":8435919,
+        "ovtr:id":"ee356d77-ec9d-4d25-8b49-23f2dc358b6b"
     },
     "wof:country":"RU",
     "wof:geomhash":"e8fa7dc056d53cf979097674753c75cd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344104071,
-    "wof:lastmodified":1566617881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Otsanlahti",
     "wof:parent_id":890482597,
     "wof:placetype":"locality",

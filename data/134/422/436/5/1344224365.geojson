@@ -26,6 +26,12 @@
     "lbl:bbox":"35.80111,54.08465,35.84111,54.12465",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8679456940560: \"ede0f9ca-3e82-4a4f-9458-cb0a94e541d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475047
+        "gn:id":475047,
+        "ovtr:id":"ede0f9ca-3e82-4a4f-9458-cb0a94e541d7"
     },
     "wof:country":"RU",
     "wof:geomhash":"269dd4edf41029bdf28d5ab988ca5c12",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344224365,
-    "wof:lastmodified":1566616355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Pryski",
     "wof:parent_id":1108734643,
     "wof:placetype":"locality",

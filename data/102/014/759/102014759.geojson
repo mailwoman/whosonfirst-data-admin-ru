@@ -16,6 +16,12 @@
     "lbl:longitude":112.132408,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036954271487: \"13118726-4eea-46e4-86dc-61133085cb35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.125022,
     "mps:longitude":112.132408,
     "mz:hierarchy_label":1,
@@ -60,7 +66,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2016072,
-        "gp:id":2089213
+        "gp:id":2089213,
+        "ovtr:id":"13118726-4eea-46e4-86dc-61133085cb35"
     },
     "wof:country":"RU",
     "wof:geomhash":"343d40092c3285a9dbdf9ed3216bb2d5",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":102014759,
-    "wof:lastmodified":1566615122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doroninskoye",
     "wof:parent_id":1108737167,
     "wof:placetype":"locality",

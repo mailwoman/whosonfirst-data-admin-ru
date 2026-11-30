@@ -26,6 +26,12 @@
     "lbl:bbox":"40.7002,49.7764,40.7402,49.8164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8384544103974: \"dac9c07c-eea6-40a8-8be2-9c5ef74f1ac6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":809219
+        "gn:id":809219,
+        "ovtr:id":"dac9c07c-eea6-40a8-8be2-9c5ef74f1ac6"
     },
     "wof:country":"RU",
     "wof:geomhash":"d502dd8677c358dc3138e8bc02611c94",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326647181,
-    "wof:lastmodified":1566614407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malevanyy",
     "wof:parent_id":1108733045,
     "wof:placetype":"locality",

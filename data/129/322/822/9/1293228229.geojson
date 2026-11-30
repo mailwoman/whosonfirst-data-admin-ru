@@ -26,6 +26,12 @@
     "lbl:bbox":"36.0722,56.1222,36.1122,56.1622",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8781621275709: \"ace9d945-27f7-4372-be11-7db974285db5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7601430
+        "gn:id":7601430,
+        "ovtr:id":"ace9d945-27f7-4372-be11-7db974285db5"
     },
     "wof:country":"RU",
     "wof:geomhash":"1edd6826d3d8bd658c2e55ba5947bee6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293228229,
-    "wof:lastmodified":1566619830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ochishchevo",
     "wof:parent_id":890486787,
     "wof:placetype":"locality",

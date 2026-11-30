@@ -26,6 +26,12 @@
     "lbl:bbox":"37.09667,56.26333,37.13667,56.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417338603415: \"dd530fc1-c40e-4145-a79c-599973615758\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464958
+        "gn:id":464958,
+        "ovtr:id":"dd530fc1-c40e-4145-a79c-599973615758"
     },
     "wof:country":"RU",
     "wof:geomhash":"46c8c93923b24a43e4d434c988ea09d2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326662265,
-    "wof:lastmodified":1566613489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaovrazh'ye",
     "wof:parent_id":890484217,
     "wof:placetype":"locality",

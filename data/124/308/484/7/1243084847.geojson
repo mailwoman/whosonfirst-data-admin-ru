@@ -26,6 +26,12 @@
     "lbl:bbox":"52.2731,52.8212,52.3131,52.8612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799564547816: \"5c676195-55aa-4d91-b386-9ac09c75ba56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7452938
+        "gn:id":7452938,
+        "ovtr:id":"5c676195-55aa-4d91-b386-9ac09c75ba56"
     },
     "wof:country":"RU",
     "wof:geomhash":"71c56c45529d2a8ad4b9070c1637789f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243084847,
-    "wof:lastmodified":1566631294,
+    "wof:lastmodified":1796066469,
     "wof:name":"Michurina",
     "wof:parent_id":1108733151,
     "wof:placetype":"locality",

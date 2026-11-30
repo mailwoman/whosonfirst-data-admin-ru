@@ -26,6 +26,12 @@
     "lbl:bbox":"40.47134,55.05193,40.51134,55.09193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836359766971: \"b42a9e61-f516-41a0-ae64-9cd8493bda95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":582255
+        "gn:id":582255,
+        "ovtr:id":"b42a9e61-f516-41a0-ae64-9cd8493bda95"
     },
     "wof:country":"RU",
     "wof:geomhash":"538d807eebb0366e8f430be37afde191",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259710807,
-    "wof:lastmodified":1566633894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amleshevo",
     "wof:parent_id":890483545,
     "wof:placetype":"locality",

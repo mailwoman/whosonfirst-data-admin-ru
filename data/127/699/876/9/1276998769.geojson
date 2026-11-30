@@ -26,6 +26,12 @@
     "lbl:bbox":"48.7717,55.7598,48.8117,55.7998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849521565262: \"0ee4af3e-de68-4b81-aed3-e63a579fc7b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7760392
+        "gn:id":7760392,
+        "ovtr:id":"0ee4af3e-de68-4b81-aed3-e63a579fc7b1"
     },
     "wof:country":"RU",
     "wof:geomhash":"f9396616176e6ee582676faba88e3d28",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276998769,
-    "wof:lastmodified":1566622618,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pustyye Markvashi",
     "wof:parent_id":890483053,
     "wof:placetype":"locality",

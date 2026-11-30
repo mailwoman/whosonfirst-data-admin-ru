@@ -26,6 +26,12 @@
     "lbl:bbox":"31.82114,57.95939,31.86114,57.99939",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070374417014: \"36a3d8b1-5d6b-49d5-b39f-e4999e18b461\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":578926
+        "gn:id":578926,
+        "ovtr:id":"36a3d8b1-5d6b-49d5-b39f-e4999e18b461"
     },
     "wof:country":"RU",
     "wof:geomhash":"edc1fe0cfe0359adbbfc68cfcaa1c39c",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326655405,
-    "wof:lastmodified":1566614546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baryshevo",
     "wof:parent_id":1108735769,
     "wof:placetype":"locality",

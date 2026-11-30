@@ -26,6 +26,12 @@
     "lbl:bbox":"20.36867,54.47987,20.40867,54.51987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984774111112: \"bdac7596-8b6b-4d42-b035-69ae33397ad7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825715
+        "gn:id":825715,
+        "ovtr:id":"bdac7596-8b6b-4d42-b035-69ae33397ad7"
     },
     "wof:country":"RU",
     "wof:geomhash":"88e7c3ae5c7794ccd02dba95ad91d7d4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226198401,
-    "wof:lastmodified":1566634746,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vysokoye",
     "wof:parent_id":890479667,
     "wof:placetype":"locality",

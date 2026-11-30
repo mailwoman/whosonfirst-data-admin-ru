@@ -26,6 +26,12 @@
     "lbl:bbox":"35.78512,56.56688,35.82512,56.60688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375029324598: \"15a6df78-1dbd-4d28-a6ec-1024fa38e06a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659660
+        "gn:id":6659660,
+        "ovtr:id":"15a6df78-1dbd-4d28-a6ec-1024fa38e06a"
     },
     "wof:country":"RU",
     "wof:geomhash":"71123a6e50e1a19fba3f17c433594716",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293910765,
-    "wof:lastmodified":1566618738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Litobovo",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

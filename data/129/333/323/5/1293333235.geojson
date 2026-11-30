@@ -26,6 +26,12 @@
     "lbl:bbox":"45.39822,58.72358,45.43822,58.76358",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628021101489: \"6c06e0b4-088a-4d14-846f-7bf2094f12b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":470728
+        "gn:id":470728,
+        "ovtr:id":"6c06e0b4-088a-4d14-846f-7bf2094f12b4"
     },
     "wof:country":"RU",
     "wof:geomhash":"047f522141655abfd9827b405cbc541a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293333235,
-    "wof:lastmodified":1566620337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vyatsko-Nikolayevskoye",
     "wof:parent_id":1108736035,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.95187,53.09231,34.99187,53.13231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194088855667: \"3280b217-7f6b-4b78-b411-293670f80577\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6284870
+        "gn:id":6284870,
+        "ovtr:id":"3280b217-7f6b-4b78-b411-293670f80577"
     },
     "wof:country":"RU",
     "wof:geomhash":"7c21bc9895f9ba0706d3b0d2278909ab",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326818683,
-    "wof:lastmodified":1566613207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zatirnaya",
     "wof:parent_id":1108734265,
     "wof:placetype":"locality",

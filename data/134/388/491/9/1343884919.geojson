@@ -26,6 +26,12 @@
     "lbl:bbox":"48.40659,54.82813,48.44659,54.86813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731933409191: \"745586f7-e7a5-4758-8e4b-b6a70ac1777f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6640979
+        "gn:id":6640979,
+        "ovtr:id":"745586f7-e7a5-4758-8e4b-b6a70ac1777f"
     },
     "wof:country":"RU",
     "wof:geomhash":"7aca25df0f7d5a4a20292b09fa7dd788",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343884919,
-    "wof:lastmodified":1566618427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyye Tinchali",
     "wof:parent_id":890487943,
     "wof:placetype":"locality",

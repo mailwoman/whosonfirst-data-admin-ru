@@ -26,6 +26,12 @@
     "lbl:bbox":"43.90231,60.69616,43.94231,60.73616",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230213910111: \"cefd0b51-5206-4cb7-b483-ea081c71f663\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467270
+        "gn:id":467270,
+        "ovtr:id":"cefd0b51-5206-4cb7-b483-ea081c71f663"
     },
     "wof:country":"RU",
     "wof:geomhash":"ce8cfa7e855091f433c824378342b120",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209842569,
-    "wof:lastmodified":1566623661,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermakovskaya",
     "wof:parent_id":1108736939,
     "wof:placetype":"locality",

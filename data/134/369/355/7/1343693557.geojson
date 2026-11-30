@@ -26,6 +26,12 @@
     "lbl:bbox":"31.72215,60.01559,31.76215,60.05559",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498688581980: \"536530e7-5e40-4c9d-97ff-001463664975\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":536283
+        "gn:id":536283,
+        "ovtr:id":"536530e7-5e40-4c9d-97ff-001463664975"
     },
     "wof:country":"RU",
     "wof:geomhash":"89c315954ec768277470f051b78a93b3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343693557,
-    "wof:lastmodified":1566617584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lemassar'",
     "wof:parent_id":890484443,
     "wof:placetype":"locality",

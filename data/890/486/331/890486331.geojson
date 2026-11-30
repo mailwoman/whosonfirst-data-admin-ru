@@ -17,6 +17,12 @@
     "lbl:bbox":"28.89049,59.78042,28.93049,59.82042",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322663090908: \"f26c8554-122a-489d-b84c-a470a7c3708d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -48,6 +54,7 @@
     "wof:concordances":{
         "gn:id":492657,
         "gp:id":2084805,
+        "ovtr:id":"f26c8554-122a-489d-b84c-a470a7c3708d",
         "qs_pg:id":452941
     },
     "wof:country":"RU",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":890486331,
-    "wof:lastmodified":1566630840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sista-Palkino",
     "wof:parent_id":890481533,
     "wof:placetype":"locality",

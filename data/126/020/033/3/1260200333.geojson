@@ -26,6 +26,12 @@
     "lbl:bbox":"39.68,59.34667,39.72,59.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863507545036: \"87c90edd-914a-454d-bde4-6ced9142c6ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":512330
+        "gn:id":512330,
+        "ovtr:id":"87c90edd-914a-454d-bde4-6ced9142c6ab"
     },
     "wof:country":"RU",
     "wof:geomhash":"69ac5ed74aaa0d63feb3dacbdde0aede",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260200333,
-    "wof:lastmodified":1566626464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pasynkova",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"20.66306,54.72667,20.70306,54.76667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444386312187: \"381d4aae-6c31-4e84-91bf-918aa31ac631\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":868089
+        "gn:id":868089,
+        "ovtr:id":"381d4aae-6c31-4e84-91bf-918aa31ac631"
     },
     "wof:country":"RU",
     "wof:geomhash":"90c8753d83a78258ed20cfafe36443d5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276182555,
-    "wof:lastmodified":1566621353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sazanovka",
     "wof:parent_id":1108733955,
     "wof:placetype":"locality",

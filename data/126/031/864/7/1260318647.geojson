@@ -26,6 +26,12 @@
     "lbl:bbox":"50.94129,53.25426,50.98129,53.29426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388428980068: \"40178864-fc20-4a1b-8d48-bebd77e181e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6857714
+        "gn:id":6857714,
+        "ovtr:id":"40178864-fc20-4a1b-8d48-bebd77e181e0"
     },
     "wof:country":"RU",
     "wof:geomhash":"c779e72100217948f9f8062b954afc5d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260318647,
-    "wof:lastmodified":1566626295,
+    "wof:lastmodified":1796066469,
     "wof:name":"Veretyayevka",
     "wof:parent_id":890486911,
     "wof:placetype":"locality",

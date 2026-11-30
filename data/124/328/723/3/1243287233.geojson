@@ -27,6 +27,12 @@
     "lbl:bbox":"34.91333,58.04667,34.95333,58.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855355482968: \"4843c0a1-9707-4f50-8c61-3fd73a09cd8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":537731
+        "gn:id":537731,
+        "ovtr:id":"4843c0a1-9707-4f50-8c61-3fd73a09cd8c"
     },
     "wof:country":"RU",
     "wof:geomhash":"19e39b91df5b2235923a99c9318b5889",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243287233,
-    "wof:lastmodified":1566633092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuznetskoye",
     "wof:parent_id":1108737137,
     "wof:placetype":"locality",

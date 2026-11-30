@@ -26,6 +26,12 @@
     "lbl:bbox":"39.63981,57.59405,39.67981,57.63405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8313320143518: \"550877a5-20b8-4593-b9d7-ad4f02dbba1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7079073
+        "gn:id":7079073,
+        "ovtr:id":"550877a5-20b8-4593-b9d7-ad4f02dbba1d"
     },
     "wof:country":"RU",
     "wof:geomhash":"ea87702ce5e2b378d2cd9f26273c4a27",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309932821,
-    "wof:lastmodified":1566630204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ivankovo-Koshevniki",
     "wof:parent_id":1108734101,
     "wof:placetype":"locality",

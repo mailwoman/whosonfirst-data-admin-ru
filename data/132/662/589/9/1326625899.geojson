@@ -26,6 +26,12 @@
     "lbl:bbox":"37.9275,51.2668,37.9675,51.3068",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837044060690: \"279efa63-10b8-453e-85ab-d92c3fd4cc67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":807294
+        "gn:id":807294,
+        "ovtr:id":"279efa63-10b8-453e-85ab-d92c3fd4cc67"
     },
     "wof:country":"RU",
     "wof:geomhash":"6349b2ba1421d2426baa5b8f3ac0d8c2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326625899,
-    "wof:lastmodified":1566614431,
+    "wof:lastmodified":1796066469,
     "wof:name":"Borotnikovo",
     "wof:parent_id":1108736799,
     "wof:placetype":"locality",

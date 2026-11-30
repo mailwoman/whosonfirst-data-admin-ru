@@ -26,6 +26,12 @@
     "lbl:bbox":"32.54832,59.98897,32.58832,60.02897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674310788339: \"c92e8b0f-dcfc-4d2e-be29-728ebf821389\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":550773
+        "gn:id":550773,
+        "ovtr:id":"c92e8b0f-dcfc-4d2e-be29-728ebf821389"
     },
     "wof:country":"RU",
     "wof:geomhash":"974ad2231448f2793dacaa3ab58e310e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276147805,
-    "wof:lastmodified":1566622028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khamantovo",
     "wof:parent_id":1108735431,
     "wof:placetype":"locality",

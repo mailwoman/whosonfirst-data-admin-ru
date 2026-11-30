@@ -26,6 +26,12 @@
     "lbl:bbox":"37.77596,53.06572,37.81596,53.10572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137552636544: \"42cda9d7-c7fe-4bac-8c82-657dc6d56b5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821146
+        "gn:id":821146,
+        "ovtr:id":"42cda9d7-c7fe-4bac-8c82-657dc6d56b5c"
     },
     "wof:country":"RU",
     "wof:geomhash":"705c81927aefa64d2b51ff38a39c0ccd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226775127,
-    "wof:lastmodified":1566636293,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yur'yev Les",
     "wof:parent_id":1108735491,
     "wof:placetype":"locality",

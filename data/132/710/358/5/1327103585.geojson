@@ -26,6 +26,12 @@
     "lbl:bbox":"42.13524,57.19573,42.17524,57.23573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842001961420: \"095c66a8-7604-412e-9b3a-468253ed5912\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573652
+        "gn:id":573652,
+        "ovtr:id":"095c66a8-7604-412e-9b3a-468253ed5912"
     },
     "wof:country":"RU",
     "wof:geomhash":"f19014dcdf08847f6deeb2027622a943",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327103585,
-    "wof:lastmodified":1566614714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Gaydorovo",
     "wof:parent_id":1108737425,
     "wof:placetype":"locality",

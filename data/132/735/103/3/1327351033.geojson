@@ -26,6 +26,12 @@
     "lbl:bbox":"35.32652,55.85506,35.36652,55.89506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225772560236: \"b0db17a3-a1d1-4875-a149-cb1f3146c29e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":564550
+        "gn:id":564550,
+        "ovtr:id":"b0db17a3-a1d1-4875-a149-cb1f3146c29e"
     },
     "wof:country":"RU",
     "wof:geomhash":"9c282cfbd9662f4764c288d76543bfe1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327351033,
-    "wof:lastmodified":1566613961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dubronivka",
     "wof:parent_id":1108736495,
     "wof:placetype":"locality",

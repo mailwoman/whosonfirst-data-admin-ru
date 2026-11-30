@@ -26,6 +26,12 @@
     "lbl:bbox":"34.82773,52.74407,34.86773,52.78407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319876874961: \"8989dfec-efd6-4f71-9657-808437e05d23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":549405
+        "gn:id":549405,
+        "ovtr:id":"8989dfec-efd6-4f71-9657-808437e05d23"
     },
     "wof:country":"RU",
     "wof:geomhash":"45310195718aef188c8b821e725e148d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242756205,
-    "wof:lastmodified":1566631633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khoteyevo",
     "wof:parent_id":1108733097,
     "wof:placetype":"locality",

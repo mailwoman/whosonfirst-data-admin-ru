@@ -26,6 +26,12 @@
     "lbl:bbox":"40.34773,58.72598,40.38773,58.76598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515120415298: \"ab80c8fc-c182-4ad5-9916-46e1d1e7f76a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467226
+        "gn:id":467226,
+        "ovtr:id":"ab80c8fc-c182-4ad5-9916-46e1d1e7f76a"
     },
     "wof:country":"RU",
     "wof:geomhash":"5764739ca77db59022aea7a59bdb7c1a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327459533,
-    "wof:lastmodified":1566614731,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yermolino",
     "wof:parent_id":1108733937,
     "wof:placetype":"locality",

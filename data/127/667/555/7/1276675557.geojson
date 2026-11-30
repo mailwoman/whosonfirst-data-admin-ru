@@ -26,6 +26,12 @@
     "lbl:bbox":"33.58323,57.46244,33.62323,57.50244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536752345653: \"a20cd810-dacd-4b63-8d1d-d2372b8f305b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517511
+        "gn:id":517511,
+        "ovtr:id":"a20cd810-dacd-4b63-8d1d-d2372b8f305b"
     },
     "wof:country":"RU",
     "wof:geomhash":"275538e2ad1d16faf492d0495d58b538",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276675557,
-    "wof:lastmodified":1566621607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Koz'yanovo",
     "wof:parent_id":1108733531,
     "wof:placetype":"locality",

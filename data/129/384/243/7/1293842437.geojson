@@ -26,6 +26,12 @@
     "lbl:bbox":"41.18639,56.93139,41.22639,56.97139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325033169472: \"3fe2103a-4584-4635-8706-0e1fad794d81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6423519
+        "gn:id":6423519,
+        "ovtr:id":"3fe2103a-4584-4635-8706-0e1fad794d81"
     },
     "wof:country":"RU",
     "wof:geomhash":"4c2cb9c2984b898c3ac8813e59b4c616",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293842437,
-    "wof:lastmodified":1566619385,
+    "wof:lastmodified":1796066469,
     "wof:name":"Desyatskoye",
     "wof:parent_id":890481975,
     "wof:placetype":"locality",

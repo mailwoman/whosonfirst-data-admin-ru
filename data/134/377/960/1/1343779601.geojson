@@ -26,6 +26,12 @@
     "lbl:bbox":"37.31561,52.43123,37.35561,52.47123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446524944741: \"e50c2095-7927-42d2-9324-a4508e6e9012\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":479494
+        "gn:id":479494,
+        "ovtr:id":"e50c2095-7927-42d2-9324-a4508e6e9012"
     },
     "wof:country":"RU",
     "wof:geomhash":"533dca22b4101bd2403ec903d148db0c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343779601,
-    "wof:lastmodified":1566616872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ugol'noye",
     "wof:parent_id":1108734959,
     "wof:placetype":"locality",

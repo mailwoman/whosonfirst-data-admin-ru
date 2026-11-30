@@ -26,6 +26,12 @@
     "lbl:bbox":"43.59675,56.54444,43.63675,56.58444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219943992758: \"1a9dbaff-d40f-44be-aa68-9da67c88148e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608069
+        "gn:id":6608069,
+        "ovtr:id":"1a9dbaff-d40f-44be-aa68-9da67c88148e"
     },
     "wof:country":"RU",
     "wof:geomhash":"f80247e19162282a432268fec3f4467c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226772921,
-    "wof:lastmodified":1566636226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voschetnikovo",
     "wof:parent_id":1108733691,
     "wof:placetype":"locality",

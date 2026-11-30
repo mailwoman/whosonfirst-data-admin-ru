@@ -26,6 +26,12 @@
     "lbl:bbox":"32.50437,59.81331,32.54437,59.85331",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176189375836: \"de7aa892-3321-4382-aa99-796d148a2b42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467733
+        "gn:id":467733,
+        "ovtr:id":"de7aa892-3321-4382-aa99-796d148a2b42"
     },
     "wof:country":"RU",
     "wof:geomhash":"2ac5cf62b2f47a4301cf9f56a897601a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326460601,
-    "wof:lastmodified":1566614235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeloshnya",
     "wof:parent_id":1108735431,
     "wof:placetype":"locality",

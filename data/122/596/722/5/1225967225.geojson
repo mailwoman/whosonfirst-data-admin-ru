@@ -26,6 +26,12 @@
     "lbl:bbox":"81.1922,53.4592,81.2322,53.4992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012214686833: \"21686ddc-6494-4bdf-9b3a-0b4abf98a844\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1494732
+        "gn:id":1494732,
+        "ovtr:id":"21686ddc-6494-4bdf-9b3a-0b4abf98a844"
     },
     "wof:country":"RU",
     "wof:geomhash":"93b73b787fb4e1ad1f57d71962eb6bca",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1225967225,
-    "wof:lastmodified":1566635830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podvetrennoteleutskoye",
     "wof:parent_id":1108734225,
     "wof:placetype":"locality",

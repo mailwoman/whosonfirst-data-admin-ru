@@ -26,6 +26,12 @@
     "lbl:bbox":"33.35625,56.88951,33.39625,56.92951",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253177764360: \"0a5b9370-fa3e-4210-93c0-fb983b019879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":823227
+        "gn:id":823227,
+        "ovtr:id":"0a5b9370-fa3e-4210-93c0-fb983b019879"
     },
     "wof:country":"RU",
     "wof:geomhash":"61b65fe40fab60ade083f5a02479c119",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343588429,
-    "wof:lastmodified":1566617655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zemtsovo",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

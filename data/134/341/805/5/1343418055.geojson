@@ -26,6 +26,12 @@
     "lbl:bbox":"35.77462,54.95251,35.81462,54.99251",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650721981309: \"b0e5d163-a494-46b3-9d81-9214c7d0ef0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":815709
+        "gn:id":815709,
+        "ovtr:id":"b0e5d163-a494-46b3-9d81-9214c7d0ef0b"
     },
     "wof:country":"RU",
     "wof:geomhash":"d589a43f4d9bb6a5fb24612da5c3e7ac",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343418055,
-    "wof:lastmodified":1566616826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeleshnya Pervaya",
     "wof:parent_id":1108735093,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.66167,59.16376,40.70167,59.20376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321737839699: \"721355e5-9cc3-41cb-808a-86e575b9eaf7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":516199
+        "gn:id":516199,
+        "ovtr:id":"721355e5-9cc3-41cb-808a-86e575b9eaf7"
     },
     "wof:country":"RU",
     "wof:geomhash":"b5f3558b10e8cea5baeb08a152167dc9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226774383,
-    "wof:lastmodified":1566636231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Odomtsino",
     "wof:parent_id":1108735115,
     "wof:placetype":"locality",

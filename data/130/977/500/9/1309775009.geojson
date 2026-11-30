@@ -26,6 +26,12 @@
     "lbl:bbox":"40.72319,56.78015,40.76319,56.82015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970997036281: \"530d7f61-ed33-4c6a-946b-ac27edc7bb8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7042813
+        "gn:id":7042813,
+        "ovtr:id":"530d7f61-ed33-4c6a-946b-ac27edc7bb8e"
     },
     "wof:country":"RU",
     "wof:geomhash":"c7fbf42db099f763f0d3faa6c5e37a47",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309775009,
-    "wof:lastmodified":1566629880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Bolsovo",
     "wof:parent_id":1108734943,
     "wof:placetype":"locality",

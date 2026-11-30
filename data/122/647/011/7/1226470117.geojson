@@ -26,6 +26,12 @@
     "lbl:bbox":"34.84207,55.68651,34.88207,55.72651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146796260573: \"67effb46-5b2e-4848-9ecd-4abe0b0904dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7434340
+        "gn:id":7434340,
+        "ovtr:id":"67effb46-5b2e-4848-9ecd-4abe0b0904dd"
     },
     "wof:country":"RU",
     "wof:geomhash":"c871eb4d92cb8c17ede2e9d2e9e2cc27",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226470117,
-    "wof:lastmodified":1566636024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Tokarevo",
     "wof:parent_id":890483073,
     "wof:placetype":"locality",

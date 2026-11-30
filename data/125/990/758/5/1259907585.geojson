@@ -26,6 +26,12 @@
     "lbl:bbox":"52.99792,56.66625,53.03792,56.70625",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274963337188: \"a4dc9cb7-e4be-4a66-b00b-826d446fb13f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6677940
+        "gn:id":6677940,
+        "ovtr:id":"a4dc9cb7-e4be-4a66-b00b-826d446fb13f"
     },
     "wof:country":"RU",
     "wof:geomhash":"b8767a07ab2c4f71e325778aef6df2da",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259907585,
-    "wof:lastmodified":1566633495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karavay-Nor'ya",
     "wof:parent_id":1108737961,
     "wof:placetype":"locality",

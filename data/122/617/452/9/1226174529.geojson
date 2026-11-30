@@ -26,6 +26,12 @@
     "lbl:bbox":"33.41449,57.3082,33.45449,57.3482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297371092377: \"f74853c1-6b7f-42ae-b9cc-50a09827cb3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":452652
+        "gn:id":452652,
+        "ovtr:id":"f74853c1-6b7f-42ae-b9cc-50a09827cb3c"
     },
     "wof:country":"RU",
     "wof:geomhash":"2c3a25ca4fe7ebb1af89d8d240b0fa54",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226174529,
-    "wof:lastmodified":1566634690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chigarikha",
     "wof:parent_id":890479399,
     "wof:placetype":"locality",

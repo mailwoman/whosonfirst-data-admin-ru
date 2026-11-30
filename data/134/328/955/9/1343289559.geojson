@@ -26,6 +26,12 @@
     "lbl:bbox":"39.95677,50.69015,39.99677,50.73015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599012692913: \"437d2c76-df7b-4475-b778-f9c07d5d3628\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6730058
+        "gn:id":6730058,
+        "ovtr:id":"437d2c76-df7b-4475-b778-f9c07d5d3628"
     },
     "wof:country":"RU",
     "wof:geomhash":"b2a776c8491ba7844a10c8bbc9b9464e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343289559,
-    "wof:lastmodified":1566618287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khvoshchevatyy",
     "wof:parent_id":1108735791,
     "wof:placetype":"locality",

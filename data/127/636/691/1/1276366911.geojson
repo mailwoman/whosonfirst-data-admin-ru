@@ -26,6 +26,12 @@
     "lbl:bbox":"39.64943,56.17942,39.68943,56.21942",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147446346120: \"6e255377-199f-4cda-b862-6791dfdde822\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7077477
+        "gn:id":7077477,
+        "ovtr:id":"6e255377-199f-4cda-b862-6791dfdde822"
     },
     "wof:country":"RU",
     "wof:geomhash":"8059c86271053d80ff299112eb10edfa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276366911,
-    "wof:lastmodified":1566622952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pavloka",
     "wof:parent_id":1108734527,
     "wof:placetype":"locality",

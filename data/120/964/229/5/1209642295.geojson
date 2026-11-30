@@ -26,6 +26,12 @@
     "lbl:bbox":"34.5419,58.5905,34.5819,58.6305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442512568010: \"da372679-c920-48a8-82ed-74f41db38074\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":563346
+        "gn:id":563346,
+        "ovtr:id":"da372679-c920-48a8-82ed-74f41db38074"
     },
     "wof:country":"RU",
     "wof:geomhash":"5312dd829a340bfb53c507164b3bf4cb",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209642295,
-    "wof:lastmodified":1566623452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Faleleyevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

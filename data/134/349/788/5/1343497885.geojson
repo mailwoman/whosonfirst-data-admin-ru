@@ -26,6 +26,12 @@
     "lbl:bbox":"52.4412,57.7136,52.4812,57.7536",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775261805823: \"883c0cb5-26da-45f5-95e1-29116cfac41c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":517505
+        "gn:id":517505,
+        "ovtr:id":"883c0cb5-26da-45f5-95e1-29116cfac41c"
     },
     "wof:country":"RU",
     "wof:geomhash":"4bbd84ac2948b454450f04ffe4f8d17c",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343497885,
-    "wof:lastmodified":1566617134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Kychino",
     "wof:parent_id":1108734695,
     "wof:placetype":"locality",

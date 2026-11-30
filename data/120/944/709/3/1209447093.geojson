@@ -26,6 +26,12 @@
     "lbl:bbox":"33.10333,58.1125,33.14333,58.1525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786167764984: \"438ba339-a4eb-4ca8-a5ef-1bcd9cb7cf63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609791
+        "gn:id":6609791,
+        "ovtr:id":"438ba339-a4eb-4ca8-a5ef-1bcd9cb7cf63"
     },
     "wof:country":"RU",
     "wof:geomhash":"66fbc1261b8637099da337eda1c1d077",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209447093,
-    "wof:lastmodified":1566625040,
+    "wof:lastmodified":1796066469,
     "wof:name":"Priozernyy",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

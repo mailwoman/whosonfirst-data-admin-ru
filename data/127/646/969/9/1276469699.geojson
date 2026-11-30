@@ -26,6 +26,12 @@
     "lbl:bbox":"45.08339,59.83663,45.12339,59.87663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594089433160: \"c65093a4-742e-4378-b550-58744da716af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":497488
+        "gn:id":497488,
+        "ovtr:id":"c65093a4-742e-4378-b550-58744da716af"
     },
     "wof:country":"RU",
     "wof:geomhash":"7f399d3c92be228e554a9391c7ae3075",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276469699,
-    "wof:lastmodified":1566622419,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semenka",
     "wof:parent_id":1108735373,
     "wof:placetype":"locality",

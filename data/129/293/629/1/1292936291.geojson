@@ -26,6 +26,12 @@
     "lbl:bbox":"57.11832,56.22421,57.15832,56.26421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254807422380: \"56240d64-392c-4dcb-a8ff-65f88542cc6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":482594
+        "gn:id":482594,
+        "ovtr:id":"56240d64-392c-4dcb-a8ff-65f88542cc6f"
     },
     "wof:country":"RU",
     "wof:geomhash":"89986bc207560f15f530c1d28d274833",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1292936291,
-    "wof:lastmodified":1566619187,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tlyakova",
     "wof:parent_id":1108735635,
     "wof:placetype":"locality",

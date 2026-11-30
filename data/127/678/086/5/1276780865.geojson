@@ -26,6 +26,12 @@
     "lbl:bbox":"33.26389,57.03876,33.30389,57.07876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823419572079: \"e7e1cf0b-e70c-448c-9989-5364c3de4541\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475093
+        "gn:id":475093,
+        "ovtr:id":"e7e1cf0b-e70c-448c-9989-5364c3de4541"
     },
     "wof:country":"RU",
     "wof:geomhash":"28a09d6b6b649ef3044c578b64eac0f7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276780865,
-    "wof:lastmodified":1566622266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Kotitsy",
     "wof:parent_id":890479399,
     "wof:placetype":"locality",

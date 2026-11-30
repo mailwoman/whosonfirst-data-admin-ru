@@ -26,6 +26,12 @@
     "lbl:bbox":"36.45361,55.145,36.49361,55.185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588885368501: \"aa9cc4c2-2e6a-4a67-8a1a-983d1ce0daac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":477612
+        "gn:id":477612,
+        "ovtr:id":"aa9cc4c2-2e6a-4a67-8a1a-983d1ce0daac"
     },
     "wof:country":"RU",
     "wof:geomhash":"f60bca39c614b5080043e062e7bb857c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326485243,
-    "wof:lastmodified":1566614299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uvarovskoye",
     "wof:parent_id":890484205,
     "wof:placetype":"locality",

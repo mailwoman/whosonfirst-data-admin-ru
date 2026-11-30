@@ -26,6 +26,12 @@
     "lbl:bbox":"43.72227,43.19796,43.76227,43.23796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940557878789: \"8fce09e8-a892-4838-9c19-1dd3e097cba3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":535826
+        "gn:id":535826,
+        "ovtr:id":"8fce09e8-a892-4838-9c19-1dd3e097cba3"
     },
     "wof:country":"RU",
     "wof:geomhash":"61dd9068b73c1173ff780c70bf6ee075",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225902601,
-    "wof:lastmodified":1566635722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Lesken",
     "wof:parent_id":1108734925,
     "wof:placetype":"locality",

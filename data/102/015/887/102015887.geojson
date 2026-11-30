@@ -16,6 +16,12 @@
     "lbl:longitude":44.658723,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698250819374: \"03a3c756-fb49-44b9-969a-5565c1717d32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":44.518809,
     "mps:longitude":44.658723,
     "mz:hierarchy_label":1,
@@ -60,7 +66,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":552666,
-        "gp:id":2016709
+        "gp:id":2016709,
+        "ovtr:id":"03a3c756-fb49-44b9-969a-5565c1717d32"
     },
     "wof:country":"RU",
     "wof:geomhash":"b27160ab91f15af50e59939e9577f619",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":102015887,
-    "wof:lastmodified":1566614934,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karatyube",
     "wof:parent_id":1108735327,
     "wof:placetype":"locality",

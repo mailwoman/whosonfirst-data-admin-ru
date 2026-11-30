@@ -26,6 +26,12 @@
     "lbl:bbox":"40.80309,57.32349,40.84309,57.36349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857505142742: \"e4c48d81-b06d-4b04-9ebb-77266d71b4f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6642195
+        "gn:id":6642195,
+        "ovtr:id":"e4c48d81-b06d-4b04-9ebb-77266d71b4f5"
     },
     "wof:country":"RU",
     "wof:geomhash":"563b1c81600c2944bdefa597eaf4190f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225895863,
-    "wof:lastmodified":1566635583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klement'yevo",
     "wof:parent_id":1108735347,
     "wof:placetype":"locality",

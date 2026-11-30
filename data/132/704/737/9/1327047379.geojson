@@ -26,6 +26,12 @@
     "lbl:bbox":"37.39043,52.65865,37.43043,52.69865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064653899210: \"d74bf61e-40c7-4ff7-afc9-2a80a210b295\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463290
+        "gn:id":463290,
+        "ovtr:id":"d74bf61e-40c7-4ff7-afc9-2a80a210b295"
     },
     "wof:country":"RU",
     "wof:geomhash":"f848a57fe374123fc68aba0bc99ac99d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327047379,
-    "wof:lastmodified":1566614000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhelovaya Dubrava",
     "wof:parent_id":1108737385,
     "wof:placetype":"locality",

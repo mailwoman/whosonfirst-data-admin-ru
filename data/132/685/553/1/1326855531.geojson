@@ -26,6 +26,12 @@
     "lbl:bbox":"40.43585,57.91139,40.47585,57.95139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698942329037: \"b27b214f-e99b-4a0e-a1c8-ba2b969f062e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641215
+        "gn:id":6641215,
+        "ovtr:id":"b27b214f-e99b-4a0e-a1c8-ba2b969f062e"
     },
     "wof:country":"RU",
     "wof:geomhash":"91ba2c1c9806e87be8fd29676c970cb0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326855531,
-    "wof:lastmodified":1566614135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fominskoye",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

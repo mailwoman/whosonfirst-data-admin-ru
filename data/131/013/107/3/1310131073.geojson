@@ -26,6 +26,12 @@
     "lbl:bbox":"40.72009,55.03089,40.76009,55.07089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352382959570: \"5b8f79dd-0243-40b5-8cfe-852c5585fa76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":582254
+        "gn:id":582254,
+        "ovtr:id":"5b8f79dd-0243-40b5-8cfe-852c5585fa76"
     },
     "wof:country":"RU",
     "wof:geomhash":"3e8de02bb10bd13e5b42afafe86bea23",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310131073,
-    "wof:lastmodified":1566627701,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amleshevskiye Vyselki",
     "wof:parent_id":890483545,
     "wof:placetype":"locality",

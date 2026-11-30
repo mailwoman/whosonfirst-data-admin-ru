@@ -26,6 +26,12 @@
     "lbl:bbox":"30.7975,58.99694,30.8375,59.03694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441404198678: \"665b070c-a018-43b0-8102-0fed080f9ccd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463002
+        "gn:id":463002,
+        "ovtr:id":"665b070c-a018-43b0-8102-0fed080f9ccd"
     },
     "wof:country":"RU",
     "wof:geomhash":"ded8006a35f4c64edc6654de2a7603f6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326555303,
-    "wof:lastmodified":1566614333,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhiloye Rydno",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"56.58197,52.36949,56.62197,52.40949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470678584395: \"2c596729-9a2c-4b8f-aad8-1fcd2aa5c390\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475501
+        "gn:id":475501,
+        "ovtr:id":"2c596729-9a2c-4b8f-aad8-1fcd2aa5c390"
     },
     "wof:country":"RU",
     "wof:geomhash":"404bb951d9366e2358a2af6643bcc148",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276538837,
-    "wof:lastmodified":1566622852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Sazovo",
     "wof:parent_id":1108734773,
     "wof:placetype":"locality",

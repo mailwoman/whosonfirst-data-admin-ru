@@ -26,6 +26,12 @@
     "lbl:bbox":"64.194,65.70578,64.234,65.74578",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091575506717: \"36bf8813-0e88-4974-afc2-8423bf0f9080\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487194
+        "gn:id":1487194,
+        "ovtr:id":"36bf8813-0e88-4974-afc2-8423bf0f9080"
     },
     "wof:country":"RU",
     "wof:geomhash":"81e3c67e15dc39434057e7cee3301861",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1259700997,
-    "wof:lastmodified":1566633643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vershina-Voykar",
     "wof:parent_id":1108736617,
     "wof:placetype":"locality",

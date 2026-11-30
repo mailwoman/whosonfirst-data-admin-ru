@@ -26,6 +26,12 @@
     "lbl:bbox":"85.00528,56.36431,85.04528,56.40431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542496653835: \"3d8e51dc-95a0-460c-9dbf-23455b297b3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8465461
+        "gn:id":8465461,
+        "ovtr:id":"3d8e51dc-95a0-460c-9dbf-23455b297b3e"
     },
     "wof:country":"RU",
     "wof:geomhash":"a0c9e27f3fd04a69678954e737595bd4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242998853,
-    "wof:lastmodified":1566632872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prosekina",
     "wof:parent_id":890483509,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.02574,53.99649,37.06574,54.03649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409450617374: \"3114adae-df77-45d6-bcfb-efc9ed0432df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819777
+        "gn:id":819777,
+        "ovtr:id":"3114adae-df77-45d6-bcfb-efc9ed0432df"
     },
     "wof:country":"RU",
     "wof:geomhash":"0d99a408a42299e85411cb13228b864b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360312591,
-    "wof:lastmodified":1566629181,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostrovskiy",
     "wof:parent_id":1108736569,
     "wof:placetype":"locality",

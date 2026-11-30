@@ -26,6 +26,12 @@
     "lbl:bbox":"37.9561,54.08962,37.9961,54.12962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128317783703: \"a91560c5-39bd-40fb-adef-248c6f0ad1b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7501665
+        "gn:id":7501665,
+        "ovtr:id":"a91560c5-39bd-40fb-adef-248c6f0ad1b9"
     },
     "wof:country":"RU",
     "wof:geomhash":"8b739b36711e2727d0c0e4fc20c640ba",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327056757,
-    "wof:lastmodified":1566613887,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bolokhovskiy",
     "wof:parent_id":1108734431,
     "wof:placetype":"locality",

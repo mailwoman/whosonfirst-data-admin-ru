@@ -26,6 +26,12 @@
     "lbl:bbox":"40.92857,56.73769,40.96857,56.77769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031520962114: \"52fa0817-bc78-4aa0-a0b5-e7cd3b671dbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573412
+        "gn:id":573412,
+        "ovtr:id":"52fa0817-bc78-4aa0-a0b5-e7cd3b671dbf"
     },
     "wof:country":"RU",
     "wof:geomhash":"ed2021c7e6fd47b9174e7a19489eb4ca",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226501017,
-    "wof:lastmodified":1566635509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perepechino Bol'shoye",
     "wof:parent_id":1108734943,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.2877,51.6731,35.3277,51.7131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8968200238659: \"409a8a2b-2627-4db2-95cc-20d5c5435859\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":807496
+        "gn:id":807496,
+        "ovtr:id":"409a8a2b-2627-4db2-95cc-20d5c5435859"
     },
     "wof:country":"RU",
     "wof:geomhash":"2deecd9e13ac4e3f7acbe1268605c882",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276353501,
-    "wof:lastmodified":1566621650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prigorodnaya Sloboda",
     "wof:parent_id":1108734877,
     "wof:placetype":"locality",

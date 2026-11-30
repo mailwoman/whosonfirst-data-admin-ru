@@ -26,6 +26,12 @@
     "lbl:bbox":"41.0703,54.97381,41.1103,55.01381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409137919396: \"f8975898-09fd-40eb-aa04-c534fac96967\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":509800
+        "gn:id":509800,
+        "ovtr:id":"f8975898-09fd-40eb-aa04-c534fac96967"
     },
     "wof:country":"RU",
     "wof:geomhash":"86e49a2df29baf126b2037409f84d058",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326762199,
-    "wof:lastmodified":1566614031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petrushevo",
     "wof:parent_id":890483071,
     "wof:placetype":"locality",

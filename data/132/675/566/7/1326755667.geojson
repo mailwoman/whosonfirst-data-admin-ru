@@ -26,6 +26,12 @@
     "lbl:bbox":"43.40028,53.57806,43.44028,53.61806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823601099827: \"ea0b4bd0-5233-4ea2-87bf-0f4e3ed823c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822388
+        "gn:id":822388,
+        "ovtr:id":"ea0b4bd0-5233-4ea2-87bf-0f4e3ed823c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"c9ce839c595289c4d8863226d9fe4e22",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326755667,
-    "wof:lastmodified":1566613145,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tankayevka",
     "wof:parent_id":1108735393,
     "wof:placetype":"locality",

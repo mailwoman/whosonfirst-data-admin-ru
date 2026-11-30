@@ -26,6 +26,12 @@
     "lbl:bbox":"36.68506,53.47329,36.72506,53.51329",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700262560548: \"5ba5e455-d26f-42fc-9402-f5316fd4255c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821799
+        "gn:id":821799,
+        "ovtr:id":"5ba5e455-d26f-42fc-9402-f5316fd4255c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b5560bf1d253f45886485281c94e81c6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310432921,
-    "wof:lastmodified":1566628378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikol'skoye",
     "wof:parent_id":1108733261,
     "wof:placetype":"locality",

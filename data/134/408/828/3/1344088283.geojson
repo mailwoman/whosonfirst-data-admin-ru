@@ -26,6 +26,12 @@
     "lbl:bbox":"33.13593,54.76626,33.17593,54.80626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829703117443: \"32c92482-6042-4b12-8007-765034e68fe6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":563871
+        "gn:id":563871,
+        "ovtr:id":"32c92482-6042-4b12-8007-765034e68fe6"
     },
     "wof:country":"RU",
     "wof:geomhash":"f69f3d65ded0baad8dedaaf2cddad201",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344088283,
-    "wof:lastmodified":1566616501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dyaglevo",
     "wof:parent_id":1108733411,
     "wof:placetype":"locality",

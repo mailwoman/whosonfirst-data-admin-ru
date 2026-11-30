@@ -26,6 +26,12 @@
     "lbl:bbox":"39.49905,59.38125,39.53905,59.42125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548029889923: \"700ceb13-db8e-4ec9-9b46-99858f18c20f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495875
+        "gn:id":7495875,
+        "ovtr:id":"700ceb13-db8e-4ec9-9b46-99858f18c20f"
     },
     "wof:country":"RU",
     "wof:geomhash":"bb3a7ea9e3d976d68452d140bea82bb5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293615941,
-    "wof:lastmodified":1566619860,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glizarovo",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

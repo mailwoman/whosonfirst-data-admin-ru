@@ -26,6 +26,12 @@
     "lbl:bbox":"54.4692,58.8908,54.5092,58.9308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065051084114: \"84f8c70a-a693-4886-a521-0290a55fdab8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8246681
+        "gn:id":8246681,
+        "ovtr:id":"84f8c70a-a693-4886-a521-0290a55fdab8"
     },
     "wof:country":"RU",
     "wof:geomhash":"efd0e65132faf246de6fb64d4217fda3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259996909,
-    "wof:lastmodified":1566633578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golubnova",
     "wof:parent_id":1108734769,
     "wof:placetype":"locality",

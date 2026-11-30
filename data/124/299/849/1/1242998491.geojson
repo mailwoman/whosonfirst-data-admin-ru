@@ -26,6 +26,12 @@
     "lbl:bbox":"38.9232,53.89554,38.9632,53.93554",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020981827166: \"749cac1b-07f4-4fdf-84c3-8d148787abff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822090
+        "gn:id":822090,
+        "ovtr:id":"749cac1b-07f4-4fdf-84c3-8d148787abff"
     },
     "wof:country":"RU",
     "wof:geomhash":"c95831c65ede10bbf17ef62a845fcca7",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1242998491,
-    "wof:lastmodified":1566632871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Izmaylovo",
     "wof:parent_id":1108736637,
     "wof:placetype":"locality",

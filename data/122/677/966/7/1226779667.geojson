@@ -26,6 +26,12 @@
     "lbl:bbox":"37.81241,55.44436,37.85241,55.48436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8444732276800: \"d3c73aa1-161c-452c-bf43-1daa5b5dd1b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6417168
+        "gn:id":6417168,
+        "ovtr:id":"d3c73aa1-161c-452c-bf43-1daa5b5dd1b0"
     },
     "wof:country":"RU",
     "wof:geomhash":"81cf4f1e63285732f91c758bfe1a10f3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226779667,
-    "wof:lastmodified":1566636252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zherebyat'yevo",
     "wof:parent_id":1108733735,
     "wof:placetype":"locality",

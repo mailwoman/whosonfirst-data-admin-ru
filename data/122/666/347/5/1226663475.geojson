@@ -26,6 +26,12 @@
     "lbl:bbox":"29.00864,57.82759,29.04864,57.86759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8272927851560: \"93676d28-2457-4ca1-8fec-d68fb7776e87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":497535
+        "gn:id":497535,
+        "ovtr:id":"93676d28-2457-4ca1-8fec-d68fb7776e87"
     },
     "wof:country":"RU",
     "wof:geomhash":"74ccdd944e6613da0bbc09e5ace1cd28",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226663475,
-    "wof:lastmodified":1566635397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Selyatina",
     "wof:parent_id":890485863,
     "wof:placetype":"locality",

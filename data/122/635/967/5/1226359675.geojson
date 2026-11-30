@@ -26,6 +26,12 @@
     "lbl:bbox":"46.43061,51.22961,46.47061,51.26961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215925530627: \"fa38bc0e-b1f8-4ab1-a700-db1de54dbaf6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6611830
+        "gn:id":6611830,
+        "ovtr:id":"fa38bc0e-b1f8-4ab1-a700-db1de54dbaf6"
     },
     "wof:country":"RU",
     "wof:geomhash":"d18cc117549c9883c49bb58ad17b54b7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226359675,
-    "wof:lastmodified":1566635353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelenyy Dol",
     "wof:parent_id":1108733455,
     "wof:placetype":"locality",

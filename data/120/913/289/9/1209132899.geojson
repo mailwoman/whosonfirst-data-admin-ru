@@ -26,6 +26,12 @@
     "lbl:bbox":"43.84048,56.45889,43.88048,56.49889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417594245179: \"34ec951e-6b3e-4c49-9206-c6c49b3fb9f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6607797
+        "gn:id":6607797,
+        "ovtr:id":"34ec951e-6b3e-4c49-9206-c6c49b3fb9f6"
     },
     "wof:country":"RU",
     "wof:geomhash":"f2064a1e29b1a1383efda87eeb9f9cd8",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209132899,
-    "wof:lastmodified":1566624056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kireyevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

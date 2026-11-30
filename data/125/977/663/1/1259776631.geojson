@@ -26,6 +26,12 @@
     "lbl:bbox":"35.08587,53.10066,35.12587,53.14066",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8079836226397: \"ad8ead15-f4b6-4505-81db-43a153890654\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":583596
+        "gn:id":583596,
+        "ovtr:id":"ad8ead15-f4b6-4505-81db-43a153890654"
     },
     "wof:country":"RU",
     "wof:geomhash":"c6d1baec8717927a66db0ed9d1b7b33d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259776631,
-    "wof:lastmodified":1566633604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aksin'ino",
     "wof:parent_id":1108734265,
     "wof:placetype":"locality",

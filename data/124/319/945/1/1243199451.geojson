@@ -26,6 +26,12 @@
     "lbl:bbox":"37.58645,54.42598,37.62645,54.46598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572163442457: \"bf73c523-aad3-469f-8bf5-d279a39fcb54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502562
+        "gn:id":7502562,
+        "ovtr:id":"bf73c523-aad3-469f-8bf5-d279a39fcb54"
     },
     "wof:country":"RU",
     "wof:geomhash":"e441d870913c3687caca738a901bb914",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243199451,
-    "wof:lastmodified":1566633230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bobrovskiye Vyselki",
     "wof:parent_id":1108734119,
     "wof:placetype":"locality",

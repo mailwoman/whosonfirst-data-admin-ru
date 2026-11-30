@@ -26,6 +26,12 @@
     "lbl:bbox":"45.36173,61.68699,45.40173,61.72699",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891369693095: \"d1f89f98-0877-45ba-bd25-3cdb806de428\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":469441
+        "gn:id":469441,
+        "ovtr:id":"d1f89f98-0877-45ba-bd25-3cdb806de428"
     },
     "wof:country":"RU",
     "wof:geomhash":"f795af6ab0dee305d678fb83fe3ddcef",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310003089,
-    "wof:lastmodified":1566628017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakushchevskaya",
     "wof:parent_id":1108734677,
     "wof:placetype":"locality",

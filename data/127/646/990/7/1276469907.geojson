@@ -26,6 +26,12 @@
     "lbl:bbox":"49.89667,54.59667,49.93667,54.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454218670558: \"4c7ed6bc-1f2a-4b22-874b-3542fbcaa7f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475422
+        "gn:id":475422,
+        "ovtr:id":"4c7ed6bc-1f2a-4b22-874b-3542fbcaa7f7"
     },
     "wof:country":"RU",
     "wof:geomhash":"3e0c460b7280bd63e9ac461cab87000e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276469907,
-    "wof:lastmodified":1566622379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Al'murzino",
     "wof:parent_id":1108732655,
     "wof:placetype":"locality",

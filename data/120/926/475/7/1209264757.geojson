@@ -26,6 +26,12 @@
     "lbl:bbox":"85.556,55.1122,85.596,55.1522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132958224529: \"49c9cadc-8470-462c-99c3-c52ea472922e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7892733
+        "gn:id":7892733,
+        "ovtr:id":"49c9cadc-8470-462c-99c3-c52ea472922e"
     },
     "wof:country":"RU",
     "wof:geomhash":"319aac2342678b1359e54afe01eb3db3",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209264757,
-    "wof:lastmodified":1566624990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brukhino",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

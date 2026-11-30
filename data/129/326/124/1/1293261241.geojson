@@ -26,6 +26,12 @@
     "lbl:bbox":"42.52932,57.19803,42.56932,57.23803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232291711007: \"ec39d0f6-3a36-4613-99e8-dfeeeee16ae1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6423887
+        "gn:id":6423887,
+        "ovtr:id":"ec39d0f6-3a36-4613-99e8-dfeeeee16ae1"
     },
     "wof:country":"RU",
     "wof:geomhash":"196689521e9629afc099096e13cade08",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293261241,
-    "wof:lastmodified":1566620717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bazeyevo",
     "wof:parent_id":1108734427,
     "wof:placetype":"locality",

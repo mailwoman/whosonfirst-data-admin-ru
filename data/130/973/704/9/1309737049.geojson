@@ -26,6 +26,12 @@
     "lbl:bbox":"36.75761,52.81604,36.79761,52.85604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746709381386: \"686dd28a-59c7-49f6-89b3-86f997815319\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464256
+        "gn:id":464256,
+        "ovtr:id":"686dd28a-59c7-49f6-89b3-86f997815319"
     },
     "wof:country":"RU",
     "wof:geomhash":"55f864534b32720cd882b3c98977c3aa",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309737049,
-    "wof:lastmodified":1566630326,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zatishenskiy Pervyy",
     "wof:parent_id":1108737845,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.12393,54.45029,37.16393,54.49029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698389803102: \"6feb2849-6e48-4c13-811f-251f8e6570f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502596
+        "gn:id":7502596,
+        "ovtr:id":"6feb2849-6e48-4c13-811f-251f8e6570f6"
     },
     "wof:country":"RU",
     "wof:geomhash":"0c7eb3fbd09030374d15913cbe24d5fb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343689207,
-    "wof:lastmodified":1566617528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Shelepino",
     "wof:parent_id":1108732705,
     "wof:placetype":"locality",

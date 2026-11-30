@@ -26,6 +26,12 @@
     "lbl:bbox":"35.45741,55.91787,35.49741,55.95787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400549433343: \"bddedd0f-3228-4d5a-a07b-f596e76c6b62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":813880
+        "gn:id":813880,
+        "ovtr:id":"bddedd0f-3228-4d5a-a07b-f596e76c6b62"
     },
     "wof:country":"RU",
     "wof:geomhash":"9016221a806208f5179526021e3ac65c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343789165,
-    "wof:lastmodified":1566617287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voyurino",
     "wof:parent_id":1108736495,
     "wof:placetype":"locality",

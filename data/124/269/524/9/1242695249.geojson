@@ -26,6 +26,12 @@
     "lbl:bbox":"38.17181,55.32427,38.21181,55.36427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520634324528: \"ae139a70-3f2d-46b8-ac42-d9a9751b2b25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":551814
+        "gn:id":551814,
+        "ovtr:id":"ae139a70-3f2d-46b8-ac42-d9a9751b2b25"
     },
     "wof:country":"RU",
     "wof:geomhash":"c544da5b03c801c207fa3eb2755b4c25",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242695249,
-    "wof:lastmodified":1566631923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasyakino",
     "wof:parent_id":890482739,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.62362,54.65087,40.66362,54.69087",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250979568610: \"d31fed19-864a-4c72-ad99-bf4959f70e70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":533228
+        "gn:id":533228,
+        "ovtr:id":"d31fed19-864a-4c72-ad99-bf4959f70e70"
     },
     "wof:country":"RU",
     "wof:geomhash":"0863d39fe4df833853ad4d582eb39a81",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276461211,
-    "wof:lastmodified":1566622402,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lupyazhi",
     "wof:parent_id":1108736777,
     "wof:placetype":"locality",

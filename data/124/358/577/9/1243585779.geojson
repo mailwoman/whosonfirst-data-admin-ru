@@ -26,6 +26,12 @@
     "lbl:bbox":"35.34399,57.39873,35.38399,57.43873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326156692283: \"2b2b50dd-c735-4924-8b32-b3cd7e026372\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":512963
+        "gn:id":512963,
+        "ovtr:id":"2b2b50dd-c735-4924-8b32-b3cd7e026372"
     },
     "wof:country":"RU",
     "wof:geomhash":"e802c669b2f10a0ef701365155e31073",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1243585779,
-    "wof:lastmodified":1566632386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palyuzh'ye",
     "wof:parent_id":1108736779,
     "wof:placetype":"locality",

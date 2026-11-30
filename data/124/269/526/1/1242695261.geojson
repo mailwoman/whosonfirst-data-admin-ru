@@ -26,6 +26,12 @@
     "lbl:bbox":"42.28222,45.91417,42.32222,45.95417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875062646715: \"1daf3b4e-636c-4553-a9f3-7d79292169a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":839891
+        "gn:id":839891,
+        "ovtr:id":"1daf3b4e-636c-4553-a9f3-7d79292169a7"
     },
     "wof:country":"RU",
     "wof:geomhash":"13ec296089b5b5f80a2de5b803e13b8e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242695261,
-    "wof:lastmodified":1566631907,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhnetakhtinskiy",
     "wof:parent_id":1108734005,
     "wof:placetype":"locality",

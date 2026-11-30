@@ -26,6 +26,12 @@
     "lbl:bbox":"30.10194,58.24965,30.14194,58.28965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716970720313: \"973cf635-bc48-4736-9422-4efa2ba13b9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":572798
+        "gn:id":572798,
+        "ovtr:id":"973cf635-bc48-4736-9422-4efa2ba13b9e"
     },
     "wof:country":"RU",
     "wof:geomhash":"d6e20f5979ef0611e0fbd08ae15bc448",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259511103,
-    "wof:lastmodified":1566634265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoy Utorgosh",
     "wof:parent_id":1108736589,
     "wof:placetype":"locality",

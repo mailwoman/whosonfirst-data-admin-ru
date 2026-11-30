@@ -26,6 +26,12 @@
     "lbl:bbox":"45.62519,55.20881,45.66519,55.24881",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408536059849: \"da913864-6856-4af9-8fec-1aa8c4a97cd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":535546
+        "gn:id":535546,
+        "ovtr:id":"da913864-6856-4af9-8fec-1aa8c4a97cd8"
     },
     "wof:country":"RU",
     "wof:geomhash":"57db7a835e858e935abff8bf3d423b26",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293126433,
-    "wof:lastmodified":1566619472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Levashevka",
     "wof:parent_id":1108736409,
     "wof:placetype":"locality",

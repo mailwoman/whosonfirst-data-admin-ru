@@ -26,6 +26,12 @@
     "lbl:bbox":"41.20874,48.3445,41.24874,48.3845",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292752972660: \"889b4af5-4f4a-4daa-9237-af75c757d4e4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465474
+        "gn:id":465474,
+        "ovtr:id":"889b4af5-4f4a-4daa-9237-af75c757d4e4"
     },
     "wof:country":"RU",
     "wof:geomhash":"597c394f9d9620c39a4955770d937864",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209232019,
-    "wof:lastmodified":1566623925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakharo-Oblivskiy",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

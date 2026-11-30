@@ -26,6 +26,12 @@
     "lbl:bbox":"56.7701,57.4134,56.8101,57.4534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925544407200: \"7ef97023-d5ed-40f7-a2b3-7bdbbab44fcc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":496128
+        "gn:id":496128,
+        "ovtr:id":"7ef97023-d5ed-40f7-a2b3-7bdbbab44fcc"
     },
     "wof:country":"RU",
     "wof:geomhash":"24d72902299e0e49dd584c104eebd06e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209550483,
-    "wof:lastmodified":1566623554,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shadeyka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

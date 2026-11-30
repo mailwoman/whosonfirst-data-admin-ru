@@ -26,6 +26,12 @@
     "lbl:bbox":"37.65666,59.27978,37.69666,59.31978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660671676183: \"7b5d5283-8f82-43f1-bc6b-4d2bcfd871fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464447
+        "gn:id":464447,
+        "ovtr:id":"7b5d5283-8f82-43f1-bc6b-4d2bcfd871fc"
     },
     "wof:country":"RU",
     "wof:geomhash":"a3bf22ea9ecc8f751c06e91ba372c008",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226469899,
-    "wof:lastmodified":1566636164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaruchev'ye",
     "wof:parent_id":1108733241,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.5429,61.09745,32.5829,61.13745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822794557114: \"c5bcf179-9953-46a9-9fce-ba7e879d9fa0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":826031
+        "gn:id":826031,
+        "ovtr:id":"c5bcf179-9953-46a9-9fce-ba7e879d9fa0"
     },
     "wof:country":"RU",
     "wof:geomhash":"d6867df8461912a67faf857214c51735",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309673315,
-    "wof:lastmodified":1566630230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ust'ye Tuloksy",
     "wof:parent_id":1108735671,
     "wof:placetype":"locality",

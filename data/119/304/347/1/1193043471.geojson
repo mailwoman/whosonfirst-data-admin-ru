@@ -26,6 +26,12 @@
     "lbl:bbox":"38.2164,58.00047,38.2564,58.04047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894569954734: \"34ea46f5-4e9c-4631-ac3b-e1f592e8cd9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475530
+        "gn:id":475530,
+        "ovtr:id":"34ea46f5-4e9c-4631-ac3b-e1f592e8cd9b"
     },
     "wof:country":"RU",
     "wof:geomhash":"d9be104470d3adbbed90cb3d79e1712f",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1193043471,
-    "wof:lastmodified":1566625652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Nikul'skoye",
     "wof:parent_id":890487131,
     "wof:placetype":"locality",

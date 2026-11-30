@@ -26,6 +26,12 @@
     "lbl:bbox":"51.29513,51.5264,51.33513,51.5664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061269303339: \"5de8dd6a-b1ae-408d-9a50-cad99d936c76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":469786
+        "gn:id":469786,
+        "ovtr:id":"5de8dd6a-b1ae-408d-9a50-cad99d936c76"
     },
     "wof:country":"RU",
     "wof:geomhash":"aff8a4adfd9316ffa95eac1bb0b089c3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293526115,
-    "wof:lastmodified":1566618983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaganov",
     "wof:parent_id":1108735815,
     "wof:placetype":"locality",

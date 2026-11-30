@@ -26,6 +26,12 @@
     "lbl:bbox":"21.52403,54.62948,21.56403,54.66948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102971725707: \"8128d2b1-e608-4345-a2e7-77880746f5db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825946
+        "gn:id":825946,
+        "ovtr:id":"8128d2b1-e608-4345-a2e7-77880746f5db"
     },
     "wof:country":"RU",
     "wof:geomhash":"11ec4edcd1faf0bd08722da4e4cd8578",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293156779,
-    "wof:lastmodified":1566619464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novokamenskoye",
     "wof:parent_id":1108733251,
     "wof:placetype":"locality",

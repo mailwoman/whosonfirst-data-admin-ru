@@ -26,6 +26,12 @@
     "lbl:bbox":"95.41167,56.70222,95.45167,56.74222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632776252284: \"87dfc9ae-c888-4aca-b4d8-df2d91c9cf56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487399
+        "gn:id":1487399,
+        "ovtr:id":"87dfc9ae-c888-4aca-b4d8-df2d91c9cf56"
     },
     "wof:country":"RU",
     "wof:geomhash":"897be75b1e5d77430dddaa1813955c37",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1292942837,
-    "wof:lastmodified":1566619159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Tonay",
     "wof:parent_id":1108733437,
     "wof:placetype":"locality",

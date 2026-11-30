@@ -26,6 +26,12 @@
     "lbl:bbox":"48.69083,57.69694,48.73083,57.73694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758461909451: \"220e0fed-07ac-40bd-b890-bdbf4fa0a972\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6421949
+        "gn:id":6421949,
+        "ovtr:id":"220e0fed-07ac-40bd-b890-bdbf4fa0a972"
     },
     "wof:country":"RU",
     "wof:geomhash":"783ba1a3dfcc7cc11db0048ddc12cf0c",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209656343,
-    "wof:lastmodified":1566623303,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zapruzhena",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

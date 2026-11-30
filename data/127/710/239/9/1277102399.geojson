@@ -26,6 +26,12 @@
     "lbl:bbox":"43.32109,54.16691,43.36109,54.20691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442300178263: \"7a1ecfa0-982d-4500-8bd8-6efb59b58865\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484091
+        "gn:id":484091,
+        "ovtr:id":"7a1ecfa0-982d-4500-8bd8-6efb59b58865"
     },
     "wof:country":"RU",
     "wof:geomhash":"48025c0d619a860de2bd129bde790ac2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277102399,
-    "wof:lastmodified":1566623056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatarskiye Yunki",
     "wof:parent_id":1108737071,
     "wof:placetype":"locality",

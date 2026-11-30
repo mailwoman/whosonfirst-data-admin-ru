@@ -26,6 +26,12 @@
     "lbl:bbox":"36.69266,54.93515,36.73266,54.97515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8132162700589: \"49e85d65-c7cf-4e60-8c95-b07a73cb57a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6644148
+        "gn:id":6644148,
+        "ovtr:id":"49e85d65-c7cf-4e60-8c95-b07a73cb57a7"
     },
     "wof:country":"RU",
     "wof:geomhash":"754c003c4ebef6730125fe3910d84621",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226109561,
-    "wof:lastmodified":1566634650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khrapeyevo",
     "wof:parent_id":1108738169,
     "wof:placetype":"locality",

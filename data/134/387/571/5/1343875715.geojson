@@ -26,6 +26,12 @@
     "lbl:bbox":"38.73036,55.27274,38.77036,55.31274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907180555540: \"c19c48d5-ae42-459e-8304-392b3a507faa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471453
+        "gn:id":471453,
+        "ovtr:id":"c19c48d5-ae42-459e-8304-392b3a507faa"
     },
     "wof:country":"RU",
     "wof:geomhash":"57fac387b119aab6bcb05633f18fbd63",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343875715,
-    "wof:lastmodified":1566618241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vostryansk",
     "wof:parent_id":1108737697,
     "wof:placetype":"locality",

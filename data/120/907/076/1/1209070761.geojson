@@ -26,6 +26,12 @@
     "lbl:bbox":"104.7678,51.9069,104.8078,51.9469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315938785906: \"9fcf1bfb-98ec-495d-bda8-50dc8c8d29ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2027666
+        "gn:id":2027666,
+        "ovtr:id":"9fcf1bfb-98ec-495d-bda8-50dc8c8d29ad"
     },
     "wof:country":"RU",
     "wof:geomhash":"8a37e11ab2b17bbd000698a268b991e1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209070761,
-    "wof:lastmodified":1566623147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angarskiy Poselok",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

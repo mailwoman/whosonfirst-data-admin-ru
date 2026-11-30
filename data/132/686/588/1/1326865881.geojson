@@ -26,6 +26,12 @@
     "lbl:bbox":"92.99667,51.43,93.03667,51.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337461984859: \"3b197026-5fd4-4031-81df-e1e36417c9d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1511353
+        "gn:id":1511353,
+        "ovtr:id":"3b197026-5fd4-4031-81df-e1e36417c9d7"
     },
     "wof:country":"RU",
     "wof:geomhash":"adcfcac68c65c94629945b16c25ecccd",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1326865881,
-    "wof:lastmodified":1566613108,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aryg-Bazhi",
     "wof:parent_id":1108737169,
     "wof:placetype":"locality",

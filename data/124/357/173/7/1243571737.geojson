@@ -26,6 +26,12 @@
     "lbl:bbox":"38.26614,57.87125,38.30614,57.91125",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712071158673: \"40c958e8-d9cd-4341-bf57-ef1675a20ed2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":562595
+        "gn:id":562595,
+        "ovtr:id":"40c958e8-d9cd-4341-bf57-ef1675a20ed2"
     },
     "wof:country":"RU",
     "wof:geomhash":"fec0bcca1e17f9930d4d8590d1ceff01",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243571737,
-    "wof:lastmodified":1566632221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Frolovskoye",
     "wof:parent_id":890484371,
     "wof:placetype":"locality",

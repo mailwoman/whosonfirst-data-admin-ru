@@ -26,6 +26,12 @@
     "lbl:bbox":"62.807,55.3055,62.847,55.3455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515685511558: \"405ce172-ed1a-44b5-946e-64cd05eb4641\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1504988
+        "gn:id":1504988,
+        "ovtr:id":"405ce172-ed1a-44b5-946e-64cd05eb4641"
     },
     "wof:country":"RU",
     "wof:geomhash":"da565d66b9563862666067190b9cd5ab",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193215283,
-    "wof:lastmodified":1566625988,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalmakovo-Miasskoye",
     "wof:parent_id":1108736573,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"38.8081,57.9014,38.8481,57.9414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525996982911: \"90b48abf-561f-48b9-a9fe-06814861e6f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587240
+        "gn:id":7587240,
+        "ovtr:id":"90b48abf-561f-48b9-a9fe-06814861e6f4"
     },
     "wof:country":"RU",
     "wof:geomhash":"ae9c64158329b523b35c97765bb07a05",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326757213,
-    "wof:lastmodified":1566613195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kirilovskoye",
     "wof:parent_id":890480337,
     "wof:placetype":"locality",

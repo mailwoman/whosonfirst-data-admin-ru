@@ -26,6 +26,12 @@
     "lbl:bbox":"33.50886,56.83053,33.54886,56.87053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8165926445440: \"85e585f8-b395-4eef-ae0a-73146ea5cfaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":823255
+        "gn:id":823255,
+        "ovtr:id":"85e585f8-b395-4eef-ae0a-73146ea5cfaa"
     },
     "wof:country":"RU",
     "wof:geomhash":"e4505d2d2d9d6437af4935b8ada4f791",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1292931241,
-    "wof:lastmodified":1566619243,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solov'yevo",
     "wof:parent_id":890487091,
     "wof:placetype":"locality",

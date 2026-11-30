@@ -26,6 +26,12 @@
     "lbl:bbox":"33.42472,55.53056,33.46472,55.57056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811165641350: \"de5e5243-7f4b-4058-b138-7f98c7bea238\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":500751
+        "gn:id":500751,
+        "ovtr:id":"de5e5243-7f4b-4058-b138-7f98c7bea238"
     },
     "wof:country":"RU",
     "wof:geomhash":"e89630a0972773ad1b431d0391277321",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209632461,
-    "wof:lastmodified":1566623407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rudakova",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

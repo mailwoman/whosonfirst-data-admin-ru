@@ -26,6 +26,12 @@
     "lbl:bbox":"45.16213,52.13228,45.20213,52.17228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581899614065: \"4a3979e9-5a50-46c9-a428-90121c160366\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":469617
+        "gn:id":469617,
+        "ovtr:id":"4a3979e9-5a50-46c9-a428-90121c160366"
     },
     "wof:country":"RU",
     "wof:geomhash":"acb7aea9c7bdb28259300d05bd37e997",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343789411,
-    "wof:lastmodified":1566617247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakob'yevka",
     "wof:parent_id":1108735849,
     "wof:placetype":"locality",

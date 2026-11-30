@@ -26,6 +26,12 @@
     "lbl:bbox":"39.65953,59.38897,39.69953,59.42897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179139076064: \"ddebc84a-a44a-4f87-8f44-dd01af471ca7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495830
+        "gn:id":7495830,
+        "ovtr:id":"ddebc84a-a44a-4f87-8f44-dd01af471ca7"
     },
     "wof:country":"RU",
     "wof:geomhash":"583dc98af83c545cc610d4372b61e59e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260313055,
-    "wof:lastmodified":1566626276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potapino",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

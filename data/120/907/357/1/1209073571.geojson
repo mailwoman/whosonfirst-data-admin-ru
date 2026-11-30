@@ -26,6 +26,12 @@
     "lbl:bbox":"34.75582,54.43092,34.79582,54.47092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167608534625: \"74680936-b96f-4f67-b3f4-2ddd2310ddac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467051
+        "gn:id":467051,
+        "ovtr:id":"74680936-b96f-4f67-b3f4-2ddd2310ddac"
     },
     "wof:country":"RU",
     "wof:geomhash":"6036df03b2cf7de7f06ff69fcf7aa94e",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209073571,
-    "wof:lastmodified":1566623152,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yerzunovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.41777,54.18159,37.45777,54.22159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701114920113: \"f9a29b35-2585-46d1-8475-411360512773\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819682
+        "gn:id":819682,
+        "ovtr:id":"f9a29b35-2585-46d1-8475-411360512773"
     },
     "wof:country":"RU",
     "wof:geomhash":"19c39479ce54a0015f5e7da757eeb5eb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293704043,
-    "wof:lastmodified":1566619378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stukolovo",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

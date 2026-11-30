@@ -26,6 +26,12 @@
     "lbl:bbox":"36.64667,56.26333,36.68667,56.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827757416835: \"bd1f74a8-d86f-434a-9c03-44276414412a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":502074
+        "gn:id":502074,
+        "ovtr:id":"bd1f74a8-d86f-434a-9c03-44276414412a"
     },
     "wof:country":"RU",
     "wof:geomhash":"1fedd8f7686070306719e22e99cee2c4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327365521,
-    "wof:lastmodified":1566613009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Reshetkino",
     "wof:parent_id":890487039,
     "wof:placetype":"locality",

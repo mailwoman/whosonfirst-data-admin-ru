@@ -26,6 +26,12 @@
     "lbl:bbox":"29.9804,56.3009,30.0204,56.3409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817566527756: \"e9006b46-6dcd-4405-acb6-183d561ab363\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7598055
+        "gn:id":7598055,
+        "ovtr:id":"e9006b46-6dcd-4405-acb6-183d561ab363"
     },
     "wof:country":"RU",
     "wof:geomhash":"165e1f257aca656ef5cfb5d9085fbc92",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243199559,
-    "wof:lastmodified":1566633189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Metel'nikovo",
     "wof:parent_id":1108735545,
     "wof:placetype":"locality",

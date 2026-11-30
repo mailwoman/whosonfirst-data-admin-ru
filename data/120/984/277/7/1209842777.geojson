@@ -26,6 +26,12 @@
     "lbl:bbox":"41.8155,44.5113,41.8555,44.5513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879402554376: \"07edee1a-73dd-48a1-ab86-bbe87079043a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472038
+        "gn:id":472038,
+        "ovtr:id":"07edee1a-73dd-48a1-ab86-bbe87079043a"
     },
     "wof:country":"RU",
     "wof:geomhash":"78a5afa3f92a3fcce9dee6e50f801cc5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209842777,
-    "wof:lastmodified":1566623690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voronezhskoye",
     "wof:parent_id":1108734517,
     "wof:placetype":"locality",

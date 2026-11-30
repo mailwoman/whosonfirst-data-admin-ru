@@ -26,6 +26,12 @@
     "lbl:bbox":"41.78279,57.99192,41.82279,58.03192",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115237966213: \"f2ead3ac-b24a-4186-b4a8-25af0280674f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610653
+        "gn:id":6610653,
+        "ovtr:id":"f2ead3ac-b24a-4186-b4a8-25af0280674f"
     },
     "wof:country":"RU",
     "wof:geomhash":"9a594d7d07c40997bc2d1f640c2fbd4c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243314947,
-    "wof:lastmodified":1566631251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakushovo",
     "wof:parent_id":1108736823,
     "wof:placetype":"locality",

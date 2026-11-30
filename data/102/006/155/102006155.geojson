@@ -16,6 +16,12 @@
     "lbl:longitude":37.588985,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626047687966: \"a9313a4d-d8ef-4926-afbe-1d6725e0b39b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":50.773085,
     "mps:longitude":37.588985,
     "mz:hierarchy_label":1,
@@ -54,7 +60,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":507585,
-        "gp:id":2068397
+        "gp:id":2068397,
+        "ovtr:id":"a9313a4d-d8ef-4926-afbe-1d6725e0b39b"
     },
     "wof:country":"RU",
     "wof:geomhash":"e9893b4a3b5273ed946c26284c84ef3c",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":102006155,
-    "wof:lastmodified":1566615359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pokrove-Maikhaylovka",
     "wof:parent_id":1108735523,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.34171,54.81959,39.38171,54.85959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865539063101: \"1ff454b8-80b4-4114-81f3-b255f9cbf890\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":521085
+        "gn:id":521085,
+        "ovtr:id":"1ff454b8-80b4-4114-81f3-b255f9cbf890"
     },
     "wof:country":"RU",
     "wof:geomhash":"12d5f2b23d620686d7b70962795cfd85",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343789327,
-    "wof:lastmodified":1566617259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhnemaslovo",
     "wof:parent_id":1108734991,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.91372,56.85971,42.95372,56.89971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036901759772: \"08a263e3-9526-4a1c-bdda-ffcdfcc50cea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609594
+        "gn:id":6609594,
+        "ovtr:id":"08a263e3-9526-4a1c-bdda-ffcdfcc50cea"
     },
     "wof:country":"RU",
     "wof:geomhash":"934643b370a299cc03d0a1bc71ba9bdc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259351889,
-    "wof:lastmodified":1566634128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dvoynichikha",
     "wof:parent_id":1108736021,
     "wof:placetype":"locality",

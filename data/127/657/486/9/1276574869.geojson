@@ -26,6 +26,12 @@
     "lbl:bbox":"37.1928,57.8252,37.2328,57.8652",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592778115357: \"c3a859ed-195f-4a66-a0cb-a4f2e8c1270c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7585786
+        "gn:id":7585786,
+        "ovtr:id":"c3a859ed-195f-4a66-a0cb-a4f2e8c1270c"
     },
     "wof:country":"RU",
     "wof:geomhash":"528f76cf71759a0f083ad1ec05e710aa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276574869,
-    "wof:lastmodified":1566621848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moseikha",
     "wof:parent_id":1108736711,
     "wof:placetype":"locality",

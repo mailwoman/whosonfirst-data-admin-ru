@@ -26,6 +26,12 @@
     "lbl:bbox":"38.93538,56.66333,38.97538,56.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670479244595: \"296f30f2-1782-4781-b580-07a601ac9dfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":548809
+        "gn:id":548809,
+        "ovtr:id":"296f30f2-1782-4781-b580-07a601ac9dfa"
     },
     "wof:country":"RU",
     "wof:geomhash":"e0d68b1c5177198915a7858e2e6d5072",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1327061921,
-    "wof:lastmodified":1566612862,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kichibunikha",
     "wof:parent_id":1108735423,
     "wof:placetype":"locality",

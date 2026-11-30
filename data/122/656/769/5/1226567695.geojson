@@ -27,6 +27,12 @@
     "lbl:bbox":"39.20944,47.61639,39.24944,47.65639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632115309056: \"68259cfe-a395-4daa-850b-61ae48a88185\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":552574
+        "gn:id":552574,
+        "ovtr:id":"68259cfe-a395-4daa-850b-61ae48a88185"
     },
     "wof:country":"RU",
     "wof:geomhash":"c50281f4ba75a8303d713a242545a958",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226567695,
-    "wof:lastmodified":1566635162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karshennno-Annenka",
     "wof:parent_id":1108736297,
     "wof:placetype":"locality",

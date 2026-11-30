@@ -26,6 +26,12 @@
     "lbl:bbox":"36.0554,56.1646,36.0954,56.2046",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533619646277: \"0ffde6ce-5cd3-455c-925a-b1a9b7b0544b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7601398
+        "gn:id":7601398,
+        "ovtr:id":"0ffde6ce-5cd3-455c-925a-b1a9b7b0544b"
     },
     "wof:country":"RU",
     "wof:geomhash":"09e14a425169b48a60355ba9a6aee133",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260313519,
-    "wof:lastmodified":1566626271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Stramilovo",
     "wof:parent_id":890486787,
     "wof:placetype":"locality",

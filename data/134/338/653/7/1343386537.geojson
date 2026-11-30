@@ -26,6 +26,12 @@
     "lbl:bbox":"33.7653,58.79838,33.8053,58.83838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8405275123649: \"bd34d2b8-49d0-45a7-b578-3754a0a785c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465150
+        "gn:id":465150,
+        "ovtr:id":"bd34d2b8-49d0-45a7-b578-3754a0a785c0"
     },
     "wof:country":"RU",
     "wof:geomhash":"880f5699b303b957ec2e2fa4cbd13d17",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343386537,
-    "wof:lastmodified":1566615772,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zalyushen'ye",
     "wof:parent_id":1108734969,
     "wof:placetype":"locality",

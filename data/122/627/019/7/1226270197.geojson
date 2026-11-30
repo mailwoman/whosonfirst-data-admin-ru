@@ -26,6 +26,12 @@
     "lbl:bbox":"34.75986,55.14305,34.79986,55.18305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8025553488197: \"2812c2c9-9c59-4e0e-ab08-d5b11c1bcd28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":810778
+        "gn:id":810778,
+        "ovtr:id":"2812c2c9-9c59-4e0e-ab08-d5b11c1bcd28"
     },
     "wof:country":"RU",
     "wof:geomhash":"f59b12220b842ac21d78997dbe1da082",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226270197,
-    "wof:lastmodified":1566634940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dryaglovka",
     "wof:parent_id":890484359,
     "wof:placetype":"locality",

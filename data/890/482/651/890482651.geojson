@@ -17,6 +17,12 @@
     "lbl:bbox":"36.20461,52.25994,36.24461,52.29994",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8180500201412: \"2643e228-f817-408c-a64a-d8b2d4af2c58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -45,6 +51,7 @@
     "wof:concordances":{
         "gn:id":506596,
         "gp:id":2069626,
+        "ovtr:id":"2643e228-f817-408c-a64a-d8b2d4af2c58",
         "qs_pg:id":449930
     },
     "wof:country":"RU",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":890482651,
-    "wof:lastmodified":1566630584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ponyri Vtoryye",
     "wof:parent_id":1108735939,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.07779,56.94162,45.11779,56.98162",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128418870365: \"cde819d1-b5cf-4a47-aa80-846b5dfe8f07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":469436
+        "gn:id":469436,
+        "ovtr:id":"cde819d1-b5cf-4a47-aa80-846b5dfe8f07"
     },
     "wof:country":"RU",
     "wof:geomhash":"27eba76b13f603d2c960f9bd62aa5f73",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242703157,
-    "wof:lastmodified":1566632469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yakushevo",
     "wof:parent_id":1108734675,
     "wof:placetype":"locality",

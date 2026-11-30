@@ -26,6 +26,12 @@
     "lbl:bbox":"36.08269,53.59495,36.12269,53.63495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867083023848: \"c2b0a07d-66b5-4c3d-b748-8f6027a7586c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819203
+        "gn:id":819203,
+        "ovtr:id":"c2b0a07d-66b5-4c3d-b748-8f6027a7586c"
     },
     "wof:country":"RU",
     "wof:geomhash":"3afa0c4950d537d48988ccd9de732579",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243579121,
-    "wof:lastmodified":1566632224,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Dol'tsy",
     "wof:parent_id":1108732929,
     "wof:placetype":"locality",

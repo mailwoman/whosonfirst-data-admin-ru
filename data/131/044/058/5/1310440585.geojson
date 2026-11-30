@@ -26,6 +26,12 @@
     "lbl:bbox":"37.51601,54.59262,37.55601,54.63262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415575985369: \"0f3f0db5-6e98-4add-810b-d623583d2bc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6708889
+        "gn:id":6708889,
+        "ovtr:id":"0f3f0db5-6e98-4add-810b-d623583d2bc7"
     },
     "wof:country":"RU",
     "wof:geomhash":"026d47b0d5506b5be4df6270529ac558",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310440585,
-    "wof:lastmodified":1566628347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shevernyayevo",
     "wof:parent_id":890487357,
     "wof:placetype":"locality",

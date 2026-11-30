@@ -26,6 +26,12 @@
     "lbl:bbox":"133.21277,43.10293,133.25277,43.14293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028341372065: \"c2b2514e-d1a9-432d-9db9-f35c86aae14a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6314096
+        "gn:id":6314096,
+        "ovtr:id":"c2b2514e-d1a9-432d-9db9-f35c86aae14a"
     },
     "wof:country":"RU",
     "wof:geomhash":"92f1ac0200c0250981fcfd284add90f7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293327021,
-    "wof:lastmodified":1566620106,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vodopadnoye",
     "wof:parent_id":890486327,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.44667,52.61333,55.48667,52.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305309788696: \"d046207c-381e-408d-a62c-0df017cf9d87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":552604
+        "gn:id":552604,
+        "ovtr:id":"d046207c-381e-408d-a62c-0df017cf9d87"
     },
     "wof:country":"RU",
     "wof:geomhash":"e118e448b2931852a5d0ff51005e6c58",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259773339,
-    "wof:lastmodified":1566633602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krayevo",
     "wof:parent_id":1108734785,
     "wof:placetype":"locality",

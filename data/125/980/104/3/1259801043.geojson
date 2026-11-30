@@ -26,6 +26,12 @@
     "lbl:bbox":"43.91769,55.28777,43.95769,55.32777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909146434129: \"afee0dd4-cdba-4579-acf7-b98c18e9469c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6419844
+        "gn:id":6419844,
+        "ovtr:id":"afee0dd4-cdba-4579-acf7-b98c18e9469c"
     },
     "wof:country":"RU",
     "wof:geomhash":"dae204b0f4efb35fec3cf6c93791213a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259801043,
-    "wof:lastmodified":1566634355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bebyayevo",
     "wof:parent_id":890484307,
     "wof:placetype":"locality",

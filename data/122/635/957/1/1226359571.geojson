@@ -26,6 +26,12 @@
     "lbl:bbox":"43.442,56.05868,43.482,56.09868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865253669149: \"6ebed5ff-4633-4c55-98ca-230bc1c6f7c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6607286
+        "gn:id":6607286,
+        "ovtr:id":"6ebed5ff-4633-4c55-98ca-230bc1c6f7c3"
     },
     "wof:country":"RU",
     "wof:geomhash":"6e668b570949c841db66a56a4c518809",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226359571,
-    "wof:lastmodified":1566635347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anten'yevo",
     "wof:parent_id":1108733035,
     "wof:placetype":"locality",

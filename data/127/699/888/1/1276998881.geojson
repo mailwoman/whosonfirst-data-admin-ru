@@ -26,6 +26,12 @@
     "lbl:bbox":"38.93865,54.90157,38.97865,54.94157",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455109972813: \"d8f824a7-d7b7-45bf-9eeb-4170ba560f13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481557
+        "gn:id":481557,
+        "ovtr:id":"d8f824a7-d7b7-45bf-9eeb-4170ba560f13"
     },
     "wof:country":"RU",
     "wof:geomhash":"68fbf2d3a3abd71904748f59730ea846",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276998881,
-    "wof:lastmodified":1566622603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troitskiye Borki",
     "wof:parent_id":1108734991,
     "wof:placetype":"locality",

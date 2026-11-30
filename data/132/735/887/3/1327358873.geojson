@@ -26,6 +26,12 @@
     "lbl:bbox":"53.38136,56.90142,53.42136,56.94142",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8889305709218: \"bb45d054-7ee1-4345-93ee-d391d16a4712\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6681040
+        "gn:id":6681040,
+        "ovtr:id":"bb45d054-7ee1-4345-93ee-d391d16a4712"
     },
     "wof:country":"RU",
     "wof:geomhash":"b3c49f49174dc8b99ce4b7223799af88",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327358873,
-    "wof:lastmodified":1566613966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryye Marasany",
     "wof:parent_id":1108737961,
     "wof:placetype":"locality",

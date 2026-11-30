@@ -27,6 +27,12 @@
     "lbl:bbox":"46.58445,42.76174,46.62445,42.80174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736653350030: \"b8398730-46fa-4af0-8054-4e684f50d2b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":858687
+        "gn:id":858687,
+        "ovtr:id":"b8398730-46fa-4af0-8054-4e684f50d2b1"
     },
     "wof:country":"RU",
     "wof:geomhash":"d70424096090e0fbe225587a9a95c8b5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310667121,
-    "wof:lastmodified":1566628727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyye Argvani",
     "wof:parent_id":890480747,
     "wof:placetype":"locality",

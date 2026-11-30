@@ -26,6 +26,12 @@
     "lbl:bbox":"103.3228,53.0342,103.3628,53.0742",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159330522744: \"591607ed-a082-4d47-a256-362b6d064739\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7905008
+        "gn:id":7905008,
+        "ovtr:id":"591607ed-a082-4d47-a256-362b6d064739"
     },
     "wof:country":"RU",
     "wof:geomhash":"c547d7030f891b8caa4f1ca40f2d4a12",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209389299,
-    "wof:lastmodified":1566623143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molechnoye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

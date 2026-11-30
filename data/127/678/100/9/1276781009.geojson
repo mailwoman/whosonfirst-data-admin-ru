@@ -26,6 +26,12 @@
     "lbl:bbox":"116.84215,51.63689,116.88215,51.67689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520515413799: \"495df229-5aad-446b-bf8b-f759b767af28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2013583
+        "gn:id":2013583,
+        "ovtr:id":"495df229-5aad-446b-bf8b-f759b767af28"
     },
     "wof:country":"RU",
     "wof:geomhash":"4387ecdb7d634a0d43ca5a6f0e08e6d7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276781009,
-    "wof:lastmodified":1566622259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Kokuy",
     "wof:parent_id":1108732873,
     "wof:placetype":"locality",

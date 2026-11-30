@@ -26,6 +26,12 @@
     "lbl:bbox":"39.138,59.6959,39.178,59.7359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081694770540: \"94844127-76a3-47dc-90f0-ae6d61c1f17b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":473124
+        "gn:id":473124,
+        "ovtr:id":"94844127-76a3-47dc-90f0-ae6d61c1f17b"
     },
     "wof:country":"RU",
     "wof:geomhash":"b29943f5545de37f52adc950c6946aa5",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293616187,
-    "wof:lastmodified":1566619873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vladyshnevo",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"34.9575,57.81528,34.9975,57.85528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024628838039: \"8a99eadc-7fdd-40b4-8ded-3571c4d644a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467774
+        "gn:id":467774,
+        "ovtr:id":"8a99eadc-7fdd-40b4-8ded-3571c4d644a9"
     },
     "wof:country":"RU",
     "wof:geomhash":"2e4fd48b2a36fb50d761231b764dbacd",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209123221,
-    "wof:lastmodified":1566623789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelmanova-Gorka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

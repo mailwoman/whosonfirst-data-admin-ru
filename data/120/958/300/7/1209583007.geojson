@@ -26,6 +26,12 @@
     "lbl:bbox":"35.83684,54.1558,35.87684,54.1958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8749558764783: \"35265ef5-51ea-426a-9c89-a95803c939cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816181
+        "gn:id":816181,
+        "ovtr:id":"35265ef5-51ea-426a-9c89-a95803c939cb"
     },
     "wof:country":"RU",
     "wof:geomhash":"ac745deb851a02ec21693f20a8f9f5e9",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209583007,
-    "wof:lastmodified":1566624430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasil'yevka",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

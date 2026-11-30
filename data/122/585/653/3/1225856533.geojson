@@ -26,6 +26,12 @@
     "lbl:bbox":"85.22222,51.09722,85.26222,51.13722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806909649288: \"da48cca9-d1bd-4e69-bff1-fe52d32b891c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1510147
+        "gn:id":1510147,
+        "ovtr:id":"da48cca9-d1bd-4e69-bff1-fe52d32b891c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b2a8bf16ac67875bddb686d5c2298831",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1225856533,
-    "wof:lastmodified":1566636771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beshozek",
     "wof:parent_id":1108736533,
     "wof:placetype":"locality",

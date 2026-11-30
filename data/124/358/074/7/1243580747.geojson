@@ -26,6 +26,12 @@
     "lbl:bbox":"37.99629,54.56909,38.03629,54.60909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666790771276: \"6bad47a5-8731-4b41-bd9a-e63ef3c1caa1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818388
+        "gn:id":818388,
+        "ovtr:id":"6bad47a5-8731-4b41-bd9a-e63ef3c1caa1"
     },
     "wof:country":"RU",
     "wof:geomhash":"0236c82dffea81fe07bedbf92cacebde",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243580747,
-    "wof:lastmodified":1566632360,
+    "wof:lastmodified":1796066469,
     "wof:name":"Spitsynskiy",
     "wof:parent_id":1108734119,
     "wof:placetype":"locality",

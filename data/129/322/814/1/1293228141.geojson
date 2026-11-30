@@ -26,6 +26,12 @@
     "lbl:bbox":"39.54024,55.51108,39.58024,55.55108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322931793446: \"d14b658b-87b1-431d-adec-bb3e684ca44d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":541769
+        "gn:id":541769,
+        "ovtr:id":"d14b658b-87b1-431d-adec-bb3e684ca44d"
     },
     "wof:country":"RU",
     "wof:geomhash":"ddde76b839e00292f29f10526afae8ea",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293228141,
-    "wof:lastmodified":1566619828,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyye Lugi",
     "wof:parent_id":1108736531,
     "wof:placetype":"locality",

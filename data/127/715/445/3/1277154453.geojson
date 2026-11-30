@@ -26,6 +26,12 @@
     "lbl:bbox":"107.0887,51.4901,107.1287,51.5301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951817794210: \"55d98c19-fbe9-4e1a-b9be-2679f6eca0eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6642672
+        "gn:id":6642672,
+        "ovtr:id":"55d98c19-fbe9-4e1a-b9be-2679f6eca0eb"
     },
     "wof:country":"RU",
     "wof:geomhash":"aa20eb35b9f5958a7bd30b1297be4467",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277154453,
-    "wof:lastmodified":1566621909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zun-Orongoy",
     "wof:parent_id":890487023,
     "wof:placetype":"locality",

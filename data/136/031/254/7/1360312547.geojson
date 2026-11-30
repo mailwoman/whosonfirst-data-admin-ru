@@ -26,6 +26,12 @@
     "lbl:bbox":"40.51453,55.914,40.55453,55.954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270515994769: \"783ebe51-1a5c-495f-b3ec-2fba2ec13d37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":499806
+        "gn:id":499806,
+        "ovtr:id":"783ebe51-1a5c-495f-b3ec-2fba2ec13d37"
     },
     "wof:country":"RU",
     "wof:geomhash":"ef3b8d1863db4c2245ae7ebd7c5ca2f4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360312547,
-    "wof:lastmodified":1566629235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ryzhikova",
     "wof:parent_id":890480539,
     "wof:placetype":"locality",

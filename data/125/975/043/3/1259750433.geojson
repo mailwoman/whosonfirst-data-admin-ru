@@ -26,6 +26,12 @@
     "lbl:bbox":"35.61815,53.97295,35.65815,54.01295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8951211837013: \"e134d768-847d-432b-884b-1b87a14e1dca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818588
+        "gn:id":818588,
+        "ovtr:id":"e134d768-847d-432b-884b-1b87a14e1dca"
     },
     "wof:country":"RU",
     "wof:geomhash":"e2969eb95ce8242886be850aa503d6d5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259750433,
-    "wof:lastmodified":1566634559,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tolstoye",
     "wof:parent_id":1108734643,
     "wof:placetype":"locality",

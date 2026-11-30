@@ -26,6 +26,12 @@
     "lbl:bbox":"44.70028,44.22528,44.74028,44.26528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596408874544: \"6f8c2665-c097-4260-a2dd-f8e5f8d14e52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471524
+        "gn:id":471524,
+        "ovtr:id":"6f8c2665-c097-4260-a2dd-f8e5f8d14e52"
     },
     "wof:country":"RU",
     "wof:geomhash":"4e5712a700e5e92a8e87474541baea69",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326758141,
-    "wof:lastmodified":1566613186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vostochnyy",
     "wof:parent_id":1108736809,
     "wof:placetype":"locality",

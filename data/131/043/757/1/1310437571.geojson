@@ -26,6 +26,12 @@
     "lbl:bbox":"34.3239,57.07247,34.3639,57.11247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145747870966: \"31007277-f9ec-4a3c-a19b-7e97eafddbe5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":544139
+        "gn:id":544139,
+        "ovtr:id":"31007277-f9ec-4a3c-a19b-7e97eafddbe5"
     },
     "wof:country":"RU",
     "wof:geomhash":"036b1fc4e99df5af933b6ca09359fa2b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310437571,
-    "wof:lastmodified":1566628406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koshuyevo",
     "wof:parent_id":1108734853,
     "wof:placetype":"locality",

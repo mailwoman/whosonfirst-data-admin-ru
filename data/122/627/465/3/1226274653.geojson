@@ -26,6 +26,12 @@
     "lbl:bbox":"34.05842,58.25177,34.09842,58.29177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992700020659: \"ff6bb097-f0da-4de6-a208-891765dd9381\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476064
+        "gn:id":476064,
+        "ovtr:id":"ff6bb097-f0da-4de6-a208-891765dd9381"
     },
     "wof:country":"RU",
     "wof:geomhash":"aabcb637936d4b653d31589fc8be7d2b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226274653,
-    "wof:lastmodified":1566634919,
+    "wof:lastmodified":1796066469,
     "wof:name":"Velikiy Porog",
     "wof:parent_id":890481601,
     "wof:placetype":"locality",

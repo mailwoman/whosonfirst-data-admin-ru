@@ -26,6 +26,12 @@
     "lbl:bbox":"88.42144,53.03795,88.46144,53.07795",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142806928193: \"364a31de-39ab-422c-825a-cac422f9d15e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487494
+        "gn:id":1487494,
+        "ovtr:id":"364a31de-39ab-422c-825a-cac422f9d15e"
     },
     "wof:country":"RU",
     "wof:geomhash":"efb52d761fa26ac7326b671159cd6dec",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327483851,
-    "wof:lastmodified":1566613821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Anzas",
     "wof:parent_id":890484213,
     "wof:placetype":"locality",

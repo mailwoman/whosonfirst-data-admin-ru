@@ -26,6 +26,12 @@
     "lbl:bbox":"54.57679,55.62602,54.61679,55.66602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150510682537: \"3a4cd8df-a104-40b3-8d28-ac6dab9645e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":864650
+        "gn:id":864650,
+        "ovtr:id":"3a4cd8df-a104-40b3-8d28-ac6dab9645e6"
     },
     "wof:country":"RU",
     "wof:geomhash":"d9f13b5afd9fab2d16e88617b1870596",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260171341,
-    "wof:lastmodified":1566626550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyzyl-Yuldyz",
     "wof:parent_id":1108733989,
     "wof:placetype":"locality",

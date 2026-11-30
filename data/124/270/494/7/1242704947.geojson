@@ -26,6 +26,12 @@
     "lbl:bbox":"35.7931,52.5828,35.8331,52.6228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8626116721612: \"fc8e8932-93ae-4c96-a80e-04a3021d2018\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817692
+        "gn:id":817692,
+        "ovtr:id":"fc8e8932-93ae-4c96-a80e-04a3021d2018"
     },
     "wof:country":"RU",
     "wof:geomhash":"a2d40a26fb469d1a8931a3acbf6a30d0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242704947,
-    "wof:lastmodified":1566632501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kosareva",
     "wof:parent_id":1108734755,
     "wof:placetype":"locality",

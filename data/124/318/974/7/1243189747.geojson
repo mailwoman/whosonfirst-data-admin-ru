@@ -26,6 +26,12 @@
     "lbl:bbox":"36.55195,53.79903,36.59195,53.83903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521626476987: \"29e69373-f71a-4d5b-9399-2fddac176c5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475372
+        "gn:id":475372,
+        "ovtr:id":"29e69373-f71a-4d5b-9399-2fddac176c5b"
     },
     "wof:country":"RU",
     "wof:geomhash":"2b5b0b78f95cdb5a45b8104d8e765202",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243189747,
-    "wof:lastmodified":1566632963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Kasimovo",
     "wof:parent_id":1108735601,
     "wof:placetype":"locality",

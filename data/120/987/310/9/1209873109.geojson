@@ -26,6 +26,12 @@
     "lbl:bbox":"36.94522,55.06683,36.98522,55.10683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429935994239: \"9ba5f7ff-3ded-4635-b157-1d7f55dfd9c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816706
+        "gn:id":816706,
+        "ovtr:id":"9ba5f7ff-3ded-4635-b157-1d7f55dfd9c0"
     },
     "wof:country":"RU",
     "wof:geomhash":"f41375066aed3b7698ecb3b6ba68828d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209873109,
-    "wof:lastmodified":1566624803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Kolodezi",
     "wof:parent_id":1108738169,
     "wof:placetype":"locality",

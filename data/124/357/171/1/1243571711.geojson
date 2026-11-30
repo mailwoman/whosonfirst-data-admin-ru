@@ -26,6 +26,12 @@
     "lbl:bbox":"36.42829,53.56488,36.46829,53.60488",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255367490888: \"a84a2c09-1cb1-4d16-9f71-e4c88cb132f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821773
+        "gn:id":821773,
+        "ovtr:id":"a84a2c09-1cb1-4d16-9f71-e4c88cb132f4"
     },
     "wof:country":"RU",
     "wof:geomhash":"31daebbecbc477583b380dce747818bb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243571711,
-    "wof:lastmodified":1566632246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pesochnoye",
     "wof:parent_id":1108732783,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"57.9678,57.9038,58.0078,57.9438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8370534892992: \"a84d41a4-0400-44f2-9d92-264b08668fca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":520790
+        "gn:id":520790,
+        "ovtr:id":"a84d41a4-0400-44f2-9d92-264b08668fca"
     },
     "wof:country":"RU",
     "wof:geomhash":"2bf7f3705d92f1046f4d1e45992e4a81",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260200717,
-    "wof:lastmodified":1566626433,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniy Brusak",
     "wof:parent_id":1108735003,
     "wof:placetype":"locality",

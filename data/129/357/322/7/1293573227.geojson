@@ -26,6 +26,12 @@
     "lbl:bbox":"36.47722,50.74909,36.51722,50.78909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789562276742: \"1534db1d-0107-42ba-b39a-2d55a6ee3100\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":808993
+        "gn:id":808993,
+        "ovtr:id":"1534db1d-0107-42ba-b39a-2d55a6ee3100"
     },
     "wof:country":"RU",
     "wof:geomhash":"7f5ccc147f99d27a7aef06862eabfc42",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293573227,
-    "wof:lastmodified":1566619996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhuravlinoye",
     "wof:parent_id":1108734069,
     "wof:placetype":"locality",

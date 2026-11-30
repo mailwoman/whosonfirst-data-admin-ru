@@ -26,6 +26,12 @@
     "lbl:bbox":"30.46254,58.47161,30.50254,58.51161",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8963543286623: \"1f806e78-88bd-4da2-8527-3c461444c003\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":503212
+        "gn:id":503212,
+        "ovtr:id":"1f806e78-88bd-4da2-8527-3c461444c003"
     },
     "wof:country":"RU",
     "wof:geomhash":"e96d855b317ed3f98696778d73bccdbc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326460279,
-    "wof:lastmodified":1566614217,
+    "wof:lastmodified":1796066469,
     "wof:name":"Radovezhi",
     "wof:parent_id":1108732907,
     "wof:placetype":"locality",

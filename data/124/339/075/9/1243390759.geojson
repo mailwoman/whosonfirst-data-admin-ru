@@ -26,6 +26,12 @@
     "lbl:bbox":"65.9692,56.3265,66.0092,56.3665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8779073250607: \"e58774bc-4a8c-44ca-964c-c8ba8d3bec5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7605285
+        "gn:id":7605285,
+        "ovtr:id":"e58774bc-4a8c-44ca-964c-c8ba8d3bec5d"
     },
     "wof:country":"RU",
     "wof:geomhash":"98ed681b8db4d00cd62a2a483d187584",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243390759,
-    "wof:lastmodified":1566631408,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koklyasina",
     "wof:parent_id":1108737181,
     "wof:placetype":"locality",

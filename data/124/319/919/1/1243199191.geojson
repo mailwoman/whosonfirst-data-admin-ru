@@ -26,6 +26,12 @@
     "lbl:bbox":"34.29863,54.56274,34.33863,54.60274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880044446778: \"25ef9030-be8a-4fd1-98fd-8934f7a244b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6284419
+        "gn:id":6284419,
+        "ovtr:id":"25ef9030-be8a-4fd1-98fd-8934f7a244b1"
     },
     "wof:country":"RU",
     "wof:geomhash":"1ce4ebc349b2d9f87a49d8841de5db58",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243199191,
-    "wof:lastmodified":1566633231,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novomilyatino",
     "wof:parent_id":1108737149,
     "wof:placetype":"locality",

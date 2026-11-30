@@ -26,6 +26,12 @@
     "lbl:bbox":"52.981,58.1192,53.021,58.1592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724454766779: \"40cf3b68-d2f5-4e06-b806-54e106457c01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8255401
+        "gn:id":8255401,
+        "ovtr:id":"40cf3b68-d2f5-4e06-b806-54e106457c01"
     },
     "wof:country":"RU",
     "wof:geomhash":"dbb03769934fae14e0fa5a5a65b17d17",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343779365,
-    "wof:lastmodified":1566616849,
+    "wof:lastmodified":1796066469,
     "wof:name":"Martykovo",
     "wof:parent_id":890480595,
     "wof:placetype":"locality",

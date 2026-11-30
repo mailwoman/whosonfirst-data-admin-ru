@@ -26,6 +26,12 @@
     "lbl:bbox":"37.14231,54.01487,37.18231,54.05487",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295190611303: \"62229296-3727-444c-b289-e84f5432491e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7501593
+        "gn:id":7501593,
+        "ovtr:id":"62229296-3727-444c-b289-e84f5432491e"
     },
     "wof:country":"RU",
     "wof:geomhash":"a9a93430cf293e477df8b1e936e1ae4f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293910707,
-    "wof:lastmodified":1566618733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klimovskoye",
     "wof:parent_id":1108736569,
     "wof:placetype":"locality",

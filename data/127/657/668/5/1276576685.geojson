@@ -26,6 +26,12 @@
     "lbl:bbox":"33.65806,55.37722,33.69806,55.41722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312146073135: \"eb9865cb-358e-424e-a66f-c7028d86d55a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467154
+        "gn:id":467154,
+        "ovtr:id":"eb9865cb-358e-424e-a66f-c7028d86d55a"
     },
     "wof:country":"RU",
     "wof:geomhash":"680309724ce686037ec47ec2597103ec",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276576685,
-    "wof:lastmodified":1566621824,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yeroshino",
     "wof:parent_id":890483077,
     "wof:placetype":"locality",

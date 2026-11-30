@@ -26,6 +26,12 @@
     "lbl:bbox":"32.6557,55.4201,32.6957,55.4601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086619930292: \"716edf8c-85a2-4f4e-99ce-5defa8da7345\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":559556
+        "gn:id":559556,
+        "ovtr:id":"716edf8c-85a2-4f4e-99ce-5defa8da7345"
     },
     "wof:country":"RU",
     "wof:geomhash":"dd1db7abcb4b1dc7ce3f8d59fa289c86",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1260302605,
-    "wof:lastmodified":1566626330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorodno",
     "wof:parent_id":1108734097,
     "wof:placetype":"locality",

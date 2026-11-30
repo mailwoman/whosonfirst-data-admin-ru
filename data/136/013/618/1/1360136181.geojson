@@ -26,6 +26,12 @@
     "lbl:bbox":"41.97354,58.94747,42.01354,58.98747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8625526076506: \"1d3fd455-f50d-49d4-9f90-67924fabf640\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475191
+        "gn:id":475191,
+        "ovtr:id":"1d3fd455-f50d-49d4-9f90-67924fabf640"
     },
     "wof:country":"RU",
     "wof:geomhash":"965f5814fdc4ba30d460e5d57b446209",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360136181,
-    "wof:lastmodified":1566629063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Berezovets",
     "wof:parent_id":1108736689,
     "wof:placetype":"locality",

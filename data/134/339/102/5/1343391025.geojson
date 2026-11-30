@@ -26,6 +26,12 @@
     "lbl:bbox":"41.85658,48.23469,41.89658,48.27469",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554894770277: \"31606989-ea19-473d-8be9-0b5c5be321da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":494219
+        "gn:id":494219,
+        "ovtr:id":"31606989-ea19-473d-8be9-0b5c5be321da"
     },
     "wof:country":"RU",
     "wof:geomhash":"29c9327fb81aeb320c96705238618656",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343391025,
-    "wof:lastmodified":1566616070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirokoatamanskiy",
     "wof:parent_id":1108735201,
     "wof:placetype":"locality",

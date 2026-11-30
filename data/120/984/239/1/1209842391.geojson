@@ -26,6 +26,12 @@
     "lbl:bbox":"39.55456,52.71783,39.59456,52.75783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570170117981: \"2832f2ca-c9e3-43c9-84cc-88f72c3f9a4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":530333
+        "gn:id":530333,
+        "ovtr:id":"2832f2ca-c9e3-43c9-84cc-88f72c3f9a4b"
     },
     "wof:country":"RU",
     "wof:geomhash":"3629e71e5f21e3500f1136e8cf177744",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209842391,
-    "wof:lastmodified":1566623705,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyshevka",
     "wof:parent_id":1108734951,
     "wof:placetype":"locality",

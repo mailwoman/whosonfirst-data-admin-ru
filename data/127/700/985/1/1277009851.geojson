@@ -26,6 +26,12 @@
     "lbl:bbox":"34.88838,58.44878,34.92838,58.48878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194660537210: \"07589352-1da4-4a2f-843c-367a2950ccc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488856
+        "gn:id":488856,
+        "ovtr:id":"07589352-1da4-4a2f-843c-367a2950ccc7"
     },
     "wof:country":"RU",
     "wof:geomhash":"dd48dda1019e0e7efac0be59de577378",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1277009851,
-    "wof:lastmodified":1566621048,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staro-Dolgoye",
     "wof:parent_id":1108735211,
     "wof:placetype":"locality",

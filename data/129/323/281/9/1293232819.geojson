@@ -26,6 +26,12 @@
     "lbl:bbox":"43.37068,54.48768,43.41068,54.52768",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261734078708: \"5e186c96-4357-4be1-998e-a2720972e41b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6657002
+        "gn:id":6657002,
+        "ovtr:id":"5e186c96-4357-4be1-998e-a2720972e41b"
     },
     "wof:country":"RU",
     "wof:geomhash":"e68ae7d9aaaf0e296db396b3e5e39ab9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293232819,
-    "wof:lastmodified":1566619418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tatarskoye Akashevo",
     "wof:parent_id":1108736975,
     "wof:placetype":"locality",

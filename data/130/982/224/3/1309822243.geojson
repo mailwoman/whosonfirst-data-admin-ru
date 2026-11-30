@@ -25,6 +25,12 @@
     "lbl:bbox":"44.15019,53.9912,44.19019,54.0312",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822757347122: \"ac4dda1a-0872-41b2-aacd-3acf688035b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6544964
+        "gn:id":6544964,
+        "ovtr:id":"ac4dda1a-0872-41b2-aacd-3acf688035b5"
     },
     "wof:country":"RU",
     "wof:geomhash":"8a16f68079ed99f524a14de8f29754f4",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1309822243,
-    "wof:lastmodified":1566630067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podgornoye Aleksovo",
     "wof:parent_id":1108734639,
     "wof:placetype":"locality",

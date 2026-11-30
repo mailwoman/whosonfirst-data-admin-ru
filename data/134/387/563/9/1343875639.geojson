@@ -26,6 +26,12 @@
     "lbl:bbox":"43.06419,55.84155,43.10419,55.88155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181882039841: \"a5ca9a91-79e9-48ed-86e9-c4f90dd8c680\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6420032
+        "gn:id":6420032,
+        "ovtr:id":"a5ca9a91-79e9-48ed-86e9-c4f90dd8c680"
     },
     "wof:country":"RU",
     "wof:geomhash":"23c19e2e1c5cb3165a4d2c85372bfce4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343875639,
-    "wof:lastmodified":1566618236,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cherneyevo",
     "wof:parent_id":1108735789,
     "wof:placetype":"locality",

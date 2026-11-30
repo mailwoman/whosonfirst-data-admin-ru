@@ -26,6 +26,12 @@
     "lbl:bbox":"47.31428,42.24096,47.35428,42.28096",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482449615541: \"858ae1c4-7898-427f-8c30-27ebbea5fb12\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":870081
+        "gn:id":870081,
+        "ovtr:id":"858ae1c4-7898-427f-8c30-27ebbea5fb12"
     },
     "wof:country":"RU",
     "wof:geomhash":"664bd4065b1cb2c0830cd15ee286a777",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243230159,
-    "wof:lastmodified":1566632034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ganderamakhi",
     "wof:parent_id":1108732651,
     "wof:placetype":"locality",

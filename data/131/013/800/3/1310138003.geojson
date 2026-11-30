@@ -26,6 +26,12 @@
     "lbl:bbox":"40.35641,58.69088,40.39641,58.73088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758896455743: \"309c6728-e1e5-421a-a07a-97e6c866df9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6313450
+        "gn:id":6313450,
+        "ovtr:id":"309c6728-e1e5-421a-a07a-97e6c866df9a"
     },
     "wof:country":"RU",
     "wof:geomhash":"d270eaa9f261585f57eabf86684a2c96",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310138003,
-    "wof:lastmodified":1566627720,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mertyakovo",
     "wof:parent_id":1108733937,
     "wof:placetype":"locality",

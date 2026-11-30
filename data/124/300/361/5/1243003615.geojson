@@ -26,6 +26,12 @@
     "lbl:bbox":"30.32806,59.18917,30.36806,59.22917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463176959161: \"f4bae9cd-f942-4d57-82a9-d9ea29bcb6f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":503069
+        "gn:id":503069,
+        "ovtr:id":"f4bae9cd-f942-4d57-82a9-d9ea29bcb6f5"
     },
     "wof:country":"RU",
     "wof:geomhash":"04a10d68c6180539af13deeb31645f18",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243003615,
-    "wof:lastmodified":1566631121,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rakitno",
     "wof:parent_id":890484439,
     "wof:placetype":"locality",

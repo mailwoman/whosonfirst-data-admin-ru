@@ -26,6 +26,12 @@
     "lbl:bbox":"41.02473,58.78675,41.06473,58.82675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712143380670: \"fc75af08-f101-448d-897f-5df1da74ab6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609898
+        "gn:id":6609898,
+        "ovtr:id":"fc75af08-f101-448d-897f-5df1da74ab6b"
     },
     "wof:country":"RU",
     "wof:geomhash":"9247c5a1249fdb967176e1b61c1e545d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277014391,
-    "wof:lastmodified":1566620925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glubokoye",
     "wof:parent_id":1108733937,
     "wof:placetype":"locality",

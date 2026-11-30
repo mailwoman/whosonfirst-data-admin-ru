@@ -26,6 +26,12 @@
     "lbl:bbox":"99.3568,55.1913,99.3968,55.2313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156212208846: \"e121c124-6977-41ff-9b6b-d2944069e647\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,7 +70,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1492171
+        "gn:id":1492171,
+        "ovtr:id":"e121c124-6977-41ff-9b6b-d2944069e647"
     },
     "wof:country":"RU",
     "wof:geomhash":"58dc0726e4d7a1f5a92cf31c541c698d",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1209790199,
-    "wof:lastmodified":1566623737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shipitsyna",
     "wof:parent_id":890483471,
     "wof:placetype":"locality",

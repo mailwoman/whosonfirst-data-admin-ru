@@ -26,6 +26,12 @@
     "lbl:bbox":"37.05724,54.58025,37.09724,54.62025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333391644287: \"ee19401c-2fba-4bb5-a080-61bc6609cc50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471164
+        "gn:id":471164,
+        "ovtr:id":"ee19401c-2fba-4bb5-a080-61bc6609cc50"
     },
     "wof:country":"RU",
     "wof:geomhash":"6db72b87b6d8741a2872b864dd985197",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310469227,
-    "wof:lastmodified":1566627623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voznesen'ye",
     "wof:parent_id":890478527,
     "wof:placetype":"locality",

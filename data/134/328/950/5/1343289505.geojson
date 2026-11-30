@@ -26,6 +26,12 @@
     "lbl:bbox":"40.10539,57.8866,40.14539,57.9266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247802453332: \"33fc15bb-27b4-4c80-af2f-8f55fa8d4ef6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641265
+        "gn:id":6641265,
+        "ovtr:id":"33fc15bb-27b4-4c80-af2f-8f55fa8d4ef6"
     },
     "wof:country":"RU",
     "wof:geomhash":"3538c9ef51620c00837b2eb7f848c2aa",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343289505,
-    "wof:lastmodified":1566618311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Golodyayevo",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

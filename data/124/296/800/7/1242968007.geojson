@@ -26,6 +26,12 @@
     "lbl:bbox":"44.15953,64.46661,44.19953,64.50661",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731880841698: \"e7f8ec2c-9950-490e-a486-d451211ad0b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":526696
+        "gn:id":526696,
+        "ovtr:id":"e7f8ec2c-9950-490e-a486-d451211ad0b3"
     },
     "wof:country":"RU",
     "wof:geomhash":"0d6cebda0e666f3347e91f2c22f72870",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242968007,
-    "wof:lastmodified":1566632685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mikheyeva",
     "wof:parent_id":1108735865,
     "wof:placetype":"locality",

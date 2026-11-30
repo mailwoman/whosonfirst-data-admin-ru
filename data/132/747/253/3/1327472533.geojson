@@ -26,6 +26,12 @@
     "lbl:bbox":"40.8267,57.79381,40.8667,57.83381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8489425363276: \"b7ebe7d4-6871-4de0-b14e-eeaa05ca36d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6642227
+        "gn:id":6642227,
+        "ovtr:id":"b7ebe7d4-6871-4de0-b14e-eeaa05ca36d8"
     },
     "wof:country":"RU",
     "wof:geomhash":"15d8815b65d46230e10d9578920f484b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327472533,
-    "wof:lastmodified":1566613735,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malyy Borok",
     "wof:parent_id":1108734617,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.2928,64.5856,40.3328,64.6256",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332906328445: \"98fc0866-338c-492d-a303-0a83ee188851\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":515227
+        "gn:id":515227,
+        "ovtr:id":"98fc0866-338c-492d-a303-0a83ee188851"
     },
     "wof:country":"RU",
     "wof:geomhash":"e2e7c6c791e4388ef0e687bb8b2067a3",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209306489,
-    "wof:lastmodified":1566623366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Onishevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

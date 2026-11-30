@@ -26,6 +26,12 @@
     "lbl:bbox":"35.21551,56.98714,35.25551,57.02714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8998452056520: \"7aa8b0f8-b0ac-4bd9-90a6-2512d0666dbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":582098
+        "gn:id":582098,
+        "ovtr:id":"7aa8b0f8-b0ac-4bd9-90a6-2512d0666dbc"
     },
     "wof:country":"RU",
     "wof:geomhash":"511766389267acb03f32dbc4e8dec24a",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327161379,
-    "wof:lastmodified":1566614844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andreyantsevo",
     "wof:parent_id":890484303,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.02781,57.45425,40.06781,57.49425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964353623097: \"28a07712-7dc9-4e20-b2a4-12d83a24acf2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641007
+        "gn:id":6641007,
+        "ovtr:id":"28a07712-7dc9-4e20-b2a4-12d83a24acf2"
     },
     "wof:country":"RU",
     "wof:geomhash":"86089c6f3a4847d3dcb8f3b25b5b78b5",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209341235,
-    "wof:lastmodified":1566624698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kogayevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

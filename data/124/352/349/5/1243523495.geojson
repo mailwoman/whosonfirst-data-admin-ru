@@ -26,6 +26,12 @@
     "lbl:bbox":"42.32819,57.4493,42.36819,57.4893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718778137083: \"22e20d59-7fff-4eae-8d27-7c2084126903\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6422600
+        "gn:id":6422600,
+        "ovtr:id":"22e20d59-7fff-4eae-8d27-7c2084126903"
     },
     "wof:country":"RU",
     "wof:geomhash":"25eb0927b468c7bebdd721e6ba31dda8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243523495,
-    "wof:lastmodified":1566631441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vorob'yetsovo",
     "wof:parent_id":1108737989,
     "wof:placetype":"locality",

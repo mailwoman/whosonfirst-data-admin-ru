@@ -26,6 +26,12 @@
     "lbl:bbox":"36.94536,50.7211,36.98536,50.7611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732723245462: \"03af2b25-3828-42f8-a7a3-de9d95c9b25d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6733224
+        "gn:id":6733224,
+        "ovtr:id":"03af2b25-3828-42f8-a7a3-de9d95c9b25d"
     },
     "wof:country":"RU",
     "wof:geomhash":"88bc34167fc534afd4e493b6a917c438",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243051879,
-    "wof:lastmodified":1566632414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polyanskoye",
     "wof:parent_id":890487469,
     "wof:placetype":"locality",

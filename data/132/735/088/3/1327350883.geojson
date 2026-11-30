@@ -26,6 +26,12 @@
     "lbl:bbox":"56.22746,51.45409,56.26746,51.49409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066480307179: \"1d888e86-91c0-4b5d-a728-24f864a95a31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":537306
+        "gn:id":537306,
+        "ovtr:id":"1d888e86-91c0-4b5d-a728-24f864a95a31"
     },
     "wof:country":"RU",
     "wof:geomhash":"6aca7444a42d4618fdcd62d247aa396f",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327350883,
-    "wof:lastmodified":1566613986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyzyl-Zhar",
     "wof:parent_id":1108732935,
     "wof:placetype":"locality",

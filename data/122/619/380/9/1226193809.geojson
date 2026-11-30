@@ -26,6 +26,12 @@
     "lbl:bbox":"41.09538,57.66039,41.13538,57.70039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8773609080918: \"6e8983e3-ca7d-44ef-a5f6-bced9a5e9e16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6283150
+        "gn:id":6283150,
+        "ovtr:id":"6e8983e3-ca7d-44ef-a5f6-bced9a5e9e16"
     },
     "wof:country":"RU",
     "wof:geomhash":"6c1f910db34f9f6069df64e0981dff7b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226193809,
-    "wof:lastmodified":1566634747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelkotovo",
     "wof:parent_id":890485451,
     "wof:placetype":"locality",

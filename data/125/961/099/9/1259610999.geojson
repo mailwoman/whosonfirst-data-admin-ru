@@ -26,6 +26,12 @@
     "lbl:bbox":"46.19753,51.4933,46.23753,51.5333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678971936644: \"046e15ae-5355-473c-82c0-7c6d29b4f6ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6611872
+        "gn:id":6611872,
+        "ovtr:id":"046e15ae-5355-473c-82c0-7c6d29b4f6ce"
     },
     "wof:country":"RU",
     "wof:geomhash":"2aa28f2ee805b223c8dedd304eead822",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259610999,
-    "wof:lastmodified":1566634041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pribrezhnyy",
     "wof:parent_id":1108733455,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.8775,52.86667,37.9175,52.90667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528762132134: \"9f9c6588-6b6f-4f46-a000-4cff46278f9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464508
+        "gn:id":464508,
+        "ovtr:id":"9f9c6588-6b6f-4f46-a000-4cff46278f9a"
     },
     "wof:country":"RU",
     "wof:geomhash":"2e6eac0857ad8725f4c93b8773379b82",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225876359,
-    "wof:lastmodified":1566635644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarech'ye-Aleksandrovka",
     "wof:parent_id":1108734055,
     "wof:placetype":"locality",

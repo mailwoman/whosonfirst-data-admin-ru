@@ -26,6 +26,12 @@
     "lbl:bbox":"54.3575,55.739,54.3975,55.779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136282782955: \"da9d4818-bd0d-4dc6-bb8b-25c50cd06d51\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":469111
+        "gn:id":469111,
+        "ovtr:id":"da9d4818-bd0d-4dc6-bb8b-25c50cd06d51"
     },
     "wof:country":"RU",
     "wof:geomhash":"15b24389e8d68d891bcc80e85c915302",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226435727,
-    "wof:lastmodified":1566634639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yangiznarat",
     "wof:parent_id":890480093,
     "wof:placetype":"locality",

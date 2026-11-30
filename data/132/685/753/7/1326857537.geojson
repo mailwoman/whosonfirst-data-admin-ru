@@ -26,6 +26,12 @@
     "lbl:bbox":"35.09281,56.60996,35.13281,56.64996",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665883780791: \"5f7e251e-c315-4249-9650-092c338000bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659954
+        "gn:id":6659954,
+        "ovtr:id":"5f7e251e-c315-4249-9650-092c338000bc"
     },
     "wof:country":"RU",
     "wof:geomhash":"46df7583d4a37d80035bf793e2c9c5e0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326857537,
-    "wof:lastmodified":1566614103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tolmahevo",
     "wof:parent_id":1108736787,
     "wof:placetype":"locality",

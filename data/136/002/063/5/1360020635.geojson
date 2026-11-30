@@ -26,6 +26,12 @@
     "lbl:bbox":"36.0035,53.43864,36.0435,53.47864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8610222801705: \"22358245-9d80-4c1e-bdf7-5e1b300fd420\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820107
+        "gn:id":820107,
+        "ovtr:id":"22358245-9d80-4c1e-bdf7-5e1b300fd420"
     },
     "wof:country":"RU",
     "wof:geomhash":"ee699b0456ec1de7dd8a5a26d4c315d3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360020635,
-    "wof:lastmodified":1566629813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhnyaya Monastyrka",
     "wof:parent_id":1108733089,
     "wof:placetype":"locality",

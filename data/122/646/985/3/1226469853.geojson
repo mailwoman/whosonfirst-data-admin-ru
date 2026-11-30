@@ -26,6 +26,12 @@
     "lbl:bbox":"41.81928,51.95262,41.85928,51.99262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915363709949: \"c81b6b93-25e4-4f9a-9009-9e5680d64cba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":809225
+        "gn:id":809225,
+        "ovtr:id":"c81b6b93-25e4-4f9a-9009-9e5680d64cba"
     },
     "wof:country":"RU",
     "wof:geomhash":"2bcd506ed6f29e72d1e7110d39a4350d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226469853,
-    "wof:lastmodified":1566636138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sine-Kustovskiye Otruba",
     "wof:parent_id":1108736347,
     "wof:placetype":"locality",

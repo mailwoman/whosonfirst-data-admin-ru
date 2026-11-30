@@ -26,6 +26,12 @@
     "lbl:bbox":"57.72148,56.53228,57.76148,56.57228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501055552998: \"8fee3767-5719-43ec-bed1-7131f03efaec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":568209
+        "gn:id":568209,
+        "ovtr:id":"8fee3767-5719-43ec-bed1-7131f03efaec"
     },
     "wof:country":"RU",
     "wof:geomhash":"3f7bfc6ca6ea105d463b5682f367ac63",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1310222153,
-    "wof:lastmodified":1566627790,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chigvintsy",
     "wof:parent_id":1108735243,
     "wof:placetype":"locality",

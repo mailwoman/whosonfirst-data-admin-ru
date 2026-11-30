@@ -26,6 +26,12 @@
     "lbl:bbox":"41.0453,45.126,41.0853,45.166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734474383676: \"dee08368-acba-41c5-9cbb-cf70abd308d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":496281
+        "gn:id":496281,
+        "ovtr:id":"dee08368-acba-41c5-9cbb-cf70abd308d5"
     },
     "wof:country":"RU",
     "wof:geomhash":"0e975636ef7a56561a1d02ba3608978d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193075249,
-    "wof:lastmodified":1566625420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Severo-Kavkazskiy",
     "wof:parent_id":1108735505,
     "wof:placetype":"locality",

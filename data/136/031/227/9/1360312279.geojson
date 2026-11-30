@@ -26,6 +26,12 @@
     "lbl:bbox":"37.55073,54.53227,37.59073,54.57227",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8452561032761: \"21117c9b-7aed-419b-ae0c-4384d8792380\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6704558
+        "gn:id":6704558,
+        "ovtr:id":"21117c9b-7aed-419b-ae0c-4384d8792380"
     },
     "wof:country":"RU",
     "wof:geomhash":"9c0faa3ad5b7ccff550360a60c23235a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360312279,
-    "wof:lastmodified":1566629161,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shul'ginskiy",
     "wof:parent_id":890487357,
     "wof:placetype":"locality",

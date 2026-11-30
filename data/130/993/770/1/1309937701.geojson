@@ -26,6 +26,12 @@
     "lbl:bbox":"42.50256,52.01618,42.54256,52.05618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8215451289915: \"d0753ab2-ab6c-4b74-80f3-1005907b078a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474844
+        "gn:id":474844,
+        "ovtr:id":"d0753ab2-ab6c-4b74-80f3-1005907b078a"
     },
     "wof:country":"RU",
     "wof:geomhash":"c9b8c94b51a991f2a029d7b34a3d4505",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309937701,
-    "wof:lastmodified":1566630177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Shibryay",
     "wof:parent_id":1108737271,
     "wof:placetype":"locality",

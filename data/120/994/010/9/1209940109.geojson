@@ -26,6 +26,12 @@
     "lbl:bbox":"29.33676,59.55042,29.37676,59.59042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544904501909: \"5d8312ae-23ed-41e3-9bcb-0b1d057fd985\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6644111
+        "gn:id":6644111,
+        "ovtr:id":"5d8312ae-23ed-41e3-9bcb-0b1d057fd985"
     },
     "wof:country":"RU",
     "wof:geomhash":"eb569db66e93cb28d3c855657420bacc",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209940109,
-    "wof:lastmodified":1566624517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnoye Bryzgovo",
     "wof:parent_id":890479689,
     "wof:placetype":"locality",

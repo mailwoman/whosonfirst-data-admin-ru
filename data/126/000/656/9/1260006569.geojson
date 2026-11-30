@@ -26,6 +26,12 @@
     "lbl:bbox":"45.37647,56.59101,45.41647,56.63101",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140336325455: \"97f9d751-6aaf-4444-996d-157a8895a65c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":521467
+        "gn:id":521467,
+        "ovtr:id":"97f9d751-6aaf-4444-996d-157a8895a65c"
     },
     "wof:country":"RU",
     "wof:geomhash":"6521d44f9fb8ef1ab4c436023b4df8a6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260006569,
-    "wof:lastmodified":1566626126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikonovo",
     "wof:parent_id":1108737705,
     "wof:placetype":"locality",

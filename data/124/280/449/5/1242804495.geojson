@@ -26,6 +26,12 @@
     "lbl:bbox":"36.7989,60.5649,36.8389,60.6049",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399585276647: \"69d2bbdc-0d20-4663-bcba-23113b3c61d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8245025
+        "gn:id":8245025,
+        "ovtr:id":"69d2bbdc-0d20-4663-bcba-23113b3c61d2"
     },
     "wof:country":"RU",
     "wof:geomhash":"219c033a098c0ff825b77b5732dddf14",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242804495,
-    "wof:lastmodified":1566631466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ragozino",
     "wof:parent_id":890483547,
     "wof:placetype":"locality",

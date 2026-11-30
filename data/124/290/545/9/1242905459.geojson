@@ -26,6 +26,12 @@
     "lbl:bbox":"36.97407,53.31174,37.01407,53.35174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359797339057: \"02df3af9-df62-4257-9331-9d44eae4f0aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":509318
+        "gn:id":509318,
+        "ovtr:id":"02df3af9-df62-4257-9331-9d44eae4f0aa"
     },
     "wof:country":"RU",
     "wof:geomhash":"fe15b9b2165142068c93af88dabbfb93",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242905459,
-    "wof:lastmodified":1566632766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pishkova Sloboda",
     "wof:parent_id":1108733261,
     "wof:placetype":"locality",

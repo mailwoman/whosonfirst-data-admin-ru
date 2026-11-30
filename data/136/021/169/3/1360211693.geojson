@@ -26,6 +26,12 @@
     "lbl:bbox":"42.29754,52.06264,42.33754,52.10264",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8059876407898: \"563ebd81-0ab6-4a82-bda8-162616e35df5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":524755
+        "gn:id":524755,
+        "ovtr:id":"563ebd81-0ab6-4a82-bda8-162616e35df5"
     },
     "wof:country":"RU",
     "wof:geomhash":"bcd9b727c3c52426f030c70165e86957",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360211693,
-    "wof:lastmodified":1566629662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Motrosovskiy",
     "wof:parent_id":1108737271,
     "wof:placetype":"locality",

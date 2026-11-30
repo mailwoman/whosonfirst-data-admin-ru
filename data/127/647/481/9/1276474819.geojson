@@ -26,6 +26,12 @@
     "lbl:bbox":"47.62735,52.1361,47.66735,52.1761",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8954958058935: \"a44700ec-45ed-4478-ace7-11f501f0b0dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6710909
+        "gn:id":6710909,
+        "ovtr:id":"a44700ec-45ed-4478-ace7-11f501f0b0dd"
     },
     "wof:country":"RU",
     "wof:geomhash":"f7baabb6a6454463f7244a8bd801f7f1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276474819,
-    "wof:lastmodified":1566622219,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dubrovnoye",
     "wof:parent_id":890478413,
     "wof:placetype":"locality",

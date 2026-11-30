@@ -26,6 +26,12 @@
     "lbl:bbox":"37.57295,54.44682,37.61295,54.48682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731046604241: \"d8c4c2db-f00b-4ea5-b16f-0ca06a7ef3dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502561
+        "gn:id":7502561,
+        "ovtr:id":"d8c4c2db-f00b-4ea5-b16f-0ca06a7ef3dc"
     },
     "wof:country":"RU",
     "wof:geomhash":"5172fc180488c27b65a9180d09301307",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360216839,
-    "wof:lastmodified":1566629728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fedeshevo",
     "wof:parent_id":1108734119,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.94856,54.01907,33.98856,54.05907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555131222377: \"b0df3017-2c00-4130-bf23-3c928ec5d1de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":549356
+        "gn:id":549356,
+        "ovtr:id":"b0df3017-2c00-4130-bf23-3c928ec5d1de"
     },
     "wof:country":"RU",
     "wof:geomhash":"2e2449d494cbd1f8e75a57693afa8db2",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1326584699,
-    "wof:lastmodified":1566613447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khotozha",
     "wof:parent_id":1108734775,
     "wof:placetype":"locality",

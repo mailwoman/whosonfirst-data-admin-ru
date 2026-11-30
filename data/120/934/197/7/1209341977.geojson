@@ -26,6 +26,12 @@
     "lbl:bbox":"41.07115,59.6072,41.11115,59.6472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887312254356: \"746e6381-ae96-4f96-9846-dd93396ff18b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467098
+        "gn:id":467098,
+        "ovtr:id":"746e6381-ae96-4f96-9846-dd93396ff18b"
     },
     "wof:country":"RU",
     "wof:geomhash":"708c39b629be4ef85fff555e060c3ce9",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209341977,
-    "wof:lastmodified":1566624670,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yershovo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

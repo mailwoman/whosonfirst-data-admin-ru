@@ -26,6 +26,12 @@
     "lbl:bbox":"39.9453,54.2406,39.9853,54.2806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617981570373: \"61b6f018-8a98-49fe-86d9-53c94b3b90d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7690440
+        "gn:id":7690440,
+        "ovtr:id":"61b6f018-8a98-49fe-86d9-53c94b3b90d2"
     },
     "wof:country":"RU",
     "wof:geomhash":"bf222a5a752774ef91c699935a307ea6",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326956081,
-    "wof:lastmodified":1566613587,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poselok Ryazanskiye Sady",
     "wof:parent_id":1108736807,
     "wof:placetype":"locality",

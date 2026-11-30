@@ -26,6 +26,12 @@
     "lbl:bbox":"38.89168,58.50059,38.93168,58.54059",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038795404272: \"1146913d-974f-4ab6-ac04-58cfb95b7897\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488702
+        "gn:id":488702,
+        "ovtr:id":"1146913d-974f-4ab6-ac04-58cfb95b7897"
     },
     "wof:country":"RU",
     "wof:geomhash":"b6eb510d11f95549a6a200fd9d0ef52b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243204103,
-    "wof:lastmodified":1566632923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staropetrovskoye",
     "wof:parent_id":890483297,
     "wof:placetype":"locality",

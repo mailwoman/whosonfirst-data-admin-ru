@@ -26,6 +26,12 @@
     "lbl:bbox":"36.87927,54.73946,36.91927,54.77946",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620712225107: \"0b0b040f-915c-47f0-8b5d-29b835159272\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":484013
+        "gn:id":484013,
+        "ovtr:id":"0b0b040f-915c-47f0-8b5d-29b835159272"
     },
     "wof:country":"RU",
     "wof:geomhash":"4ceba8718fa6912787ec8377baf3331c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243035329,
-    "wof:lastmodified":1566632250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tat'yaninskoye",
     "wof:parent_id":890478527,
     "wof:placetype":"locality",

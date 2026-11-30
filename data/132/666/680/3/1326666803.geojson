@@ -26,6 +26,12 @@
     "lbl:bbox":"53.01333,52.99667,53.05333,53.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572405997598: \"ca8b5812-ec67-415f-b84f-7d659c768f32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":510220
+        "gn:id":510220,
+        "ovtr:id":"ca8b5812-ec67-415f-b84f-7d659c768f32"
     },
     "wof:country":"RU",
     "wof:geomhash":"f74c04aec3c34be317a1a05e7609651e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326666803,
-    "wof:lastmodified":1566613489,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petro-Khersonets",
     "wof:parent_id":1108733919,
     "wof:placetype":"locality",

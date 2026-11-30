@@ -26,6 +26,12 @@
     "lbl:bbox":"36.12027,53.4277,36.16027,53.4677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520509050389: \"fbd02ad9-1c6c-4e6d-9994-66b68a554b66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820109
+        "gn:id":820109,
+        "ovtr:id":"fbd02ad9-1c6c-4e6d-9994-66b68a554b66"
     },
     "wof:country":"RU",
     "wof:geomhash":"400522cb3b5144184d1de0038a2a8652",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226367919,
-    "wof:lastmodified":1566636697,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kocherevo",
     "wof:parent_id":1108733089,
     "wof:placetype":"locality",

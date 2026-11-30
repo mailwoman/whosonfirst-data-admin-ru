@@ -26,6 +26,12 @@
     "lbl:bbox":"39.34874,44.94435,39.38874,44.98435",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381971476285: \"c262ce49-e87a-4a7b-929d-0b25e67fb13b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483987
+        "gn:id":483987,
+        "ovtr:id":"c262ce49-e87a-4a7b-929d-0b25e67fb13b"
     },
     "wof:country":"RU",
     "wof:geomhash":"e4fe65dd5dc29c3012ea87c3bd0836ee",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343574395,
-    "wof:lastmodified":1566617543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tauykhabl'",
     "wof:parent_id":1108737005,
     "wof:placetype":"locality",

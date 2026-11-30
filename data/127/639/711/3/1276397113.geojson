@@ -26,6 +26,12 @@
     "lbl:bbox":"21.50922,54.85054,21.54922,54.89054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124026021990: \"7ae19f81-3e34-4289-ba23-f96034813525\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825515
+        "gn:id":825515,
+        "ovtr:id":"7ae19f81-3e34-4289-ba23-f96034813525"
     },
     "wof:country":"RU",
     "wof:geomhash":"8842776633217728d62e21f11ebbb501",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276397113,
-    "wof:lastmodified":1566622795,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vinogradnoye",
     "wof:parent_id":890478181,
     "wof:placetype":"locality",

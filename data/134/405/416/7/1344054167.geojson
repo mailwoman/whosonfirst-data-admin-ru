@@ -26,6 +26,12 @@
     "lbl:bbox":"40.9299,64.3491,40.9699,64.3891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108046745882: \"81fab798-83db-4903-ba9f-c4b4983a2419\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6315383
+        "gn:id":6315383,
+        "ovtr:id":"81fab798-83db-4903-ba9f-c4b4983a2419"
     },
     "wof:country":"RU",
     "wof:geomhash":"d96b71ce28112201c9c8a3c184a3e2d2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344054167,
-    "wof:lastmodified":1566618039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mardarovo",
     "wof:parent_id":890484197,
     "wof:placetype":"locality",

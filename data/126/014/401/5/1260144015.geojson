@@ -26,6 +26,12 @@
     "lbl:bbox":"47.30914,55.70685,47.34914,55.74685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8902477175939: \"3f86cb66-2ca9-4e0d-819b-12bf9b7389c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":470926
+        "gn:id":470926,
+        "ovtr:id":"3f86cb66-2ca9-4e0d-819b-12bf9b7389c3"
     },
     "wof:country":"RU",
     "wof:geomhash":"2a52f6f9d274ee5c1fddd34110a7a1cb",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260144015,
-    "wof:lastmodified":1566626060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tyurary Vtoryye",
     "wof:parent_id":1108733315,
     "wof:placetype":"locality",

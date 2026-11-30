@@ -26,6 +26,12 @@
     "lbl:bbox":"47.27733,42.44318,47.31733,42.48318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847018688176: \"f41638af-1243-4d18-aa38-4872f7c5ee0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":521152
+        "gn:id":521152,
+        "ovtr:id":"f41638af-1243-4d18-aa38-4872f7c5ee0c"
     },
     "wof:country":"RU",
     "wof:geomhash":"fc27e24fcf2be97b715cb8f6fca48363",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1242753933,
-    "wof:lastmodified":1566631634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniye Chugli",
     "wof:parent_id":1108734935,
     "wof:placetype":"locality",

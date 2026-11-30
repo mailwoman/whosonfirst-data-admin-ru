@@ -26,6 +26,12 @@
     "lbl:bbox":"33.46355,54.90898,33.50355,54.94898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253139094780: \"4a1727df-19f9-41c7-87dd-5f3f3e1c534f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812465
+        "gn:id":812465,
+        "ovtr:id":"4a1727df-19f9-41c7-87dd-5f3f3e1c534f"
     },
     "wof:country":"RU",
     "wof:geomhash":"05e88cac201bc3fbb6d2c5b80ba26a38",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226359603,
-    "wof:lastmodified":1566635354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Milosel'ye",
     "wof:parent_id":1108733411,
     "wof:placetype":"locality",

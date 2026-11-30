@@ -26,6 +26,12 @@
     "lbl:bbox":"31.19187,57.7872,31.23187,57.8272",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8909299426892: \"1d96fb5c-b805-4c44-9bb0-fe4b5020b0c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":549482
+        "gn:id":549482,
+        "ovtr:id":"1d96fb5c-b805-4c44-9bb0-fe4b5020b0c1"
     },
     "wof:country":"RU",
     "wof:geomhash":"91c0142f263aff88e1e1a079441b2822",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310232119,
-    "wof:lastmodified":1566627481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khoroshevo",
     "wof:parent_id":1108736803,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.2046,58.53098,32.2446,58.57098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644790167732: \"d95767d1-718b-4e43-966b-42e8f233a83a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465379
+        "gn:id":465379,
+        "ovtr:id":"d95767d1-718b-4e43-966b-42e8f233a83a"
     },
     "wof:country":"RU",
     "wof:geomhash":"504ad2de7200f09e7dfc2b7dc688041a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260216131,
-    "wof:lastmodified":1566626700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakholov'ye",
     "wof:parent_id":1108735039,
     "wof:placetype":"locality",

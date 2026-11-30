@@ -26,6 +26,12 @@
     "lbl:bbox":"39.48296,56.37355,39.52296,56.41355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465279063082: \"5320e252-130f-4a11-9789-65fe683c5268\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7077594
+        "gn:id":7077594,
+        "ovtr:id":"5320e252-130f-4a11-9789-65fe683c5268"
     },
     "wof:country":"RU",
     "wof:geomhash":"8e4ea3dd13c6e7cd79b32ed5d9f9485d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344088333,
-    "wof:lastmodified":1566616540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barynino",
     "wof:parent_id":1108734527,
     "wof:placetype":"locality",

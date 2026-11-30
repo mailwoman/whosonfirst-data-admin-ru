@@ -26,6 +26,12 @@
     "lbl:bbox":"45.38474,59.57923,45.42474,59.61923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663925269900: \"6bf275aa-8c90-4a26-abad-5d2df31dc4ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":474860
+        "gn:id":474860,
+        "ovtr:id":"6bf275aa-8c90-4a26-abad-5d2df31dc4ac"
     },
     "wof:country":"RU",
     "wof:geomhash":"e9b39001581e7609508f41f849dbfd7a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226474093,
-    "wof:lastmodified":1566636005,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Rystyug",
     "wof:parent_id":1108735373,
     "wof:placetype":"locality",

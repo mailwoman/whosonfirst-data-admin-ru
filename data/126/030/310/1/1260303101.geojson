@@ -26,6 +26,12 @@
     "lbl:bbox":"38.55288,53.04327,38.59288,53.08327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263653631572: \"2bac2e64-bd64-4506-b1fe-aadecd055c56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820269
+        "gn:id":820269,
+        "ovtr:id":"2bac2e64-bd64-4506-b1fe-aadecd055c56"
     },
     "wof:country":"RU",
     "wof:geomhash":"4592561b11ad47d26a99b28b5084f681",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1260303101,
-    "wof:lastmodified":1566626345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krugushevskiye Vyselki",
     "wof:parent_id":1108733441,
     "wof:placetype":"locality",

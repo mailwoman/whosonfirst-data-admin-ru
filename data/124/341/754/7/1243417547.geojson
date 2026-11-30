@@ -26,6 +26,12 @@
     "lbl:bbox":"48.49884,41.79114,48.53884,41.83114",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432049114469: \"78844b5a-c9e0-45c8-8d2a-5822909e95a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":549182
+        "gn:id":549182,
+        "ovtr:id":"78844b5a-c9e0-45c8-8d2a-5822909e95a0"
     },
     "wof:country":"RU",
     "wof:geomhash":"3f74a2299b4de6ad7b623c7a195d3ddd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243417547,
-    "wof:lastmodified":1566631927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khtunkazmalyar",
     "wof:parent_id":890487897,
     "wof:placetype":"locality",

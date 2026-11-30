@@ -26,6 +26,12 @@
     "lbl:bbox":"44.74188,58.46201,44.78188,58.50201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411065692621: \"ebb0ac0c-6751-4b0c-8da6-7456b06a4ed5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":466956
+        "gn:id":466956,
+        "ovtr:id":"ebb0ac0c-6751-4b0c-8da6-7456b06a4ed5"
     },
     "wof:country":"RU",
     "wof:geomhash":"e6869ac061049d34a4a98b7cfe2df2ba",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293826901,
-    "wof:lastmodified":1566619652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yevdokimovo",
     "wof:parent_id":1108735053,
     "wof:placetype":"locality",

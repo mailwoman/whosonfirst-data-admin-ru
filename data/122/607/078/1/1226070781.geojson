@@ -26,6 +26,12 @@
     "lbl:bbox":"35.9595,56.69948,35.9995,56.73948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101289247917: \"c3f4ebce-1b5f-4a2d-876d-1083fc81cb38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6663216
+        "gn:id":6663216,
+        "ovtr:id":"c3f4ebce-1b5f-4a2d-876d-1083fc81cb38"
     },
     "wof:country":"RU",
     "wof:geomhash":"167fa75375321f3950300a98702c2e4c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226070781,
-    "wof:lastmodified":1566636591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakheyevo",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.63306,55.33083,37.67306,55.37083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086199701514: \"2ffd6b22-6b7d-49e1-bcb3-e54e7a0b43fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817969
+        "gn:id":817969,
+        "ovtr:id":"2ffd6b22-6b7d-49e1-bcb3-e54e7a0b43fb"
     },
     "wof:country":"RU",
     "wof:geomhash":"23383594681a4aded1e33e9329f2aa2e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326947645,
-    "wof:lastmodified":1566613406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khryastlovo",
     "wof:parent_id":890486993,
     "wof:placetype":"locality",

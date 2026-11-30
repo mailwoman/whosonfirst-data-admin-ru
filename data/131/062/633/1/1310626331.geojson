@@ -26,6 +26,12 @@
     "lbl:bbox":"39.32551,59.03771,39.36551,59.07771",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562243346059: \"a7f6cabb-3a65-4ce2-b26c-1557fb06482a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":552167
+        "gn:id":552167,
+        "ovtr:id":"a7f6cabb-3a65-4ce2-b26c-1557fb06482a"
     },
     "wof:country":"RU",
     "wof:geomhash":"f88e3a9e7138175a46ccdd69ae0c04a1",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310626331,
-    "wof:lastmodified":1566627892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korpovskoye",
     "wof:parent_id":890480137,
     "wof:placetype":"locality",

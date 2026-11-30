@@ -26,6 +26,12 @@
     "lbl:bbox":"36.61344,51.89266,36.65344,51.93266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8230179366064: \"1cd9ba77-82e1-47e5-845f-c0db641f4993\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":508780
+        "gn:id":508780,
+        "ovtr:id":"1cd9ba77-82e1-47e5-845f-c0db641f4993"
     },
     "wof:country":"RU",
     "wof:geomhash":"0828a110a4fe63ea53bb6d471729b993",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243380971,
-    "wof:lastmodified":1566631070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plotsko-Bukreyevka",
     "wof:parent_id":1108736565,
     "wof:placetype":"locality",

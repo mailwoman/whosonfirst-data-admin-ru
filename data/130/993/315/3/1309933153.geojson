@@ -26,6 +26,12 @@
     "lbl:bbox":"50.3627,55.7453,50.4027,55.7853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104700852432: \"e4371503-d15b-4bc6-ba1c-b34f2add8816\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7597034
+        "gn:id":7597034,
+        "ovtr:id":"e4371503-d15b-4bc6-ba1c-b34f2add8816"
     },
     "wof:country":"RU",
     "wof:geomhash":"748f654cb7cf808321fb58e693339768",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309933153,
-    "wof:lastmodified":1566630170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dydarovo",
     "wof:parent_id":1108737033,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"55.98323,56.20003,56.02323,56.24003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8542541178763: \"c7f5d82d-6b75-402a-a0da-12157ff8f4d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6820740
+        "gn:id":6820740,
+        "ovtr:id":"c7f5d82d-6b75-402a-a0da-12157ff8f4d1"
     },
     "wof:country":"RU",
     "wof:geomhash":"a3876e41f7a26946cbbb59f63de8bc6c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309828459,
-    "wof:lastmodified":1566630043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malaya Bal'zyuga",
     "wof:parent_id":1108736953,
     "wof:placetype":"locality",

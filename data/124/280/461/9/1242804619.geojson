@@ -26,6 +26,12 @@
     "lbl:bbox":"31.03068,55.54539,31.07068,55.58539",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362969878576: \"fb03ce88-c1c4-41f2-a8e4-e24088f06e21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":529396
+        "gn:id":529396,
+        "ovtr:id":"fb03ce88-c1c4-41f2-a8e4-e24088f06e21"
     },
     "wof:country":"RU",
     "wof:geomhash":"0ac4004da809848e37941106c059e7fd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242804619,
-    "wof:lastmodified":1566631524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marenitsa",
     "wof:parent_id":1108737323,
     "wof:placetype":"locality",

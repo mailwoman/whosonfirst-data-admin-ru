@@ -26,6 +26,12 @@
     "lbl:bbox":"33.12333,57.95028,33.16333,57.99028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184935730029: \"d4d30fb0-fdda-4ecf-9994-445be83aa564\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":453268
+        "gn:id":453268,
+        "ovtr:id":"d4d30fb0-fdda-4ecf-9994-445be83aa564"
     },
     "wof:country":"RU",
     "wof:geomhash":"846f298129bfe4327b6331b155ebbeb0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344074473,
-    "wof:lastmodified":1566616665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yel'chino",
     "wof:parent_id":1108737291,
     "wof:placetype":"locality",

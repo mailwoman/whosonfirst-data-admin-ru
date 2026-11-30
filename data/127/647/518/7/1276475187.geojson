@@ -26,6 +26,12 @@
     "lbl:bbox":"41.79174,53.64693,41.83174,53.68693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111592868843: \"6f1a4a4f-98be-4724-bd7f-0b662817f165\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":473353
+        "gn:id":473353,
+        "ovtr:id":"6f1a4a4f-98be-4724-bd7f-0b662817f165"
     },
     "wof:country":"RU",
     "wof:geomhash":"bfdcf1407d932dab03e68b509df06d5b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276475187,
-    "wof:lastmodified":1566622208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vislyy Bor",
     "wof:parent_id":1108735203,
     "wof:placetype":"locality",

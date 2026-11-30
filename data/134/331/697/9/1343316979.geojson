@@ -26,6 +26,12 @@
     "lbl:bbox":"36.18861,55.10944,36.22861,55.14944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764297619859: \"1d38ce66-7939-4a6b-83a0-0090b617c40b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":566505
+        "gn:id":566505,
+        "ovtr:id":"1d38ce66-7939-4a6b-83a0-0090b617c40b"
     },
     "wof:country":"RU",
     "wof:geomhash":"47a5badce7275ade2eb833d13a396b24",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343316979,
-    "wof:lastmodified":1566615786,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dereven'ka",
     "wof:parent_id":890484205,
     "wof:placetype":"locality",

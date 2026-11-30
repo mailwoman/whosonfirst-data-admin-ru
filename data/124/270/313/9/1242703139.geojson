@@ -26,6 +26,12 @@
     "lbl:bbox":"40.88,59.13,40.92,59.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8161386372141: \"dbeca093-e0c7-4a63-a1f8-0922e3fdbfe5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":500127
+        "gn:id":500127,
+        "ovtr:id":"dbeca093-e0c7-4a63-a1f8-0922e3fdbfe5"
     },
     "wof:country":"RU",
     "wof:geomhash":"2717f9276ed62be13ef6127d25987f6d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242703139,
-    "wof:lastmodified":1566632476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ryapolovo",
     "wof:parent_id":1108735115,
     "wof:placetype":"locality",

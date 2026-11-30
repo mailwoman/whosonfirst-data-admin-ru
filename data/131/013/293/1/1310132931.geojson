@@ -26,6 +26,12 @@
     "lbl:bbox":"31.11197,58.43212,31.15197,58.47212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412177749467: \"1d19443e-a244-4842-89e0-16edb425b5af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472143
+        "gn:id":472143,
+        "ovtr:id":"1d19443e-a244-4842-89e0-16edb425b5af"
     },
     "wof:country":"RU",
     "wof:geomhash":"d39c2f239d35418e50347e4e38467187",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310132931,
-    "wof:lastmodified":1566627676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vorobeyka",
     "wof:parent_id":1108735475,
     "wof:placetype":"locality",

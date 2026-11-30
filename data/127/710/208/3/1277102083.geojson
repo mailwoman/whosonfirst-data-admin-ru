@@ -26,6 +26,12 @@
     "lbl:bbox":"38.90098,55.73351,38.94098,55.77351",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786338289895: \"83b5e823-ed84-400b-8f5e-887e97292fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467565
+        "gn:id":467565,
+        "ovtr:id":"83b5e823-ed84-400b-8f5e-887e97292fec"
     },
     "wof:country":"RU",
     "wof:geomhash":"33464320ed674141dc3394a18790ded3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1277102083,
-    "wof:lastmodified":1566623061,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yemel'yanovo",
     "wof:parent_id":890483457,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.2614,55.336,32.3014,55.376",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8913736291165: \"21dc29fb-dae7-40e5-9472-70f811bb2063\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812304
+        "gn:id":812304,
+        "ovtr:id":"21dc29fb-dae7-40e5-9472-70f811bb2063"
     },
     "wof:country":"RU",
     "wof:geomhash":"77cdafd4cdea28123bb106947b86aea9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225872299,
-    "wof:lastmodified":1566635618,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chitavitsa",
     "wof:parent_id":1108733429,
     "wof:placetype":"locality",

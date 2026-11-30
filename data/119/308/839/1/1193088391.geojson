@@ -26,6 +26,12 @@
     "lbl:bbox":"40.0735,45.5269,40.1135,45.5669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960906952798: \"193e7f31-e61b-47d4-8a0c-3e0871a8fd71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":841135
+        "gn:id":841135,
+        "ovtr:id":"193e7f31-e61b-47d4-8a0c-3e0871a8fd71"
     },
     "wof:country":"RU",
     "wof:geomhash":"101f5bc869b1e6663068efd2c2961134",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193088391,
-    "wof:lastmodified":1566625453,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novovladimirovskaya",
     "wof:parent_id":1108736965,
     "wof:placetype":"locality",

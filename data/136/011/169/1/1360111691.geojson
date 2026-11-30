@@ -26,6 +26,12 @@
     "lbl:bbox":"39.26055,50.68103,39.30055,50.72103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209919079950: \"27b5edc4-1daa-487a-a84f-27269837e9c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":798293
+        "gn:id":798293,
+        "ovtr:id":"27b5edc4-1daa-487a-a84f-27269837e9c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"f31d804982dc93f58d2e1244c13f6738",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360111691,
-    "wof:lastmodified":1566629477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dal'neye Stoyanovo",
     "wof:parent_id":1108734231,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.63836,56.21842,33.67836,56.25842",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764240326022: \"6da7a1a4-cff8-4aed-b5fd-4a5e9edf57b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821621
+        "gn:id":821621,
+        "ovtr:id":"6da7a1a4-cff8-4aed-b5fd-4a5e9edf57b0"
     },
     "wof:country":"RU",
     "wof:geomhash":"5f3bdf5f129c833915c4ce3576b602fc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259500533,
-    "wof:lastmodified":1566633964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurchevskiy",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"33.40472,55.16389,33.44472,55.20389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001593337755: \"4c752882-2ddd-4e1c-8b49-8430eb1c4308\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":810845
+        "gn:id":810845,
+        "ovtr:id":"4c752882-2ddd-4e1c-8b49-8430eb1c4308"
     },
     "wof:country":"RU",
     "wof:geomhash":"5f1ab02e91e2004a25b7d5e039c7861a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260004721,
-    "wof:lastmodified":1566626149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yamishchi",
     "wof:parent_id":890483077,
     "wof:placetype":"locality",

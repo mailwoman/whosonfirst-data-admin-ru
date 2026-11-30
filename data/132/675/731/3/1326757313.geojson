@@ -26,6 +26,12 @@
     "lbl:bbox":"30.60814,58.78029,30.64814,58.82029",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096452021006: \"87c81a29-f080-41b9-9a88-be20ed7fd76b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":549261
+        "gn:id":549261,
+        "ovtr:id":"87c81a29-f080-41b9-9a88-be20ed7fd76b"
     },
     "wof:country":"RU",
     "wof:geomhash":"c6f74a89c0b522f896595f0cffeee300",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326757313,
-    "wof:lastmodified":1566613151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khrepelki",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

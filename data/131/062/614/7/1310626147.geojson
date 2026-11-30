@@ -26,6 +26,12 @@
     "lbl:bbox":"37.03149,53.32932,37.07149,53.36932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630818654747: \"312407e8-3261-4ea2-a62c-cefef1986731\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821825
+        "gn:id":821825,
+        "ovtr:id":"312407e8-3261-4ea2-a62c-cefef1986731"
     },
     "wof:country":"RU",
     "wof:geomhash":"9a06c1ce9b648e11c19ca3c9fb10dae9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310626147,
-    "wof:lastmodified":1566627908,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petrovskoye",
     "wof:parent_id":1108733261,
     "wof:placetype":"locality",

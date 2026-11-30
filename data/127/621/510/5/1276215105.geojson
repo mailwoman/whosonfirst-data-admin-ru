@@ -26,6 +26,12 @@
     "lbl:bbox":"32.67677,53.16564,32.71677,53.20564",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854704048805: \"e3df264e-db51-42f5-8fef-306929f05033\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":863786
+        "gn:id":863786,
+        "ovtr:id":"e3df264e-db51-42f5-8fef-306929f05033"
     },
     "wof:country":"RU",
     "wof:geomhash":"87b1b238a248cdff5526f44bd4c68859",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276215105,
-    "wof:lastmodified":1566621177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yelovets",
     "wof:parent_id":1108735123,
     "wof:placetype":"locality",

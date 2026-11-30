@@ -26,6 +26,12 @@
     "lbl:bbox":"41.14909,57.71506,41.18909,57.75506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935755526943: \"475c4154-5b49-4615-97a3-1e58a724f8cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":492382
+        "gn:id":492382,
+        "ovtr:id":"475c4154-5b49-4615-97a3-1e58a724f8cf"
     },
     "wof:country":"RU",
     "wof:geomhash":"a181a27cfebab8017f56f5598c6dd0ba",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343613039,
-    "wof:lastmodified":1566617339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skomorokovo",
     "wof:parent_id":890485451,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.6196,56.3143,30.6596,56.3543",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181552451070: \"d3d89efa-afac-4299-a85c-7156ff940642\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7597237
+        "gn:id":7597237,
+        "ovtr:id":"d3d89efa-afac-4299-a85c-7156ff940642"
     },
     "wof:country":"RU",
     "wof:geomhash":"fdc23dbd194d95889d9e546f2ad2c755",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226459949,
-    "wof:lastmodified":1566634829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandrusovo",
     "wof:parent_id":890484635,
     "wof:placetype":"locality",

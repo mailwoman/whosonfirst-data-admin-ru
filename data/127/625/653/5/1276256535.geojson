@@ -26,6 +26,12 @@
     "lbl:bbox":"42.37212,53.52965,42.41212,53.56965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8434981313325: \"11cd955e-a959-49e3-8c3d-01336a244869\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822630
+        "gn:id":822630,
+        "ovtr:id":"11cd955e-a959-49e3-8c3d-01336a244869"
     },
     "wof:country":"RU",
     "wof:geomhash":"123f9c4beede65dc247179e96bad909b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276256535,
-    "wof:lastmodified":1566622126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novaya Stefnya",
     "wof:parent_id":1108738039,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.54139,59.66889,30.58139,59.70889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8476786753870: \"1d966e0f-dc3e-4c07-b9db-04c34ddfb285\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6268317
+        "gn:id":6268317,
+        "ovtr:id":"1d966e0f-dc3e-4c07-b9db-04c34ddfb285"
     },
     "wof:country":"RU",
     "wof:geomhash":"46f69b187dcd5358774b9e073af07a88",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243099479,
-    "wof:lastmodified":1566631191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voyskorovo",
     "wof:parent_id":890480069,
     "wof:placetype":"locality",

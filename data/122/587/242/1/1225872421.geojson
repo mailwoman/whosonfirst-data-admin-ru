@@ -26,6 +26,12 @@
     "lbl:bbox":"37.82779,53.90307,37.86779,53.94307",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8574399088638: \"44cf2294-8e4f-42d0-895a-12b081afd0c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821278
+        "gn:id":821278,
+        "ovtr:id":"44cf2294-8e4f-42d0-895a-12b081afd0c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"76526d27fe7aea41c5e91ff78a368aba",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225872421,
-    "wof:lastmodified":1566635625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stoylovo",
     "wof:parent_id":1108734431,
     "wof:placetype":"locality",

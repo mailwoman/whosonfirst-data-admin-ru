@@ -26,6 +26,12 @@
     "lbl:bbox":"59.2094,51.5827,59.2494,51.6227",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304779340874: \"3c986422-9446-47d0-937d-3ad53498a0ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":863718
+        "gn:id":863718,
+        "ovtr:id":"3c986422-9446-47d0-937d-3ad53498a0ed"
     },
     "wof:country":"RU",
     "wof:geomhash":"e6d4b90407bdb7487990412f3628a46e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1242703165,
-    "wof:lastmodified":1566632512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shestepnoy",
     "wof:parent_id":1108735521,
     "wof:placetype":"locality",

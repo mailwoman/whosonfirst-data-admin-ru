@@ -26,6 +26,12 @@
     "lbl:bbox":"33.74151,56.5527,33.78151,56.5927",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372548903914: \"2bdea4a7-503a-4cec-81bb-59f900a3f5ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822588
+        "gn:id":822588,
+        "ovtr:id":"2bdea4a7-503a-4cec-81bb-59f900a3f5ea"
     },
     "wof:country":"RU",
     "wof:geomhash":"6ab54658e9be704b3a8b01fdaf7e79e9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260006819,
-    "wof:lastmodified":1566626113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Volotniki",
     "wof:parent_id":890485455,
     "wof:placetype":"locality",

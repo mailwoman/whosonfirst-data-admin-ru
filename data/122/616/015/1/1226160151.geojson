@@ -26,6 +26,12 @@
     "lbl:bbox":"38.512,57.8695,38.552,57.9095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8467339254223: \"e4b2419b-967b-4c24-b7c2-6655b1ca0680\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7587333
+        "gn:id":7587333,
+        "ovtr:id":"e4b2419b-967b-4c24-b7c2-6655b1ca0680"
     },
     "wof:country":"RU",
     "wof:geomhash":"a5f33a807aa251893bace01555e379a5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226160151,
-    "wof:lastmodified":1566635002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karkodinovo",
     "wof:parent_id":890480337,
     "wof:placetype":"locality",

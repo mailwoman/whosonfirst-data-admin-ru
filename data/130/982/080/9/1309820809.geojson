@@ -26,6 +26,12 @@
     "lbl:bbox":"38.4,57.2664,38.44,57.3064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612472891210: \"7e315175-c971-4c5f-99b8-0064ab6f7bca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7588139
+        "gn:id":7588139,
+        "ovtr:id":"7e315175-c971-4c5f-99b8-0064ab6f7bca"
     },
     "wof:country":"RU",
     "wof:geomhash":"1813b9e077fe8250da2dac5d19efc05b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309820809,
-    "wof:lastmodified":1566630067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korobovo",
     "wof:parent_id":890484379,
     "wof:placetype":"locality",

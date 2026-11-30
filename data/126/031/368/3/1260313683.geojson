@@ -26,6 +26,12 @@
     "lbl:bbox":"35.72874,56.69722,35.76874,56.73722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451845324951: \"729991d7-b61e-4c94-bef2-998574970015\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6661567
+        "gn:id":6661567,
+        "ovtr:id":"729991d7-b61e-4c94-bef2-998574970015"
     },
     "wof:country":"RU",
     "wof:geomhash":"19871640b278bbeb2d40caafc37fec20",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260313683,
-    "wof:lastmodified":1566626265,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fedorovskoye",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

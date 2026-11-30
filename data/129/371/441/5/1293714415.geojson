@@ -26,6 +26,12 @@
     "lbl:bbox":"39.18828,57.34433,39.22828,57.38433",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823525817596: \"07e9732e-050e-4f7a-b23d-24945a237911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7078790
+        "gn:id":7078790,
+        "ovtr:id":"07e9732e-050e-4f7a-b23d-24945a237911"
     },
     "wof:country":"RU",
     "wof:geomhash":"9c2c8a8561bffecb3e38f341f8cc2e9f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293714415,
-    "wof:lastmodified":1566619550,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikifertsevo",
     "wof:parent_id":890483305,
     "wof:placetype":"locality",

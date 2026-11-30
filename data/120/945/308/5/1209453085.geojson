@@ -26,6 +26,12 @@
     "lbl:bbox":"41.5879,50.3761,41.6279,50.4161",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629507501046: \"c03430dd-67ac-4be7-a644-00782d9ed072\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":580234
+        "gn:id":580234,
+        "ovtr:id":"c03430dd-67ac-4be7-a644-00782d9ed072"
     },
     "wof:country":"RU",
     "wof:geomhash":"0428f8db62bd1f7e27f8d4f1a74e4505",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209453085,
-    "wof:lastmodified":1566624962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avramovskiy",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

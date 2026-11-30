@@ -26,6 +26,12 @@
     "lbl:bbox":"42.76496,57.07619,42.80496,57.11619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299831583996: \"b49d668d-6eb2-4a05-85ab-3464129a0211\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6424105
+        "gn:id":6424105,
+        "ovtr:id":"b49d668d-6eb2-4a05-85ab-3464129a0211"
     },
     "wof:country":"RU",
     "wof:geomhash":"b46314d027b1794b343067394defc5b8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209774197,
-    "wof:lastmodified":1566623596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Kameshki",
     "wof:parent_id":1108736021,
     "wof:placetype":"locality",

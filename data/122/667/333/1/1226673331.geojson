@@ -26,6 +26,12 @@
     "lbl:bbox":"37.05444,54.337,37.09444,54.377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511051796244: \"b9da3a5e-2bbc-499f-8119-0394e482563d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7506864
+        "gn:id":7506864,
+        "ovtr:id":"b9da3a5e-2bbc-499f-8119-0394e482563d"
     },
     "wof:country":"RU",
     "wof:geomhash":"d8355bb5042e981e9d47a3c496daf16b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226673331,
-    "wof:lastmodified":1566635284,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Panskoye",
     "wof:parent_id":1108732705,
     "wof:placetype":"locality",

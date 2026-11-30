@@ -26,6 +26,12 @@
     "lbl:bbox":"37.26241,54.47876,37.30241,54.51876",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883606308908: \"c2cb9221-dff0-4f25-a176-3ec35438dc1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7502601
+        "gn:id":7502601,
+        "ovtr:id":"c2cb9221-dff0-4f25-a176-3ec35438dc1e"
     },
     "wof:country":"RU",
     "wof:geomhash":"9197109c449e356a6fe8c072aa04b1ac",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343376131,
-    "wof:lastmodified":1566616027,
+    "wof:lastmodified":1796066469,
     "wof:name":"Privol'ye",
     "wof:parent_id":1108732705,
     "wof:placetype":"locality",

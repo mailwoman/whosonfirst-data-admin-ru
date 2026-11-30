@@ -26,6 +26,12 @@
     "lbl:bbox":"154.65583,62.09666,154.69583,62.13666",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8244612223539: \"176855f0-161a-430d-8d7f-e152b2406df4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2119858
+        "gn:id":2119858,
+        "ovtr:id":"176855f0-161a-430d-8d7f-e152b2406df4"
     },
     "wof:country":"RU",
     "wof:geomhash":"33d8b5d362aace4be1faa516f746fb7b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326464993,
-    "wof:lastmodified":1566614204,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Balygychan",
     "wof:parent_id":1108735675,
     "wof:placetype":"locality",

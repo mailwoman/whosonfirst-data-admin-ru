@@ -26,6 +26,12 @@
     "lbl:bbox":"128.00829,50.64595,128.04829,50.68595",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334543144014: \"917c7d08-d306-4974-bb8a-8708114e6cbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6641371
+        "gn:id":6641371,
+        "ovtr:id":"917c7d08-d306-4974-bb8a-8708114e6cbe"
     },
     "wof:country":"RU",
     "wof:geomhash":"427958424e9292c5536b815980be240b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343863087,
-    "wof:lastmodified":1566618374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polevoye",
     "wof:parent_id":1108734037,
     "wof:placetype":"locality",

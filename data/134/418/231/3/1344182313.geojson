@@ -26,6 +26,12 @@
     "lbl:bbox":"38.99855,56.651,39.03855,56.691",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691533273040: \"8cb7aa21-16a6-4d52-b8bf-bc597157a491\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7077686
+        "gn:id":7077686,
+        "ovtr:id":"8cb7aa21-16a6-4d52-b8bf-bc597157a491"
     },
     "wof:country":"RU",
     "wof:geomhash":"4c5164bcff768f52b8d171168fc19b0d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344182313,
-    "wof:lastmodified":1566618002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korsakovo",
     "wof:parent_id":1108735423,
     "wof:placetype":"locality",

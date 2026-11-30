@@ -26,6 +26,12 @@
     "lbl:bbox":"49.26806,55.98556,49.30806,56.02556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480845443687: \"6a610985-7c52-44f1-bd74-147b4122ccab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":482388
+        "gn:id":482388,
+        "ovtr:id":"6a610985-7c52-44f1-bd74-147b4122ccab"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b268935603d9c1a14e2bc5ed69daf6d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326955611,
-    "wof:lastmodified":1566613545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tolmachi",
     "wof:parent_id":1108737779,
     "wof:placetype":"locality",

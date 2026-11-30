@@ -25,6 +25,12 @@
     "lbl:bbox":"43.35385,54.61937,43.39385,54.65937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081832472534: \"48c82447-0b17-4435-8a6a-84e5ef50958c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6544978
+        "gn:id":6544978,
+        "ovtr:id":"48c82447-0b17-4435-8a6a-84e5ef50958c"
     },
     "wof:country":"RU",
     "wof:geomhash":"b2d8d014dedd63f125ce0a89d442bc27",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243274259,
-    "wof:lastmodified":1566632969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Avkimanovo",
     "wof:parent_id":1108736975,
     "wof:placetype":"locality",

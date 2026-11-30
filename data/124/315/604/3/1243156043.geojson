@@ -26,6 +26,12 @@
     "lbl:bbox":"36.02801,51.03641,36.06801,51.07641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949539645220: \"2d32969c-3f88-4b03-806a-a81433a22841\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":805855
+        "gn:id":805855,
+        "ovtr:id":"2d32969c-3f88-4b03-806a-a81433a22841"
     },
     "wof:country":"RU",
     "wof:geomhash":"13fe473ab2f52966b0ce953a4decb8ee",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243156043,
-    "wof:lastmodified":1566632045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Studenskoy",
     "wof:parent_id":1108734049,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"42.57268,56.15146,42.61268,56.19146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121791348917: \"9541fde6-a5d9-4e6d-897e-6f4b80d36a60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":574107
+        "gn:id":574107,
+        "ovtr:id":"9541fde6-a5d9-4e6d-897e-6f4b80d36a60"
     },
     "wof:country":"RU",
     "wof:geomhash":"928ab7c2ad433737e24eaf3b8f7e0778",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242809771,
-    "wof:lastmodified":1566631481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Luzhki",
     "wof:parent_id":1108733915,
     "wof:placetype":"locality",

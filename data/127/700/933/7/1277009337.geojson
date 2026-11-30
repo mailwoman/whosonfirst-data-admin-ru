@@ -26,6 +26,12 @@
     "lbl:bbox":"38.33724,54.16158,38.37724,54.20158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659627252290: \"17952e34-c80e-4dcb-8d2d-a92ae0b149c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468792
+        "gn:id":468792,
+        "ovtr:id":"17952e34-c80e-4dcb-8d2d-a92ae0b149c8"
     },
     "wof:country":"RU",
     "wof:geomhash":"36a61ccc18b1f4f3536b8867d36db24e",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277009337,
-    "wof:lastmodified":1566621065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yasenok-Podlubnoye",
     "wof:parent_id":1108735517,
     "wof:placetype":"locality",

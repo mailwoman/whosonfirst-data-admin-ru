@@ -26,6 +26,12 @@
     "lbl:bbox":"55.8194,53.4537,55.8594,53.4937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000491311118: \"5de80668-e250-43f3-919e-a66a2eb53db6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476658
+        "gn:id":476658,
+        "ovtr:id":"5de80668-e250-43f3-919e-a66a2eb53db6"
     },
     "wof:country":"RU",
     "wof:geomhash":"c78865d25987da59fd395336e6a7e73f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259864115,
-    "wof:lastmodified":1566634589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Opytnoye Pole",
     "wof:parent_id":1108736817,
     "wof:placetype":"locality",

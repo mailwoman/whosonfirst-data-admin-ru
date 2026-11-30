@@ -26,6 +26,12 @@
     "lbl:bbox":"54.35665,55.96886,54.39665,56.00886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8295697907354: \"61bf1b15-c8c9-4a61-85dc-463a15fff629\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467519
+        "gn:id":467519,
+        "ovtr:id":"61bf1b15-c8c9-4a61-85dc-463a15fff629"
     },
     "wof:country":"RU",
     "wof:geomhash":"a47ea9f2d27c620e431fbd6de1990450",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209605107,
-    "wof:lastmodified":1566624443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yenaktayevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

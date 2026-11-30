@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4017,43.61704,46.4417,43.65704",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8049398879889: \"18189e23-07c5-41c8-8c20-1b53e2f9c136\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -64,7 +70,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":488836
+        "gn:id":488836,
+        "ovtr:id":"18189e23-07c5-41c8-8c20-1b53e2f9c136"
     },
     "wof:country":"RU",
     "wof:geomhash":"1d1e561516709d5a5980cb239ed67bc5",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":1276857825,
-    "wof:lastmodified":1566622164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Starogladkovskaya",
     "wof:parent_id":1108736547,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"32.4347,55.5584,32.4747,55.5984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984172970764: \"13bb8fb6-a228-462a-94c4-9d6b1f2e5148\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":564661
+        "gn:id":564661,
+        "ovtr:id":"13bb8fb6-a228-462a-94c4-9d6b1f2e5148"
     },
     "wof:country":"RU",
     "wof:geomhash":"7f0237021f79691622f66fb0074f066a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310528337,
-    "wof:lastmodified":1566628075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dubovitsa",
     "wof:parent_id":1108733429,
     "wof:placetype":"locality",

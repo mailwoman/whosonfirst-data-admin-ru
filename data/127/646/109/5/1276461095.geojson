@@ -26,6 +26,12 @@
     "lbl:bbox":"37.4769,56.22104,37.5169,56.26104",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197817785743: \"5ea28a9b-d9be-4d4e-bbd2-f01c4b990911\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481037
+        "gn:id":481037,
+        "ovtr:id":"5ea28a9b-d9be-4d4e-bbd2-f01c4b990911"
     },
     "wof:country":"RU",
     "wof:geomhash":"2e26f919ec2417ced2070c7a6c74e822",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276461095,
-    "wof:lastmodified":1566622414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tseleyevo",
     "wof:parent_id":890485971,
     "wof:placetype":"locality",

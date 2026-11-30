@@ -26,6 +26,12 @@
     "lbl:bbox":"37.92956,59.15839,37.96956,59.19839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8946940920782: \"c2dfc79c-d3af-4862-b084-27e0e3a46093\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":491007
+        "gn:id":491007,
+        "ovtr:id":"c2dfc79c-d3af-4862-b084-27e0e3a46093"
     },
     "wof:country":"RU",
     "wof:geomhash":"794aee9e60110a4d4c65acde7cd78a78",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1210043569,
-    "wof:lastmodified":1566625332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solmonskoye",
     "wof:parent_id":1108733241,
     "wof:placetype":"locality",

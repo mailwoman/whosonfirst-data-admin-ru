@@ -26,6 +26,12 @@
     "lbl:bbox":"36.46472,55.34583,36.50472,55.38583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783577677225: \"e0d1da3c-d9c1-4c6f-a470-22d6b4426162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":818616
+        "gn:id":818616,
+        "ovtr:id":"e0d1da3c-d9c1-4c6f-a470-22d6b4426162"
     },
     "wof:country":"RU",
     "wof:geomhash":"881602fe9ccf36db67dca3950694004f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209940061,
-    "wof:lastmodified":1566624492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semidvor'ye",
     "wof:parent_id":890487147,
     "wof:placetype":"locality",

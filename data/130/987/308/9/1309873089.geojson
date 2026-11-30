@@ -26,6 +26,12 @@
     "lbl:bbox":"35.41858,54.43637,35.45858,54.47637",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086964036975: \"323e381a-7c55-4c4c-8a72-608852f678b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":817156
+        "gn:id":817156,
+        "ovtr:id":"323e381a-7c55-4c4c-8a72-608852f678b3"
     },
     "wof:country":"RU",
     "wof:geomhash":"3108892e9a0b517e616967b7148fb7c2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309873089,
-    "wof:lastmodified":1566630277,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shmetovoye",
     "wof:parent_id":1108735109,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"54.4554,56.0121,54.4954,56.0521",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8709907782508: \"abdbd7a9-c482-48e8-a7ab-18e593e7b64d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":553135
+        "gn:id":553135,
+        "ovtr:id":"abdbd7a9-c482-48e8-a7ab-18e593e7b64d"
     },
     "wof:country":"RU",
     "wof:geomhash":"4ada81ad0bf7c86639484fe7a22c5a01",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276211283,
-    "wof:lastmodified":1566621180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kangulova",
     "wof:parent_id":1108734213,
     "wof:placetype":"locality",

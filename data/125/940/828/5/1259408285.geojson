@@ -26,6 +26,12 @@
     "lbl:bbox":"34.54443,57.48609,34.58443,57.52609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927788721596: \"58ff6f29-49c4-41eb-b244-f807edb7f3ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":453170
+        "gn:id":453170,
+        "ovtr:id":"58ff6f29-49c4-41eb-b244-f807edb7f3ea"
     },
     "wof:country":"RU",
     "wof:geomhash":"035ee4f18e3945b83aa903e8f83bc84c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259408285,
-    "wof:lastmodified":1566633744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelenogorskiy",
     "wof:parent_id":1108737769,
     "wof:placetype":"locality",

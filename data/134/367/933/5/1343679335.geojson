@@ -26,6 +26,12 @@
     "lbl:bbox":"33.95411,56.46857,33.99411,56.50857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553700777171: \"cb359f37-dd15-42de-b47b-af159dde7548\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":551305
+        "gn:id":551305,
+        "ovtr:id":"cb359f37-dd15-42de-b47b-af159dde7548"
     },
     "wof:country":"RU",
     "wof:geomhash":"77f88811de956666c652dd35d4b1981c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343679335,
-    "wof:lastmodified":1566617738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kazitsino",
     "wof:parent_id":890485455,
     "wof:placetype":"locality",

@@ -17,6 +17,12 @@
     "lbl:bbox":"32.54906,60.11669,32.58906,60.15669",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580620010145: \"0340318e-daa1-4879-bba8-dfdf3413eedd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":10.0,
@@ -170,6 +176,7 @@
     "wof:concordances":{
         "gn:id":485313,
         "gp:id":2092968,
+        "ovtr:id":"0340318e-daa1-4879-bba8-dfdf3413eedd",
         "qs_pg:id":275022,
         "wd:id":"Q15320"
     },
@@ -187,7 +194,7 @@
         }
     ],
     "wof:id":890482249,
-    "wof:lastmodified":1690859880,
+    "wof:lastmodified":1796066469,
     "wof:name":"Syas'stroy",
     "wof:parent_id":1108735431,
     "wof:placetype":"locality",

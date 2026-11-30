@@ -26,6 +26,12 @@
     "lbl:bbox":"30.66917,58.64052,30.70917,58.68052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366317567755: \"da11c5c3-d373-46b9-9e7e-b9e7f5abd656\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483531
+        "gn:id":483531,
+        "ovtr:id":"da11c5c3-d373-46b9-9e7e-b9e7f5abd656"
     },
     "wof:country":"RU",
     "wof:geomhash":"5c3ae895db3ce29378b616e5ab4a22aa",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310032479,
-    "wof:lastmodified":1566628570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Terebennik",
     "wof:parent_id":1108732907,
     "wof:placetype":"locality",

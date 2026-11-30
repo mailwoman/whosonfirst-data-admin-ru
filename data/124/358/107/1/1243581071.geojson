@@ -26,6 +26,12 @@
     "lbl:bbox":"33.17606,54.57802,33.21606,54.61802",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011157408094: \"80bf18b0-6c31-4c2d-8ac3-7cbb3eb683a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":812787
+        "gn:id":812787,
+        "ovtr:id":"80bf18b0-6c31-4c2d-8ac3-7cbb3eb683a6"
     },
     "wof:country":"RU",
     "wof:geomhash":"7e18e4ade54a4c4cf952047e13a84b0e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243581071,
-    "wof:lastmodified":1566632349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khodyk'no",
     "wof:parent_id":1108733477,
     "wof:placetype":"locality",

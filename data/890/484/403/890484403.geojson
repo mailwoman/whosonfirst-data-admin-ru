@@ -14,6 +14,12 @@
     "lbl:bbox":"37.490719,56.146725,37.530719,56.186725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991244633935: \"2b17536c-91c2-4543-9599-41bc3f044fc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,6 +44,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":55874688,
+        "ovtr:id":"2b17536c-91c2-4543-9599-41bc3f044fc8",
         "qs_pg:id":1113335
     },
     "wof:country":"RU",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890484403,
-    "wof:lastmodified":1566630717,
+    "wof:lastmodified":1796066469,
     "wof:name":"4-Y Uchastok",
     "wof:parent_id":890485971,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"39.71722,55.3412,39.75722,55.3812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008780605814: \"40700883-7136-4e34-a7dc-a90ffd1b51b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467096
+        "gn:id":467096,
+        "ovtr:id":"40700883-7136-4e34-a7dc-a90ffd1b51b1"
     },
     "wof:country":"RU",
     "wof:geomhash":"59c8a87c1dee1fd0d7184c0df5834705",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310130917,
-    "wof:lastmodified":1566627667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yershovskaya",
     "wof:parent_id":1108736531,
     "wof:placetype":"locality",

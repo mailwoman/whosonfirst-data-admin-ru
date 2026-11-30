@@ -26,6 +26,12 @@
     "lbl:bbox":"37.07745,52.35148,37.11745,52.39148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875565946032: \"5f945b08-32cb-48f9-bdfd-96ec1e6047d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":518905
+        "gn:id":518905,
+        "ovtr:id":"5f945b08-32cb-48f9-bdfd-96ec1e6047d8"
     },
     "wof:country":"RU",
     "wof:geomhash":"e069f5c7e3afff3d5529f9bed34e2254",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344083767,
-    "wof:lastmodified":1566616549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novofedorovka",
     "wof:parent_id":1108734545,
     "wof:placetype":"locality",

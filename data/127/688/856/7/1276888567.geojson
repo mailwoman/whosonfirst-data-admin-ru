@@ -25,6 +25,12 @@
     "lbl:bbox":"43.39127,54.61292,43.43127,54.65292",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306898612116: \"352f7729-f8e2-4c10-984d-19344b3ee21b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6544979
+        "gn:id":6544979,
+        "ovtr:id":"352f7729-f8e2-4c10-984d-19344b3ee21b"
     },
     "wof:country":"RU",
     "wof:geomhash":"79f66f4d27c3298539ae594d2fb3032a",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1276888567,
-    "wof:lastmodified":1566621142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staroye Avkimanovo",
     "wof:parent_id":1108736975,
     "wof:placetype":"locality",

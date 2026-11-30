@@ -26,6 +26,12 @@
     "lbl:bbox":"39.6012,59.8658,39.6412,59.9058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829197903973: \"ae63132a-b653-457a-8830-b657c40c0938\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7495452
+        "gn:id":7495452,
+        "ovtr:id":"ae63132a-b653-457a-8830-b657c40c0938"
     },
     "wof:country":"RU",
     "wof:geomhash":"57d0edf4779722c0b215ab033f8f0491",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226068561,
-    "wof:lastmodified":1566636486,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akanikha",
     "wof:parent_id":1108737247,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.14699,57.35911,41.18699,57.39911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994271839062: \"39702649-5bf1-42fe-a300-0676ac4dba14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573545
+        "gn:id":573545,
+        "ovtr:id":"39702649-5bf1-42fe-a300-0676ac4dba14"
     },
     "wof:country":"RU",
     "wof:geomhash":"2527841e3024fe8ff8dea3a502257d31",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1276511109,
-    "wof:lastmodified":1566621421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kunestino",
     "wof:parent_id":1108735993,
     "wof:placetype":"locality",

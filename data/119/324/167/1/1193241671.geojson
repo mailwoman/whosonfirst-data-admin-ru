@@ -26,6 +26,12 @@
     "lbl:bbox":"46.79582,43.88025,46.83582,43.92025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8343434820715: \"aa471064-df39-441b-a1f9-730c0d021bea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":797224
+        "gn:id":797224,
+        "ovtr:id":"aa471064-df39-441b-a1f9-730c0d021bea"
     },
     "wof:country":"RU",
     "wof:geomhash":"7b5de43265fb2d4cd256a1d1ef0f0028",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193241671,
-    "wof:lastmodified":1566625483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maloye Kozyrevskoye",
     "wof:parent_id":1108734475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.0108,58.1352,37.0508,58.1752",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328490353000: \"fd69a404-bdc1-409b-a194-cf43139de4cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7591063
+        "gn:id":7591063,
+        "ovtr:id":"fd69a404-bdc1-409b-a194-cf43139de4cc"
     },
     "wof:country":"RU",
     "wof:geomhash":"023f0c70e1088f2855aad4982ebb79b6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259915065,
-    "wof:lastmodified":1566633349,
+    "wof:lastmodified":1796066469,
     "wof:name":"Strubishche",
     "wof:parent_id":1108734719,
     "wof:placetype":"locality",

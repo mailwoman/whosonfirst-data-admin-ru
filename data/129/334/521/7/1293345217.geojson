@@ -26,6 +26,12 @@
     "lbl:bbox":"36.76215,55.15466,36.80215,55.19466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553905912588: \"f6fbc7c0-0e1c-4bd2-ae57-669b07dc9678\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816640
+        "gn:id":816640,
+        "ovtr:id":"f6fbc7c0-0e1c-4bd2-ae57-669b07dc9678"
     },
     "wof:country":"RU",
     "wof:geomhash":"61b2725061fbc6a627e8cd961f4bb62f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293345217,
-    "wof:lastmodified":1566620323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taydashevo",
     "wof:parent_id":1108738169,
     "wof:placetype":"locality",

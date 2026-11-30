@@ -26,6 +26,12 @@
     "lbl:bbox":"36.36865,57.36878,36.40865,57.40878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472595651014: \"8ff34857-997b-4383-9483-fbe75fdb24d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":467130
+        "gn:id":467130,
+        "ovtr:id":"8ff34857-997b-4383-9483-fbe75fdb24d0"
     },
     "wof:country":"RU",
     "wof:geomhash":"43957de6a0ba039db8ce8c44e75eaaea",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226663419,
-    "wof:lastmodified":1566635393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yerishkha",
     "wof:parent_id":1108736273,
     "wof:placetype":"locality",

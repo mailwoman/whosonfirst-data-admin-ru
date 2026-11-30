@@ -26,6 +26,12 @@
     "lbl:bbox":"83.081,52.8602,83.121,52.9002",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342917527382: \"77857b3f-25cf-4275-82ed-1dfb8d4458e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7891793
+        "gn:id":7891793,
+        "ovtr:id":"77857b3f-25cf-4275-82ed-1dfb8d4458e5"
     },
     "wof:country":"RU",
     "wof:geomhash":"2a15017d7d0d324986b31d16c0e4cae4",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1310005297,
-    "wof:lastmodified":1566628020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pereyaslavka",
     "wof:parent_id":1108737067,
     "wof:placetype":"locality",

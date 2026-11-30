@@ -26,6 +26,12 @@
     "lbl:bbox":"27.99795,57.63371,28.03795,57.67371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266484106524: \"bbd37b72-e568-4fc7-a34c-1878f312661f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7093332
+        "gn:id":7093332,
+        "ovtr:id":"bbd37b72-e568-4fc7-a34c-1878f312661f"
     },
     "wof:country":"RU",
     "wof:geomhash":"56d2cdf5a01beef4639861d6ccf48034",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277009593,
-    "wof:lastmodified":1566621057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bobroviki",
     "wof:parent_id":1108735753,
     "wof:placetype":"locality",

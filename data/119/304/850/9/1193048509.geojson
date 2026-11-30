@@ -26,6 +26,12 @@
     "lbl:bbox":"35.52496,55.63037,35.56496,55.67037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050147272009: \"415c732b-3b13-4518-8b8e-d44688c0fa81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":562087
+        "gn:id":562087,
+        "ovtr:id":"415c732b-3b13-4518-8b8e-d44688c0fa81"
     },
     "wof:country":"RU",
     "wof:geomhash":"3814611227fa2e7ec82d665bd11f3c0c",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193048509,
-    "wof:lastmodified":1566625636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galyshkino",
     "wof:parent_id":1108735221,
     "wof:placetype":"locality",

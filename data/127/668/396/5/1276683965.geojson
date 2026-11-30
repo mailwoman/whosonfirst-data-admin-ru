@@ -26,6 +26,12 @@
     "lbl:bbox":"39.59115,50.33633,39.63115,50.37633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8839933403659: \"8e3453f1-357e-4489-a548-8f7c29683816\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":486818
+        "gn:id":486818,
+        "ovtr:id":"8e3453f1-357e-4489-a548-8f7c29683816"
     },
     "wof:country":"RU",
     "wof:geomhash":"41e1258563b2de4e47dcfb687a63a555",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276683965,
-    "wof:lastmodified":1566621729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sud'yevka-Nikolayevka",
     "wof:parent_id":1108735903,
     "wof:placetype":"locality",

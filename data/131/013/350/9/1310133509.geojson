@@ -26,6 +26,12 @@
     "lbl:bbox":"29.26471,58.17274,29.30471,58.21274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357370782130: \"e38e515e-dc2a-4ce8-b6ce-731b1152a2ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":553857
+        "gn:id":553857,
+        "ovtr:id":"e38e515e-dc2a-4ce8-b6ce-731b1152a2ad"
     },
     "wof:country":"RU",
     "wof:geomhash":"abc6148c3719988cb9d8a546cc866e5f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310133509,
-    "wof:lastmodified":1566627694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kamarino",
     "wof:parent_id":1108735447,
     "wof:placetype":"locality",

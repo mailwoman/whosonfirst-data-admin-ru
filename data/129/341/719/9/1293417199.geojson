@@ -26,6 +26,12 @@
     "lbl:bbox":"43.45399,53.51093,43.49399,53.55093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979167185990: \"641e338f-cf4a-49b8-8a2e-f4cab9c5fefd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822341
+        "gn:id":822341,
+        "ovtr:id":"641e338f-cf4a-49b8-8a2e-f4cab9c5fefd"
     },
     "wof:country":"RU",
     "wof:geomhash":"41543331eec4ba456b1012dc03d566df",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293417199,
-    "wof:lastmodified":1566619313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novaya Mikhaylovka",
     "wof:parent_id":1108735393,
     "wof:placetype":"locality",

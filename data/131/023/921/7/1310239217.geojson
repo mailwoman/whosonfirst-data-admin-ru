@@ -26,6 +26,12 @@
     "lbl:bbox":"95.34194,56.73194,95.38194,56.77194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271860119938: \"473a1119-ddd2-420a-87d9-332c27c6cde1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1497464
+        "gn:id":1497464,
+        "ovtr:id":"473a1119-ddd2-420a-87d9-332c27c6cde1"
     },
     "wof:country":"RU",
     "wof:geomhash":"8893960bb1691cda36b16e947746e3d6",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310239217,
-    "wof:lastmodified":1566627568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nizhniy Tonay",
     "wof:parent_id":1108733437,
     "wof:placetype":"locality",

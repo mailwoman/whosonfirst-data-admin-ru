@@ -28,6 +28,13 @@
     "lbl:bbox":"38.9396,46.0649,38.9796,46.1049",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 553152: \"Kanevskaya\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/553152"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":9.0,
@@ -118,7 +125,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":502542,
+        "gn:id":553152,
         "gp:id":2121182,
         "qs_pg:id":369589,
         "wd:id":"Q1002706",
@@ -152,7 +159,7 @@
         }
     ],
     "wof:id":890481565,
-    "wof:lastmodified":1706240641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanevskaya",
     "wof:parent_id":1108733111,
     "wof:placetype":"locality",

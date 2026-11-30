@@ -26,6 +26,12 @@
     "lbl:bbox":"47.36368,52.90581,47.40368,52.94581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806377484346: \"2e0f5d64-dcb4-426d-8e6c-c52235952b09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6701774
+        "gn:id":6701774,
+        "ovtr:id":"2e0f5d64-dcb4-426d-8e6c-c52235952b09"
     },
     "wof:country":"RU",
     "wof:geomhash":"76f1a41d8900c6028b21a61c905b4b56",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276362395,
-    "wof:lastmodified":1566622952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Russkiye Zimnitsy",
     "wof:parent_id":1108735375,
     "wof:placetype":"locality",

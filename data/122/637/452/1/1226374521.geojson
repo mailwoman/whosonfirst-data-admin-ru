@@ -26,6 +26,12 @@
     "lbl:bbox":"37.67958,54.91281,37.71958,54.95281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515293202235: \"aaf5d553-d2fa-4ced-ac9d-45b6ecfbe94e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":489930
+        "gn:id":489930,
+        "ovtr:id":"aaf5d553-d2fa-4ced-ac9d-45b6ecfbe94e"
     },
     "wof:country":"RU",
     "wof:geomhash":"379869f894c81197b639d936a7767a51",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226374521,
-    "wof:lastmodified":1566636384,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soymanovo",
     "wof:parent_id":890481785,
     "wof:placetype":"locality",

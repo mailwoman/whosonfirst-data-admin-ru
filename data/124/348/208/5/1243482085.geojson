@@ -26,6 +26,12 @@
     "lbl:bbox":"33.33757,56.28836,33.37757,56.32836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796661907415: \"eb79c98a-821e-40d5-bf4e-d0a98facc940\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821879
+        "gn:id":821879,
+        "ovtr:id":"eb79c98a-821e-40d5-bf4e-d0a98facc940"
     },
     "wof:country":"RU",
     "wof:geomhash":"4062a646e7dfcee11f1f75c7abb7ae06",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243482085,
-    "wof:lastmodified":1566632013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semernya",
     "wof:parent_id":1108735661,
     "wof:placetype":"locality",

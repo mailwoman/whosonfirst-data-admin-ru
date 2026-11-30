@@ -26,6 +26,12 @@
     "lbl:bbox":"117.67894,62.32877,117.71894,62.36877",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8938386908822: \"0f056470-3c72-4823-9fc4-f1b7ed31552f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2020974
+        "gn:id":2020974,
+        "ovtr:id":"0f056470-3c72-4823-9fc4-f1b7ed31552f"
     },
     "wof:country":"RU",
     "wof:geomhash":"a1c211f46780a195c1af9bbaaec0aa19",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1360116835,
-    "wof:lastmodified":1566629543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyundyaye",
     "wof:parent_id":1108736839,
     "wof:placetype":"locality",

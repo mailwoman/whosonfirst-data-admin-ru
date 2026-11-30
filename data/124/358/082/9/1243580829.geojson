@@ -26,6 +26,12 @@
     "lbl:bbox":"42.12699,52.29825,42.16699,52.33825",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583799316949: \"81607788-becb-4584-901e-47399fd09e03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":546435
+        "gn:id":546435,
+        "ovtr:id":"81607788-becb-4584-901e-47399fd09e03"
     },
     "wof:country":"RU",
     "wof:geomhash":"895379949e7263fe0f1be06683502775",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243580829,
-    "wof:lastmodified":1566632316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolinovka",
     "wof:parent_id":1108736347,
     "wof:placetype":"locality",

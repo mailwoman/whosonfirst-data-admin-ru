@@ -26,6 +26,12 @@
     "lbl:bbox":"39.4344,46.6514,39.4744,46.6914",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325062433266: \"5e37da91-758c-420d-bf09-edb31847a026\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7434479
+        "gn:id":7434479,
+        "ovtr:id":"5e37da91-758c-420d-bf09-edb31847a026"
     },
     "wof:country":"RU",
     "wof:geomhash":"dd53fa242887d2efa27b26d0df01f96f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193070461,
-    "wof:lastmodified":1566625405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Blagopoluchenskiy",
     "wof:parent_id":1108734841,
     "wof:placetype":"locality",

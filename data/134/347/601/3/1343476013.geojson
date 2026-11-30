@@ -26,6 +26,12 @@
     "lbl:bbox":"33.94017,57.44407,33.98017,57.48407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404605164481: \"321ded2c-6021-4257-9cd2-715d158c01b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":453444
+        "gn:id":453444,
+        "ovtr:id":"321ded2c-6021-4257-9cd2-715d158c01b4"
     },
     "wof:country":"RU",
     "wof:geomhash":"4d68a3ef5a1cc60594d1f0bc8de844d6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343476013,
-    "wof:lastmodified":1566617203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zentsevo",
     "wof:parent_id":1108733531,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.39934,58.81958,41.43934,58.85958",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687717523653: \"ef9795a9-50ab-43c6-b641-8997c1103109\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609658
+        "gn:id":6609658,
+        "ovtr:id":"ef9795a9-50ab-43c6-b641-8997c1103109"
     },
     "wof:country":"RU",
     "wof:geomhash":"8dbfbb36c88fa7a608cfc58e68491de4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209858565,
-    "wof:lastmodified":1566623979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuretskiye",
     "wof:parent_id":1108733127,
     "wof:placetype":"locality",

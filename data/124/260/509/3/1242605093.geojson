@@ -26,6 +26,12 @@
     "lbl:bbox":"36.51687,54.15293,36.55687,54.19293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404941263748: \"b3c0bbf8-08d6-4780-aafb-39e595635fd9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":561134
+        "gn:id":561134,
+        "ovtr:id":"b3c0bbf8-08d6-4780-aafb-39e595635fd9"
     },
     "wof:country":"RU",
     "wof:geomhash":"95e6f4c735999876e3e1f7b0bc64617c",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1242605093,
-    "wof:lastmodified":1566631833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glubovskiy",
     "wof:parent_id":1108736859,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"30.50752,58.0651,30.54752,58.1051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016075928468: \"b31247f8-c3c1-4624-9576-e3da8ad29165\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465377
+        "gn:id":465377,
+        "ovtr:id":"b31247f8-c3c1-4624-9576-e3da8ad29165"
     },
     "wof:country":"RU",
     "wof:geomhash":"c11f55620f4f91c322283fc2507ac21c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243099119,
-    "wof:lastmodified":1566631234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zakhon'ye",
     "wof:parent_id":1108736589,
     "wof:placetype":"locality",

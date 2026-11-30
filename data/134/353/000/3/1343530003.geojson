@@ -26,6 +26,12 @@
     "lbl:bbox":"43.08639,43.86111,43.12639,43.90111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399119275440: \"97fda7f8-56b8-4f1e-b338-4d74a18afa15\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":495729
+        "gn:id":495729,
+        "ovtr:id":"97fda7f8-56b8-4f1e-b338-4d74a18afa15"
     },
     "wof:country":"RU",
     "wof:geomhash":"ced967d57e48d096ea164c9f5784d17c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343530003,
-    "wof:lastmodified":1566615967,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shardakovo",
     "wof:parent_id":1108738313,
     "wof:placetype":"locality",

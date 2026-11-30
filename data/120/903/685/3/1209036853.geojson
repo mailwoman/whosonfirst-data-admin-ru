@@ -26,6 +26,12 @@
     "lbl:bbox":"38.95,52.7665,38.99,52.8065",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472007961953: \"621ded54-a946-408e-a27c-9f1a516f606b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":471013
+        "gn:id":471013,
+        "ovtr:id":"621ded54-a946-408e-a27c-9f1a516f606b"
     },
     "wof:country":"RU",
     "wof:geomhash":"ceeb9c43bb9b39d13a512b6e7a1b2abf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209036853,
-    "wof:lastmodified":1566624323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Donskoye Vtoroye",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

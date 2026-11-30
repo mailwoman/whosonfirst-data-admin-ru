@@ -26,6 +26,12 @@
     "lbl:bbox":"32.51663,52.90134,32.55663,52.94134",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821870603911: \"0a32eda8-a3dd-4d02-a709-cdaae0eae3b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819378
+        "gn:id":819378,
+        "ovtr:id":"0a32eda8-a3dd-4d02-a709-cdaae0eae3b0"
     },
     "wof:country":"RU",
     "wof:geomhash":"8080ca5c1d757dc7dbf64641db6027be",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310093809,
-    "wof:lastmodified":1566628032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnitskiy",
     "wof:parent_id":1108737177,
     "wof:placetype":"locality",

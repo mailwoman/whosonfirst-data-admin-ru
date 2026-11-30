@@ -26,6 +26,12 @@
     "lbl:bbox":"43.08333,44.4825,43.12333,44.5225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002462895664: \"ac39b312-e2f6-4f0f-8181-ea3b0f43e294\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":567861
+        "gn:id":567861,
+        "ovtr:id":"ac39b312-e2f6-4f0f-8181-ea3b0f43e294"
     },
     "wof:country":"RU",
     "wof:geomhash":"5349c760c999cd2d16a7c0ee31619ff4",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293801225,
-    "wof:lastmodified":1566620664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Urochische Krasnyy Chongarets",
     "wof:parent_id":1108732691,
     "wof:placetype":"locality",

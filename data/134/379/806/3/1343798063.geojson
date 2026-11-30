@@ -26,6 +26,12 @@
     "lbl:bbox":"53.61116,51.57859,53.65116,51.61859",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892066167917: \"2db73c48-f8fc-4368-81d9-81bdab1ad75b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":502697
+        "gn:id":502697,
+        "ovtr:id":"2db73c48-f8fc-4368-81d9-81bdab1ad75b"
     },
     "wof:country":"RU",
     "wof:geomhash":"b916c0efe5abf1fe5bfe97f81bdddd55",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1343798063,
-    "wof:lastmodified":1566616800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rassypnaya",
     "wof:parent_id":1108733987,
     "wof:placetype":"locality",

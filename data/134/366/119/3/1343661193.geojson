@@ -26,6 +26,12 @@
     "lbl:bbox":"84.2546,52.3095,84.2946,52.3495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8426586809183: \"3f600e4c-0eb9-4eee-b540-3fd4eafc5187\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1487556
+        "gn:id":1487556,
+        "ovtr:id":"3f600e4c-0eb9-4eee-b540-3fd4eafc5187"
     },
     "wof:country":"RU",
     "wof:geomhash":"53dbf7e5a0346d74b86e0b67d69567e6",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1343661193,
-    "wof:lastmodified":1566617442,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Ozernoye",
     "wof:parent_id":1108733159,
     "wof:placetype":"locality",

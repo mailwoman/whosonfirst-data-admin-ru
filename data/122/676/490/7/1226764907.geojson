@@ -26,6 +26,12 @@
     "lbl:bbox":"35.74946,56.51654,35.78946,56.55654",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8023351384780: \"4fd3ea2f-84aa-4a67-a0cf-b6f145416c74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6659084
+        "gn:id":6659084,
+        "ovtr:id":"4fd3ea2f-84aa-4a67-a0cf-b6f145416c74"
     },
     "wof:country":"RU",
     "wof:geomhash":"84be226874b53e18e49ab0ca31b72ac0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226764907,
-    "wof:lastmodified":1566635932,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yemel'yantsevo",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

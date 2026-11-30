@@ -26,6 +26,12 @@
     "lbl:bbox":"48.07801,54.78506,48.11801,54.82506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8613937377458: \"95ea6846-6909-433b-972c-b11521081f23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":495461
+        "gn:id":495461,
+        "ovtr:id":"95ea6846-6909-433b-972c-b11521081f23"
     },
     "wof:country":"RU",
     "wof:geomhash":"5b5bcef7208299af23d71f1a08a93e3f",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226784607,
-    "wof:lastmodified":1566636067,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaymurzino",
     "wof:parent_id":890487943,
     "wof:placetype":"locality",

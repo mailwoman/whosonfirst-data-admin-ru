@@ -26,6 +26,12 @@
     "lbl:bbox":"38.49663,54.35445,38.53663,54.39445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981266361006: \"943e93eb-4dda-438b-ab3c-a9a7741d344e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":577974
+        "gn:id":577974,
+        "ovtr:id":"943e93eb-4dda-438b-ab3c-a9a7741d344e"
     },
     "wof:country":"RU",
     "wof:geomhash":"6eb5a35f6c8355e405b75af1cedae5a7",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276148033,
-    "wof:lastmodified":1566621981,
+    "wof:lastmodified":1796066469,
     "wof:name":"Belogorodskiy",
     "wof:parent_id":1108737325,
     "wof:placetype":"locality",

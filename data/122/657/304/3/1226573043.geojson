@@ -26,6 +26,12 @@
     "lbl:bbox":"35.85264,56.48781,35.89264,56.52781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8569703880521: \"f618dc67-38ae-4203-899c-181c2c107e5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":573341
+        "gn:id":573341,
+        "ovtr:id":"f618dc67-38ae-4203-899c-181c2c107e5c"
     },
     "wof:country":"RU",
     "wof:geomhash":"5f0531a38d606cc937e194535a90af6c",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226573043,
-    "wof:lastmodified":1566635476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shiye Selishi",
     "wof:parent_id":890485217,
     "wof:placetype":"locality",

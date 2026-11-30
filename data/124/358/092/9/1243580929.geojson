@@ -26,6 +26,12 @@
     "lbl:bbox":"34.81331,55.24869,34.85331,55.28869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874141302673: \"289176e2-4514-45f5-aa51-65a8c6d6aafd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7455031
+        "gn:id":7455031,
+        "ovtr:id":"289176e2-4514-45f5-aa51-65a8c6d6aafd"
     },
     "wof:country":"RU",
     "wof:geomhash":"bce518f44ab057f27affcbce43b9bbab",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243580929,
-    "wof:lastmodified":1566632368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sergeyenki",
     "wof:parent_id":890484359,
     "wof:placetype":"locality",

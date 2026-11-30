@@ -15,6 +15,12 @@
     "lbl:longitude":39.850597,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528784427695: \"4bb816c7-6488-4aed-834f-e65de96b8f7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.536294,
     "mps:longitude":39.850597,
     "mz:hierarchy_label":1,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gp:id":2121666
+        "gp:id":2121666,
+        "ovtr:id":"4bb816c7-6488-4aed-834f-e65de96b8f7c"
     },
     "wof:country":"RU",
     "wof:geomhash":"ff98c075fbac2f62fae83847f15e90a9",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":102005529,
-    "wof:lastmodified":1566615634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krasnyy Liman",
     "wof:parent_id":1108735757,
     "wof:placetype":"locality",

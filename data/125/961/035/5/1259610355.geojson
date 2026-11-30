@@ -26,6 +26,12 @@
     "lbl:bbox":"38.33386,47.36408,38.37386,47.40408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549657515265: \"43e438f2-c751-4a3d-aa51-6b1c477ac1d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":479112
+        "gn:id":479112,
+        "ovtr:id":"43e438f2-c751-4a3d-aa51-6b1c477ac1d2"
     },
     "wof:country":"RU",
     "wof:geomhash":"7350ebef28639bf6a4182f2411e6813c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259610355,
-    "wof:lastmodified":1566634083,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ul'yanovskiy",
     "wof:parent_id":890484449,
     "wof:placetype":"locality",

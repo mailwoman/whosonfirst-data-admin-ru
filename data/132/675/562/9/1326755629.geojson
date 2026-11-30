@@ -26,6 +26,12 @@
     "lbl:bbox":"35.04583,55.30556,35.08583,55.34556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8217971480948: \"9fd470ba-5df9-42dd-9eb6-4788e46ecf1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":811873
+        "gn:id":811873,
+        "ovtr:id":"9fd470ba-5df9-42dd-9eb6-4788e46ecf1e"
     },
     "wof:country":"RU",
     "wof:geomhash":"1d436d7c840ed981e5e0d7ea00ee1138",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326755629,
-    "wof:lastmodified":1566613179,
+    "wof:lastmodified":1796066469,
     "wof:name":"Klushenka",
     "wof:parent_id":890483073,
     "wof:placetype":"locality",

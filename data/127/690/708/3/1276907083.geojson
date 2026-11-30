@@ -26,6 +26,12 @@
     "lbl:bbox":"53.3864,52.3007,53.4264,52.3407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048380521029: \"8f54d644-b7df-4805-8033-71b08cbaf3b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":523705
+        "gn:id":523705,
+        "ovtr:id":"8f54d644-b7df-4805-8033-71b08cbaf3b7"
     },
     "wof:country":"RU",
     "wof:geomhash":"5bb1217f7ad2788833d3329932fc2302",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276907083,
-    "wof:lastmodified":1566622652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nadezhdinka",
     "wof:parent_id":1108736713,
     "wof:placetype":"locality",

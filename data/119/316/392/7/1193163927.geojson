@@ -26,6 +26,12 @@
     "lbl:bbox":"43.74817,54.54211,43.78817,54.58211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961475551881: \"5da8363c-8719-4e28-abe1-0bdb57f936c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6657542
+        "gn:id":6657542,
+        "ovtr:id":"5da8363c-8719-4e28-abe1-0bdb57f936c3"
     },
     "wof:country":"RU",
     "wof:geomhash":"d5b8a38e4382eb4f3bea4be7b61eb5ca",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193163927,
-    "wof:lastmodified":1566625867,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staryy Teshtelim",
     "wof:parent_id":1108733475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.90755,52.22712,41.94755,52.26712",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045668841609: \"3504c02a-7477-4f7f-9abb-db9a81b9a4be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6759443
+        "gn:id":6759443,
+        "ovtr:id":"3504c02a-7477-4f7f-9abb-db9a81b9a4be"
     },
     "wof:country":"RU",
     "wof:geomhash":"ef962aba2934ad2127960e3c59c3506e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259810673,
-    "wof:lastmodified":1566634537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhemchuzhnyy",
     "wof:parent_id":1108736347,
     "wof:placetype":"locality",

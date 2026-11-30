@@ -26,6 +26,12 @@
     "lbl:bbox":"37.14818,54.62024,37.18818,54.66024",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554603055978: \"4f150a17-6b85-480d-9541-99af8ba7a99d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":481337
+        "gn:id":481337,
+        "ovtr:id":"4f150a17-6b85-480d-9541-99af8ba7a99d"
     },
     "wof:country":"RU",
     "wof:geomhash":"81692f8cf7aa4447f53b7997bbc4e6e9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326697437,
-    "wof:lastmodified":1566613358,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trubetskoye",
     "wof:parent_id":890478527,
     "wof:placetype":"locality",

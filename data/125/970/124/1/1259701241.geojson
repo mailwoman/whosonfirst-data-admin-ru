@@ -26,6 +26,12 @@
     "lbl:bbox":"34.38701,57.09611,34.42701,57.13611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431994751334: \"c2413e6f-293f-4eed-aa31-e6350d15862a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":483933
+        "gn:id":483933,
+        "ovtr:id":"c2413e6f-293f-4eed-aa31-e6350d15862a"
     },
     "wof:country":"RU",
     "wof:geomhash":"6d16ac6b26fe1bf1a6dba3fed2783fb7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259701241,
-    "wof:lastmodified":1566633668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tavruyevo",
     "wof:parent_id":1108734853,
     "wof:placetype":"locality",

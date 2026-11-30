@@ -26,6 +26,12 @@
     "lbl:bbox":"53.12805,56.98405,53.16805,57.02405",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8579844261066: \"920f97d6-3273-4f6f-b9eb-6f9861696177\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6683491
+        "gn:id":6683491,
+        "ovtr:id":"920f97d6-3273-4f6f-b9eb-6f9861696177"
     },
     "wof:country":"RU",
     "wof:geomhash":"99ba96e668e53fcccb98b2136fd9fc63",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360212207,
-    "wof:lastmodified":1566629669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Staraya Vozhoyka",
     "wof:parent_id":1108734073,
     "wof:placetype":"locality",

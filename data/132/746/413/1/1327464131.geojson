@@ -26,6 +26,12 @@
     "lbl:bbox":"32.8973,55.0211,32.9373,55.0611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317992137085: \"b98d0a9d-af5f-4484-b076-baba81ae7e72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7076078
+        "gn:id":7076078,
+        "ovtr:id":"b98d0a9d-af5f-4484-b076-baba81ae7e72"
     },
     "wof:country":"RU",
     "wof:geomhash":"55e8fd7dbe4310f96cc958a418b1c040",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327464131,
-    "wof:lastmodified":1566613834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khotenov",
     "wof:parent_id":1108734097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"40.62725,55.89504,40.66725,55.93504",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681832773645: \"9e16fd77-05ba-4a60-8a04-9130ba478c21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":580297
+        "gn:id":580297,
+        "ovtr:id":"9e16fd77-05ba-4a60-8a04-9130ba478c21"
     },
     "wof:country":"RU",
     "wof:geomhash":"e105899ebd3ebaa72775a5067a647ae4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343975379,
-    "wof:lastmodified":1566616273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avdot'ina",
     "wof:parent_id":890480539,
     "wof:placetype":"locality",

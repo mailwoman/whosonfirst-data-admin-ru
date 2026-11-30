@@ -26,6 +26,12 @@
     "lbl:bbox":"55.2907,54.3801,55.3307,54.4201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891810211801: \"e47fb523-cb77-44a9-a85e-0d7193f6af30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7585086
+        "gn:id":7585086,
+        "ovtr:id":"e47fb523-cb77-44a9-a85e-0d7193f6af30"
     },
     "wof:country":"RU",
     "wof:geomhash":"4caaca79dad4f82b8da278d539fac7cb",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343381003,
-    "wof:lastmodified":1566615747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novyye Yabalakty",
     "wof:parent_id":1108733275,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"45.83556,56.68828,45.87556,56.72828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437936872058: \"28fb5dc6-7cc5-40c9-aac1-b748ff1a2d8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":478184
+        "gn:id":478184,
+        "ovtr:id":"28fb5dc6-7cc5-40c9-aac1-b748ff1a2d8f"
     },
     "wof:country":"RU",
     "wof:geomhash":"f0b58a6e7d25bdfa5818c811b974a6ef",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326556853,
-    "wof:lastmodified":1566614343,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uspenskoye",
     "wof:parent_id":1108737705,
     "wof:placetype":"locality",

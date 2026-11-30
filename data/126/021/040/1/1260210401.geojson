@@ -26,6 +26,12 @@
     "lbl:bbox":"43.71009,56.8787,43.75009,56.9187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069068559742: \"ab8489cd-69b5-4189-9f31-86f25713e683\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608886
+        "gn:id":6608886,
+        "ovtr:id":"ab8489cd-69b5-4189-9f31-86f25713e683"
     },
     "wof:country":"RU",
     "wof:geomhash":"d48113206d033ab555e959e382b67649",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260210401,
-    "wof:lastmodified":1566626661,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sysuykovo",
     "wof:parent_id":1108733691,
     "wof:placetype":"locality",

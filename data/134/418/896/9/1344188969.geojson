@@ -26,6 +26,12 @@
     "lbl:bbox":"64.98261,58.31346,65.02261,58.35346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888029872152: \"64e39827-8b65-4f9a-9f22-032d7f1f0d1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1489352
+        "gn:id":1489352,
+        "ovtr:id":"64e39827-8b65-4f9a-9f22-032d7f1f0d1e"
     },
     "wof:country":"RU",
     "wof:geomhash":"57155ff16074cad7cb5402dd03d2ea0e",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1344188969,
-    "wof:lastmodified":1566618007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tormoli Pervyye",
     "wof:parent_id":1108736957,
     "wof:placetype":"locality",

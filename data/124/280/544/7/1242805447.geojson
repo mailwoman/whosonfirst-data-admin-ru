@@ -26,6 +26,12 @@
     "lbl:bbox":"30.95272,54.84941,30.99272,54.88941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021392277281: \"cbb9b334-501a-4b76-878a-501ec027fb97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":465187
+        "gn:id":465187,
+        "ovtr:id":"cbb9b334-501a-4b76-878a-501ec027fb97"
     },
     "wof:country":"RU",
     "wof:geomhash":"ea5fb312537990c8b62cd8bc888f258e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242805447,
-    "wof:lastmodified":1566631488,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zalozh'ye",
     "wof:parent_id":1108736327,
     "wof:placetype":"locality",

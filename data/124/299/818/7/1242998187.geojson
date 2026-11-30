@@ -26,6 +26,12 @@
     "lbl:bbox":"29.48,55.88,29.52,55.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597940573328: \"71259ccf-d8f2-4921-9238-14048ae4bc8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":494616
+        "gn:id":494616,
+        "ovtr:id":"71259ccf-d8f2-4921-9238-14048ae4bc8b"
     },
     "wof:country":"RU",
     "wof:geomhash":"5a9c77108c43f187b4d2278f777fef1f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242998187,
-    "wof:lastmodified":1566632830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheykino",
     "wof:parent_id":1108735357,
     "wof:placetype":"locality",

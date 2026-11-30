@@ -26,6 +26,12 @@
     "lbl:bbox":"34.94855,57.62957,34.98855,57.66957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048073436407: \"5ba7bb06-5e98-4b2d-9768-a888f59ed6f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":561252
+        "gn:id":561252,
+        "ovtr:id":"5ba7bb06-5e98-4b2d-9768-a888f59ed6f5"
     },
     "wof:country":"RU",
     "wof:geomhash":"37c0464290a11d8ac37c8780411b51c6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243294231,
-    "wof:lastmodified":1566632994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glebtsevo",
     "wof:parent_id":1108737769,
     "wof:placetype":"locality",

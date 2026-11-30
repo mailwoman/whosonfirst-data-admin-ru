@@ -26,6 +26,12 @@
     "lbl:bbox":"20.64848,54.8658,20.68848,54.9058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493124304386: \"b12fc463-a653-472f-8660-f76ed70e249d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":825321
+        "gn:id":825321,
+        "ovtr:id":"b12fc463-a653-472f-8660-f76ed70e249d"
     },
     "wof:country":"RU",
     "wof:geomhash":"4aa52278561bc12a087295a5d40cf722",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310260791,
-    "wof:lastmodified":1566628472,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ovrazhoye",
     "wof:parent_id":1108733955,
     "wof:placetype":"locality",

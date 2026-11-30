@@ -26,6 +26,12 @@
     "lbl:bbox":"39.55374,53.64843,39.59374,53.68843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597715861072: \"6e47c31e-f964-4a2f-8b57-d5814ed1d20c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":821642
+        "gn:id":821642,
+        "ovtr:id":"6e47c31e-f964-4a2f-8b57-d5814ed1d20c"
     },
     "wof:country":"RU",
     "wof:geomhash":"1681a5da2c0e3067ac9b25cdddb61d3c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1292935677,
-    "wof:lastmodified":1566619168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podnavoloki",
     "wof:parent_id":1108735149,
     "wof:placetype":"locality",

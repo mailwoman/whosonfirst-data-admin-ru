@@ -26,6 +26,12 @@
     "lbl:bbox":"43.36233,54.37858,43.40233,54.41858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8616130219952: \"dcce4311-8cd1-4d85-bccb-b2cd7e0d7ae8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6654399
+        "gn:id":6654399,
+        "ovtr:id":"dcce4311-8cd1-4d85-bccb-b2cd7e0d7ae8"
     },
     "wof:country":"RU",
     "wof:geomhash":"93375b679b5c09b30178b3c9f88a6eb4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1210041851,
-    "wof:lastmodified":1566625374,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shaygushi",
     "wof:parent_id":1108732809,
     "wof:placetype":"locality",

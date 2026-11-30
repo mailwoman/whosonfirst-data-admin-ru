@@ -26,6 +26,12 @@
     "lbl:bbox":"33.0961,61.87222,33.1361,61.91222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8290809515255: \"93c34ea2-0545-4d5e-8f97-6da54b210fc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":547886
+        "gn:id":547886,
+        "ovtr:id":"93c34ea2-0545-4d5e-8f97-6da54b210fc5"
     },
     "wof:country":"RU",
     "wof:geomhash":"06511d389797e661c054b856944f4954",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226594803,
-    "wof:lastmodified":1566635383,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiyshkoyla",
     "wof:parent_id":1108735995,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"65.74489,59.92848,65.78489,59.96848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695124052242: \"2cb8e670-ae38-4f68-9d40-e5b382a461b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1490147
+        "gn:id":1490147,
+        "ovtr:id":"2cb8e670-ae38-4f68-9d40-e5b382a461b8"
     },
     "wof:country":"RU",
     "wof:geomhash":"63bdad3a87cb493d4ab282b67bad7215",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1193226871,
-    "wof:lastmodified":1566625553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tap",
     "wof:parent_id":1108734567,
     "wof:placetype":"locality",

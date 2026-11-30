@@ -26,6 +26,12 @@
     "lbl:bbox":"29.87465,58.67866,29.91465,58.71866",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397121619824: \"c4d08c8e-9ee6-4cf3-8985-5ab28077ba7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":466986
+        "gn:id":466986,
+        "ovtr:id":"c4d08c8e-9ee6-4cf3-8985-5ab28077ba7d"
     },
     "wof:country":"RU",
     "wof:geomhash":"1ab55e7b9175e611c525badc42a5c4da",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310631251,
-    "wof:lastmodified":1566628174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yestomichi",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

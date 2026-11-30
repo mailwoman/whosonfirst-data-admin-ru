@@ -26,6 +26,12 @@
     "lbl:bbox":"37.0922,52.44403,37.1322,52.48403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8312235248012: \"cbcb2208-8f7c-438f-89b3-b6cae429f643\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":507855
+        "gn:id":507855,
+        "ovtr:id":"cbcb2208-8f7c-438f-89b3-b6cae429f643"
     },
     "wof:country":"RU",
     "wof:geomhash":"9c6fa3602b010ad779b1fc0472bfc63c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343875849,
-    "wof:lastmodified":1566618245,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pogoneva",
     "wof:parent_id":1108735917,
     "wof:placetype":"locality",

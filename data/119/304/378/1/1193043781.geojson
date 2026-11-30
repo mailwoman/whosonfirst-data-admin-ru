@@ -26,6 +26,12 @@
     "lbl:bbox":"36.10849,53.35817,36.14849,53.39817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464341023179: \"4b0a529e-4adb-4901-baaa-ffcc33a80dc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":820125
+        "gn:id":820125,
+        "ovtr:id":"4b0a529e-4adb-4901-baaa-ffcc33a80dc7"
     },
     "wof:country":"RU",
     "wof:geomhash":"d3f89968ce69774e83d4b6b9eebbbb2e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193043781,
-    "wof:lastmodified":1566625652,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petropavlovskiy",
     "wof:parent_id":1108733089,
     "wof:placetype":"locality",

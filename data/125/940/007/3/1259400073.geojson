@@ -26,6 +26,12 @@
     "lbl:bbox":"36.74529,52.81089,36.78529,52.85089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015003634842: \"1257cbec-0d6d-48a0-9b6d-570a3479d39d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":470938
+        "gn:id":470938,
+        "ovtr:id":"1257cbec-0d6d-48a0-9b6d-570a3479d39d"
     },
     "wof:country":"RU",
     "wof:geomhash":"367cafd32ffd6c84e22abffe9ec061c6",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259400073,
-    "wof:lastmodified":1566633756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zatishenskiy Vtoroy",
     "wof:parent_id":1108737845,
     "wof:placetype":"locality",

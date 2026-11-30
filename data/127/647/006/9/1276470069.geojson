@@ -26,6 +26,12 @@
     "lbl:bbox":"33.73889,58.33833,33.77889,58.37833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582977247490: \"7f78735d-12e7-475b-b471-e407e453646c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":479329
+        "gn:id":479329,
+        "ovtr:id":"7f78735d-12e7-475b-b471-e407e453646c"
     },
     "wof:country":"RU",
     "wof:geomhash":"aacbdc59d09feb6b70b83e90e3ff6597",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276470069,
-    "wof:lastmodified":1566622203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ukroyevo",
     "wof:parent_id":890481601,
     "wof:placetype":"locality",

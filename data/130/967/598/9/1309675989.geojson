@@ -26,6 +26,12 @@
     "lbl:bbox":"42.84979,56.55056,42.88979,56.59056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8587613930279: \"a130b658-2986-40d2-ae1c-61f501dff862\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6610296
+        "gn:id":6610296,
+        "ovtr:id":"a130b658-2986-40d2-ae1c-61f501dff862"
     },
     "wof:country":"RU",
     "wof:geomhash":"f3beecd93097537f101a779659beeea3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309675989,
-    "wof:lastmodified":1566630234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shalgonovo",
     "wof:parent_id":1108735827,
     "wof:placetype":"locality",

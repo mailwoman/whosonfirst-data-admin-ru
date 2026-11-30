@@ -27,6 +27,12 @@
     "lbl:bbox":"33.94286,62.1269,33.98286,62.1669",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8911671853322: \"28d72d01-56fd-442c-aa88-97257b323bf7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":529008
+        "gn:id":529008,
+        "ovtr:id":"28d72d01-56fd-442c-aa88-97257b323bf7"
     },
     "wof:country":"RU",
     "wof:geomhash":"3d08b3bcf27b14381593e3f4fccd7d99",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209057217,
-    "wof:lastmodified":1566624583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mart-Navolok",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

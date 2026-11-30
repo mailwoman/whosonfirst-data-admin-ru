@@ -26,6 +26,12 @@
     "lbl:bbox":"43.93096,54.49135,43.97096,54.53135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327793675285: \"c20cff0b-ea7f-4585-b9ee-540371dd5fb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6657009
+        "gn:id":6657009,
+        "ovtr:id":"c20cff0b-ea7f-4585-b9ee-540371dd5fb9"
     },
     "wof:country":"RU",
     "wof:geomhash":"0178e98fcdd06e54047e39162389e900",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259500775,
-    "wof:lastmodified":1566633953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mordovsko-Maskinskiye Vyselki",
     "wof:parent_id":1108733475,
     "wof:placetype":"locality",

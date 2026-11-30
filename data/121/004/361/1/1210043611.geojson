@@ -26,6 +26,12 @@
     "lbl:bbox":"36.7968,57.8377,36.8368,57.8777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367112892630: \"a1be75b6-b359-421b-a9c7-1a0babfe5f2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7606561
+        "gn:id":7606561,
+        "ovtr:id":"a1be75b6-b359-421b-a9c7-1a0babfe5f2b"
     },
     "wof:country":"RU",
     "wof:geomhash":"f140c1927aefee74652801d2aad1ec0e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1210043611,
-    "wof:lastmodified":1566625325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoye Selo",
     "wof:parent_id":1108732989,
     "wof:placetype":"locality",

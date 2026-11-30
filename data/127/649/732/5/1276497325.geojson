@@ -26,6 +26,12 @@
     "lbl:bbox":"39.66533,44.93258,39.70533,44.97258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611439430915: \"9ea0b8c6-866b-46c4-aae8-ea24f8f19ac7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":840963
+        "gn:id":840963,
+        "ovtr:id":"9ea0b8c6-866b-46c4-aae8-ea24f8f19ac7"
     },
     "wof:country":"RU",
     "wof:geomhash":"6ea29b867837fbd73b258916aa21d051",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276497325,
-    "wof:lastmodified":1566622158,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vysotnyy",
     "wof:parent_id":890485447,
     "wof:placetype":"locality",

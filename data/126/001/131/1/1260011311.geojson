@@ -26,6 +26,12 @@
     "lbl:bbox":"36.6275,58.2926,36.6675,58.3326",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976749211126: \"248020be-5ed8-46dc-a92a-21453d9c5fdd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7611779
+        "gn:id":7611779,
+        "ovtr:id":"248020be-5ed8-46dc-a92a-21453d9c5fdd"
     },
     "wof:country":"RU",
     "wof:geomhash":"8858e6c668816fd50b19d6ef0e64d94d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260011311,
-    "wof:lastmodified":1566626388,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rashkovo",
     "wof:parent_id":1108736381,
     "wof:placetype":"locality",

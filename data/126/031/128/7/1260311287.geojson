@@ -26,6 +26,12 @@
     "lbl:bbox":"43.81096,55.33085,43.85096,55.37085",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520582063839: \"0489d67d-e4f7-426a-b3de-befcfd5e929e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":464581
+        "gn:id":464581,
+        "ovtr:id":"0489d67d-e4f7-426a-b3de-befcfd5e929e"
     },
     "wof:country":"RU",
     "wof:geomhash":"027836e6b30e2c8047aa573334af2d43",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260311287,
-    "wof:lastmodified":1566626261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zarechnoye",
     "wof:parent_id":890484307,
     "wof:placetype":"locality",

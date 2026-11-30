@@ -26,6 +26,12 @@
     "lbl:bbox":"29.14163,58.95445,29.18163,58.99445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973311099535: \"9fc7ed0a-5c9d-4a28-8577-3a44dcc09e82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":498704
+        "gn:id":498704,
+        "ovtr:id":"9fc7ed0a-5c9d-4a28-8577-3a44dcc09e82"
     },
     "wof:country":"RU",
     "wof:geomhash":"c38029415c33a07d3bc73e3988db3fe8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225971953,
-    "wof:lastmodified":1566635733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saralog",
     "wof:parent_id":1108734999,
     "wof:placetype":"locality",

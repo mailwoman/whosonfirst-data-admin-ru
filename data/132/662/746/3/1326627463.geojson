@@ -26,6 +26,12 @@
     "lbl:bbox":"55.74667,52.84667,55.78667,52.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8688752236686: \"48b961c7-8fce-4e11-b799-1556ce1aa14a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":557050
+        "gn:id":557050,
+        "ovtr:id":"48b961c7-8fce-4e11-b799-1556ce1aa14a"
     },
     "wof:country":"RU",
     "wof:geomhash":"2adeb3f79d3b6d0a16a1ea9f2e7abab8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326627463,
-    "wof:lastmodified":1566614432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Il'keneyevo",
     "wof:parent_id":1108734785,
     "wof:placetype":"locality",

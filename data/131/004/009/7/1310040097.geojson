@@ -26,6 +26,12 @@
     "lbl:bbox":"55.0799,58.6961,55.1199,58.7361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8485519449349: \"f3ad0718-534f-42c2-9b15-41c504982772\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8247447
+        "gn:id":8247447,
+        "ovtr:id":"f3ad0718-534f-42c2-9b15-41c504982772"
     },
     "wof:country":"RU",
     "wof:geomhash":"945a4a1d46abc3273f0231c74d78acb2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310040097,
-    "wof:lastmodified":1566628613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Poronevo",
     "wof:parent_id":1108734267,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.89263,56.97277,41.93263,57.01277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8562596824250: \"49db8452-cdac-4c28-ba49-f56da09a35df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6283605
+        "gn:id":6283605,
+        "ovtr:id":"49db8452-cdac-4c28-ba49-f56da09a35df"
     },
     "wof:country":"RU",
     "wof:geomhash":"4bd8bf73ff8557b3e6a00725da38fe4e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226714015,
-    "wof:lastmodified":1566635977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lomy Malyye",
     "wof:parent_id":890478715,
     "wof:placetype":"locality",

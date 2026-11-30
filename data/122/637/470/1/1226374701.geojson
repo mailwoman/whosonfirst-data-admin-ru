@@ -26,6 +26,12 @@
     "lbl:bbox":"36.1139,58.3698,36.1539,58.4098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363097338692: \"fa884ac6-af1f-43b9-b387-7620941d566d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7611812
+        "gn:id":7611812,
+        "ovtr:id":"fa884ac6-af1f-43b9-b387-7620941d566d"
     },
     "wof:country":"RU",
     "wof:geomhash":"da807f7bb2a6a92d40d9312343531ad6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226374701,
-    "wof:lastmodified":1566636375,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glebenki",
     "wof:parent_id":1108736381,
     "wof:placetype":"locality",

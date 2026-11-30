@@ -26,6 +26,12 @@
     "lbl:bbox":"30.33023,58.7115,30.37023,58.7515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876660510573: \"438adaf5-046f-442c-b469-a6136e30197d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":543868
+        "gn:id":543868,
+        "ovtr:id":"438adaf5-046f-442c-b469-a6136e30197d"
     },
     "wof:country":"RU",
     "wof:geomhash":"9e65df41952f791b06f80462bd43c12e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326657009,
-    "wof:lastmodified":1566614506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kostron'",
     "wof:parent_id":1108732907,
     "wof:placetype":"locality",

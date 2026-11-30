@@ -26,6 +26,12 @@
     "lbl:bbox":"58.4172,51.7471,58.4572,51.7871",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191449942773: \"1c419d6f-d2c3-4656-8f61-37ee330211f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -213,7 +219,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":518966
+        "gn:id":518966,
+        "ovtr:id":"1c419d6f-d2c3-4656-8f61-37ee330211f1"
     },
     "wof:country":"RU",
     "wof:geomhash":"28491e94659b52188f30d438dc2f7d7b",
@@ -228,7 +235,7 @@
         }
     ],
     "wof:id":1343294393,
-    "wof:lastmodified":1566618110,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novocherkassk",
     "wof:parent_id":1108733559,
     "wof:placetype":"locality",

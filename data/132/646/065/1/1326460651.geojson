@@ -26,6 +26,12 @@
     "lbl:bbox":"46.4532,60.9591,46.4932,60.9991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036303480678: \"fc17f0d4-16c2-48d0-926e-d039bab78733\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7512601
+        "gn:id":7512601,
+        "ovtr:id":"fc17f0d4-16c2-48d0-926e-d039bab78733"
     },
     "wof:country":"RU",
     "wof:geomhash":"26329e74b3fea2b9698ad17b5ab73d02",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326460651,
-    "wof:lastmodified":1566614201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novaya Derevnya",
     "wof:parent_id":1108737321,
     "wof:placetype":"locality",

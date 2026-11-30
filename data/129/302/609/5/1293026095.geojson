@@ -26,6 +26,12 @@
     "lbl:bbox":"39.3295,60.1109,39.3695,60.1509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8460667186012: \"be95e3eb-a29d-4f0e-a7bb-c7b494a5931c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8245695
+        "gn:id":8245695,
+        "ovtr:id":"be95e3eb-a29d-4f0e-a7bb-c7b494a5931c"
     },
     "wof:country":"RU",
     "wof:geomhash":"588a536a646102076ce4acb005227171",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293026095,
-    "wof:lastmodified":1566620424,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikiforovkaya",
     "wof:parent_id":1108737247,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"41.96395,58.94618,42.00395,58.98618",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319087242823: \"b247f96d-ecdd-4c62-a932-05ade16b7b0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6609467
+        "gn:id":6609467,
+        "ovtr:id":"b247f96d-ecdd-4c62-a932-05ade16b7b0f"
     },
     "wof:country":"RU",
     "wof:geomhash":"804146febcb9500e8d5967b63acc5b39",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260031315,
-    "wof:lastmodified":1566626740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Radiontsevo",
     "wof:parent_id":1108736689,
     "wof:placetype":"locality",

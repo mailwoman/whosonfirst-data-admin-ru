@@ -26,6 +26,12 @@
     "lbl:bbox":"36.79573,51.25592,36.83573,51.29592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308767354454: \"5fceda04-bf02-4e2b-a5f5-c95e5fcd1bcc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6747543
+        "gn:id":6747543,
+        "ovtr:id":"5fceda04-bf02-4e2b-a5f5-c95e5fcd1bcc"
     },
     "wof:country":"RU",
     "wof:geomhash":"c5e70b52d2cbbbac110a37038d35d070",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243281269,
-    "wof:lastmodified":1566633094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Severnoye Dvoyeluchnoye",
     "wof:parent_id":1108735985,
     "wof:placetype":"locality",

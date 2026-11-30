@@ -26,6 +26,12 @@
     "lbl:bbox":"36.66279,55.05225,36.70279,55.09225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790652284343: \"e75d410a-09ff-4a4f-ba50-ebfabe8dd1f5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816474
+        "gn:id":816474,
+        "ovtr:id":"e75d410a-09ff-4a4f-ba50-ebfabe8dd1f5"
     },
     "wof:country":"RU",
     "wof:geomhash":"d4a314f9f586961326f7776982889901",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242841695,
-    "wof:lastmodified":1566632523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhov'ye",
     "wof:parent_id":1108738169,
     "wof:placetype":"locality",

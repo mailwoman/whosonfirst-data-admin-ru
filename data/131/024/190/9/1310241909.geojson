@@ -26,6 +26,12 @@
     "lbl:bbox":"85.19711,56.32033,85.23711,56.36033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088078765637: \"2fadc1bb-1b91-4ed5-a8ba-769eb2b7816f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1486872
+        "gn:id":1486872,
+        "ovtr:id":"2fadc1bb-1b91-4ed5-a8ba-769eb2b7816f"
     },
     "wof:country":"RU",
     "wof:geomhash":"4eac4e613c3ca8e351be51140ef4d1c9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310241909,
-    "wof:lastmodified":1566627460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voronova",
     "wof:parent_id":890483509,
     "wof:placetype":"locality",

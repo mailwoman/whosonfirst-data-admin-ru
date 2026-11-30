@@ -26,6 +26,12 @@
     "lbl:bbox":"46.78468,55.85159,46.82468,55.89159",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947841790616: \"2a177ebc-f795-4dce-b36a-b91f7db13231\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":514419
+        "gn:id":514419,
+        "ovtr:id":"2a177ebc-f795-4dce-b36a-b91f7db13231"
     },
     "wof:country":"RU",
     "wof:geomhash":"07e2d6b71cb94a646c7f4c931dbaae2a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309877357,
-    "wof:lastmodified":1566630281,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniy Pankley",
     "wof:parent_id":1108735197,
     "wof:placetype":"locality",

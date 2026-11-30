@@ -26,6 +26,12 @@
     "lbl:bbox":"37.94667,56.18,37.98667,56.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080265065290: \"ebd55bff-c5ff-4b23-99ea-6b0da042dd1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":476612
+        "gn:id":476612,
+        "ovtr:id":"ebd55bff-c5ff-4b23-99ea-6b0da042dd1c"
     },
     "wof:country":"RU",
     "wof:geomhash":"d7da6114faf201f2112e63452ec112e3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225961543,
-    "wof:lastmodified":1566635841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasil'yevo",
     "wof:parent_id":890480075,
     "wof:placetype":"locality",

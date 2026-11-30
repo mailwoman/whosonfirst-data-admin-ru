@@ -26,6 +26,12 @@
     "lbl:bbox":"56.61467,52.50399,56.65467,52.54399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984659509583: \"2d64e21f-4378-4ecf-bfb4-64b6b79e581a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":570630
+        "gn:id":570630,
+        "ovtr:id":"2d64e21f-4378-4ecf-bfb4-64b6b79e581a"
     },
     "wof:country":"RU",
     "wof:geomhash":"7d8311f17e4886ec23a7abb99c8f9583",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276222675,
-    "wof:lastmodified":1566622133,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bustybayevo",
     "wof:parent_id":1108734773,
     "wof:placetype":"locality",

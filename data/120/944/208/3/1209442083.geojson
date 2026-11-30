@@ -26,6 +26,12 @@
     "lbl:bbox":"31.7079,56.49018,31.7479,56.53018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137601811268: \"10565baa-e9ab-42c9-aa4b-8f16f70a8eee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7526493
+        "gn:id":7526493,
+        "ovtr:id":"10565baa-e9ab-42c9-aa4b-8f16f70a8eee"
     },
     "wof:country":"RU",
     "wof:geomhash":"303f8559d234ba20329d90e588a17ee7",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209442083,
-    "wof:lastmodified":1566625127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsikorevo",
     "wof:parent_id":85632685,
     "wof:placetype":"locality",

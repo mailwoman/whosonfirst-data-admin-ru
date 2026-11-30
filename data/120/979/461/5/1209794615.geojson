@@ -26,6 +26,12 @@
     "lbl:bbox":"61.4721,55.8455,61.5121,55.8855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8547059629928: \"0f81d91d-33bd-491f-afc7-fdf36d2c5a10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1509321
+        "gn:id":1509321,
+        "ovtr:id":"0f81d91d-33bd-491f-afc7-fdf36d2c5a10"
     },
     "wof:country":"RU",
     "wof:geomhash":"7fb6e4414fabbec88307fa8254d7accf",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209794615,
-    "wof:lastmodified":1566623738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shoye Irkabayevo",
     "wof:parent_id":1108734803,
     "wof:placetype":"locality",

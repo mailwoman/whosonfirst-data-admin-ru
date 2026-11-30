@@ -26,6 +26,12 @@
     "lbl:bbox":"37.48167,52.30372,37.52167,52.34372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836077071275: \"7aa23b04-4d89-4d37-b959-e202b146906f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":501199
+        "gn:id":501199,
+        "ovtr:id":"7aa23b04-4d89-4d37-b959-e202b146906f"
     },
     "wof:country":"RU",
     "wof:geomhash":"50d8b9f0bc676a7e87b0c5b9fa8a37cd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310626391,
-    "wof:lastmodified":1566627928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rostani",
     "wof:parent_id":1108734959,
     "wof:placetype":"locality",

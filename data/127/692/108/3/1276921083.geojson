@@ -26,6 +26,12 @@
     "lbl:bbox":"48.18125,57.61956,48.22125,57.65956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8671605460284: \"8692566a-9fc6-4ac6-a3cb-53cd02c9025a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6421866
+        "gn:id":6421866,
+        "ovtr:id":"8692566a-9fc6-4ac6-a3cb-53cd02c9025a"
     },
     "wof:country":"RU",
     "wof:geomhash":"a6d04a87b830d374a086302e782581b3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276921083,
-    "wof:lastmodified":1566621699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naberezhnyy",
     "wof:parent_id":1108732757,
     "wof:placetype":"locality",

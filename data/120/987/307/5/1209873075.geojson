@@ -26,6 +26,12 @@
     "lbl:bbox":"34.79278,54.50333,34.83278,54.54333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092823124229: \"0123123f-69b5-491f-916f-06a878a62808\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6284382
+        "gn:id":6284382,
+        "ovtr:id":"0123123f-69b5-491f-916f-06a878a62808"
     },
     "wof:country":"RU",
     "wof:geomhash":"16e47c435c52e624d2f291f4a7bdaf7c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209873075,
-    "wof:lastmodified":1566624793,
+    "wof:lastmodified":1796066469,
     "wof:name":"Radionovo",
     "wof:parent_id":890479975,
     "wof:placetype":"locality",

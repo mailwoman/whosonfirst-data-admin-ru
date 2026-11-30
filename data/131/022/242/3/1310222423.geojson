@@ -26,6 +26,12 @@
     "lbl:bbox":"32.0369,54.2518,32.0769,54.2918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8377590735713: \"8e95733c-1412-4138-80cb-1f7574f4b205\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7092583
+        "gn:id":7092583,
+        "ovtr:id":"8e95733c-1412-4138-80cb-1f7574f4b205"
     },
     "wof:country":"RU",
     "wof:geomhash":"3afe866fb4a127bde6f3dd5cbfc47a60",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310222423,
-    "wof:lastmodified":1566627776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voshchilovka",
     "wof:parent_id":1108734365,
     "wof:placetype":"locality",

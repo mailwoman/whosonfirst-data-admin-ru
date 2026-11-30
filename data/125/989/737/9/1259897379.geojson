@@ -26,6 +26,12 @@
     "lbl:bbox":"37.53238,56.22183,37.57238,56.26183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8759865761886: \"3548a590-6024-42b7-8d2b-63bb4b01e388\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":537557
+        "gn:id":537557,
+        "ovtr:id":"3548a590-6024-42b7-8d2b-63bb4b01e388"
     },
     "wof:country":"RU",
     "wof:geomhash":"6a91d75443d9a046f37280c53d35cc68",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259897379,
-    "wof:lastmodified":1566634392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuzyayevo",
     "wof:parent_id":890485971,
     "wof:placetype":"locality",

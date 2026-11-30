@@ -26,6 +26,12 @@
     "lbl:bbox":"40.17091,57.98037,40.21091,58.02037",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964286102217: \"e76031ae-755a-4922-aadc-c9dfbb9f7bd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6312148
+        "gn:id":6312148,
+        "ovtr:id":"e76031ae-755a-4922-aadc-c9dfbb9f7bd3"
     },
     "wof:country":"RU",
     "wof:geomhash":"15610e999a541a3db5e9efe44e2eec87",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344174277,
-    "wof:lastmodified":1566617871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Suyetino",
     "wof:parent_id":1108733339,
     "wof:placetype":"locality",

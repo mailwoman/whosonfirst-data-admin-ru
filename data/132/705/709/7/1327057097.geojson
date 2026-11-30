@@ -26,6 +26,12 @@
     "lbl:bbox":"36.70402,53.85451,36.74402,53.89451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8693243195599: \"727acb47-e4b7-44ba-bfa6-e95df235350e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":463138
+        "gn:id":463138,
+        "ovtr:id":"727acb47-e4b7-44ba-bfa6-e95df235350e"
     },
     "wof:country":"RU",
     "wof:geomhash":"e50664553dc4c7cb2388c7b81c4344fa",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327057097,
-    "wof:lastmodified":1566613882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhestovoye",
     "wof:parent_id":1108735601,
     "wof:placetype":"locality",

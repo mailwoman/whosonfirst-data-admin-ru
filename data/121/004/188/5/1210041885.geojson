@@ -26,6 +26,12 @@
     "lbl:bbox":"43.54345,56.82911,43.58345,56.86911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546516660250: \"0903bf60-7638-40fb-b541-fd4ec805edbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6608753
+        "gn:id":6608753,
+        "ovtr:id":"0903bf60-7638-40fb-b541-fd4ec805edbf"
     },
     "wof:country":"RU",
     "wof:geomhash":"ea1df733285a2488a9456201b6fecf7d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1210041885,
-    "wof:lastmodified":1566625319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vorob'yevo",
     "wof:parent_id":1108733691,
     "wof:placetype":"locality",

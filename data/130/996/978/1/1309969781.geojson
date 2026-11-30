@@ -26,6 +26,12 @@
     "lbl:bbox":"47.33458,55.63836,47.37458,55.67836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767730029769: \"5bf245d3-2b8e-4bb2-9f0b-49e58bdcf5c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":505722
+        "gn:id":505722,
+        "ovtr:id":"5bf245d3-2b8e-4bb2-9f0b-49e58bdcf5c0"
     },
     "wof:country":"RU",
     "wof:geomhash":"b90894dd387b0273f1b3b980b723f500",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1309969781,
-    "wof:lastmodified":1566629843,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pozharposi",
     "wof:parent_id":1108734249,
     "wof:placetype":"locality",

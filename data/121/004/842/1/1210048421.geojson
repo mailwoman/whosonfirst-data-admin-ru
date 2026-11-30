@@ -26,6 +26,12 @@
     "lbl:bbox":"34.65831,56.11647,34.69831,56.15647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548241025451: \"2d57a07b-8ab3-4911-9238-41b9dae102b6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":558705
+        "gn:id":558705,
+        "ovtr:id":"2d57a07b-8ab3-4911-9238-41b9dae102b6"
     },
     "wof:country":"RU",
     "wof:geomhash":"a6df1d327b0e621ea9afefbf97fe9680",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1210048421,
-    "wof:lastmodified":1566625286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grigorova",
     "wof:parent_id":1108738345,
     "wof:placetype":"locality",

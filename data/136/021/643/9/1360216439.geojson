@@ -26,6 +26,12 @@
     "lbl:bbox":"52.5447,56.4085,52.5847,56.4485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8705681254094: \"99c4ff23-6096-46c2-a150-641ca559cb3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475007
+        "gn:id":475007,
+        "ovtr:id":"99c4ff23-6096-46c2-a150-641ca559cb3f"
     },
     "wof:country":"RU",
     "wof:geomhash":"0ac7946b1f05e10eb1c97534df3252a4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360216439,
-    "wof:lastmodified":1566629667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Yuri",
     "wof:parent_id":1108735229,
     "wof:placetype":"locality",

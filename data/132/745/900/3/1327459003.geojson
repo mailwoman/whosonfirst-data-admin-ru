@@ -26,6 +26,12 @@
     "lbl:bbox":"39.6561,60.5483,39.6961,60.5883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253807054521: \"45a0602a-6d4d-4c29-b8ab-c1459a84843e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":538564
+        "gn:id":538564,
+        "ovtr:id":"45a0602a-6d4d-4c29-b8ab-c1459a84843e"
     },
     "wof:country":"RU",
     "wof:geomhash":"f815f602bec75e9e333dbdc25252c309",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327459003,
-    "wof:lastmodified":1566614730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurshnevskaya",
     "wof:parent_id":1108737719,
     "wof:placetype":"locality",

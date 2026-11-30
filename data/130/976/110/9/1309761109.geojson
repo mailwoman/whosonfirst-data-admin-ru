@@ -26,6 +26,12 @@
     "lbl:bbox":"35.54734,53.77215,35.58734,53.81215",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793505880773: \"1faf67ec-e8e6-423d-bbee-9b0c6f7e3c0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":468406
+        "gn:id":468406,
+        "ovtr:id":"1faf67ec-e8e6-423d-bbee-9b0c6f7e3c0c"
     },
     "wof:country":"RU",
     "wof:geomhash":"efab39c004cde0e4314b3a538fe19b08",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1309761109,
-    "wof:lastmodified":1566630082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yefimtsevo",
     "wof:parent_id":1108737163,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"35.5679,52.3341,35.6079,52.3741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8420985318059: \"58f95778-ecb3-4804-b670-7efd51f98d94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":816982
+        "gn:id":816982,
+        "ovtr:id":"58f95778-ecb3-4804-b670-7efd51f98d94"
     },
     "wof:country":"RU",
     "wof:geomhash":"9def19c440af2d2594848c353d129d57",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326647347,
-    "wof:lastmodified":1566614395,
+    "wof:lastmodified":1796066469,
     "wof:name":"Safroshenskiy",
     "wof:parent_id":1108738069,
     "wof:placetype":"locality",

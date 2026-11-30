@@ -27,6 +27,12 @@
     "lbl:bbox":"66.27611,54.92833,66.31611,54.96833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8478783318815: \"a41d0256-51e5-40c3-90e6-4eb2e415e7db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1506053
+        "gn:id":1506053,
+        "ovtr:id":"a41d0256-51e5-40c3-90e6-4eb2e415e7db"
     },
     "wof:country":"RU",
     "wof:geomhash":"6b9b790e450a5bc9e37ed654d83a3cda",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1343909209,
-    "wof:lastmodified":1566616344,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gusinoye",
     "wof:parent_id":1108735925,
     "wof:placetype":"locality",

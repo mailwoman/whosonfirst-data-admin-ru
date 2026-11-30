@@ -26,6 +26,12 @@
     "lbl:bbox":"30.79895,58.66606,30.83895,58.70606",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251497554455: \"0c6714e6-8270-4975-8509-ad23b43ba01f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":472564
+        "gn:id":472564,
+        "ovtr:id":"0c6714e6-8270-4975-8509-ad23b43ba01f"
     },
     "wof:country":"RU",
     "wof:geomhash":"b2ce51887124ccca9d58b922a693c858",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1292935863,
-    "wof:lastmodified":1566619199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vol'noye Zagor'ye",
     "wof:parent_id":1108732907,
     "wof:placetype":"locality",

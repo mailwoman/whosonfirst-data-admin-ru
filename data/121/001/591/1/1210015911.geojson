@@ -26,6 +26,12 @@
     "lbl:bbox":"78.9582,52.6895,78.9982,52.7295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673840556674: \"d26dc76e-1c8a-4e07-a599-4395c6ea57c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7452875
+        "gn:id":7452875,
+        "ovtr:id":"d26dc76e-1c8a-4e07-a599-4395c6ea57c5"
     },
     "wof:country":"RU",
     "wof:geomhash":"81c7c19f1d6d70920d9f6243e8cd152c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1210015911,
-    "wof:lastmodified":1566625238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gorodetsk",
     "wof:parent_id":1108734791,
     "wof:placetype":"locality",

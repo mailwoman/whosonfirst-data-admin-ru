@@ -26,6 +26,12 @@
     "lbl:bbox":"62.7811,55.6846,62.8211,55.7246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182252808677: \"838d5baf-2abe-474e-8bd4-11d6a3af269b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1541030
+        "gn:id":1541030,
+        "ovtr:id":"838d5baf-2abe-474e-8bd4-11d6a3af269b"
     },
     "wof:country":"RU",
     "wof:geomhash":"a49838ecd8547a682bd461fd0b3d9528",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344199829,
-    "wof:lastmodified":1566617817,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arkhinovo",
     "wof:parent_id":1108736573,
     "wof:placetype":"locality",

@@ -14,6 +14,12 @@
     "lbl:longitude":39.782913,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448330997670: \"8fdaefa0-7ab4-4a5e-ae79-0b2e1cdbc5fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":52.08674,
     "mps:longitude":39.782913,
     "mz:hierarchy_label":1,
@@ -55,7 +61,8 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":487363,
-        "gp:id":2090860
+        "gp:id":2090860,
+        "ovtr:id":"8fdaefa0-7ab4-4a5e-ae79-0b2e1cdbc5fd"
     },
     "wof:country":"RU",
     "wof:geomhash":"6ae7fa06872c59a2e2e8ba5c68fc42ee",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":102005101,
-    "wof:lastmodified":1566615641,
+    "wof:lastmodified":1796066469,
     "wof:name":"Storozhevaya Slobada",
     "wof:parent_id":1108737205,
     "wof:placetype":"locality",

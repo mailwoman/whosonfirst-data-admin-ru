@@ -26,6 +26,12 @@
     "lbl:bbox":"31.57678,56.49294,31.61678,56.53294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459330369889: \"bb56753d-8dbc-4f6d-878b-6cd303c84825\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":822802
+        "gn:id":822802,
+        "ovtr:id":"bb56753d-8dbc-4f6d-878b-6cd303c84825"
     },
     "wof:country":"RU",
     "wof:geomhash":"a504fd479f80160844e43be33469f832",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293616663,
-    "wof:lastmodified":1566619889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podgorodneye",
     "wof:parent_id":1108737073,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"37.1986,54.2415,37.2386,54.2815",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554299510583: \"3fbbde0a-802b-4581-96dc-eb9fc7f64c05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":819966
+        "gn:id":819966,
+        "ovtr:id":"3fbbde0a-802b-4581-96dc-eb9fc7f64c05"
     },
     "wof:country":"RU",
     "wof:geomhash":"43b51e6ea0582def9f35767311c0dfa4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344074167,
-    "wof:lastmodified":1566616691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhniye Brusy",
     "wof:parent_id":1108734911,
     "wof:placetype":"locality",

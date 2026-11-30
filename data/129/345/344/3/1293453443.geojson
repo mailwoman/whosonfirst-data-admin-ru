@@ -26,6 +26,12 @@
     "lbl:bbox":"47.93222,55.83,47.97222,55.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658317648000: \"3a0db02f-b063-45bc-8b4d-2b6c878dc374\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":475412
+        "gn:id":475412,
+        "ovtr:id":"3a0db02f-b063-45bc-8b4d-2b6c878dc374"
     },
     "wof:country":"RU",
     "wof:geomhash":"0d81feff0f6d35c73c493cdba0101b1b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293453443,
-    "wof:lastmodified":1566620603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Verkhneye Baygulovo",
     "wof:parent_id":890481545,
     "wof:placetype":"locality",
