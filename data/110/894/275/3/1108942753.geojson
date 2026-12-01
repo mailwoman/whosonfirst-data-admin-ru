@@ -17,12 +17,6 @@
     "lbl:latitude":55.894397,
     "lbl:longitude":37.608225,
     "lbl:max_zoom":18.0,
-    "mailwoman:sources":[
-        {
-            "citation":"Mailwoman gazetteer row spr id=1108736059 name=Bibirevo: \"Yakimanka is a central Moscow district on the other side of the city; this neighbourhood lies in Bibirevo District.\"",
-            "property":"wof:parent_id"
-        }
-    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":0,
@@ -47,11 +41,12 @@
     "src:lbl_centroid":"mz",
     "src:population":"geonames",
     "wof:belongsto":[
-        85632685,
-        85688085,
         102191581,
+        85632685,
+        102003033,
         874393555,
-        1108736059
+        1108736095,
+        85688085
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -67,8 +62,9 @@
         {
             "continent_id":102191581,
             "country_id":85632685,
-            "county_id":1108736059,
+            "county_id":1108736095,
             "empire_id":874393555,
+            "locality_id":102003033,
             "neighbourhood_id":1108942753,
             "region_id":85688085
         }
@@ -76,7 +72,7 @@
     "wof:id":1108942753,
     "wof:lastmodified":1796066469,
     "wof:name":"Bibirevo",
-    "wof:parent_id":1108736059,
+    "wof:parent_id":102003033,
     "wof:placetype":"neighbourhood",
     "wof:population":0,
     "wof:repo":"whosonfirst-data-admin-ru",
